@@ -1,0 +1,23 @@
+standard: asrp-knowledge/1.1
+run_id: run-hyperbolic-saccharomyces-1002
+date: '2026-12-07'
+corner: hyperbolic-saccharomyces
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic-check/1.1
+inputs:
+- path: knowledge/sources.yaml
+  sha256: f1345361ea131757d03ed68ac2ef0ba5048f29064f5718dd16b3d429af3a7dc4
+- path: knowledge/findings.yaml
+  sha256: 3444caad4cf759108e01618f0226a1a97e6799f562e8a2e4b402af2b407a242f
+outputs:
+- path: knowledge/sources.yaml
+  sha256: f1345361ea131757d03ed68ac2ef0ba5048f29064f5718dd16b3d429af3a7dc4
+counts:
+  appraisals_checked: 11
+  appraisals_corrected: 2
+  evidence_removed: 0
+  followups_removed: 0
+  findings_set_proven: 0
+notes: 'Default-reject check of run 1001. Full-text appraisals checked against stored paper.txt; abstract appraisals checked against PubMed abstracts (efetch). Two unsupported statements removed from sources.yaml: "funding: none" for august2019 (no funding statement in the text) and the "p > 0.05" attached to 9 h recovery for kthiri2019 (the p > 0.05 in the text is for 3 h). No new evidence quotes and no followups existed in run 1001. No finding has basis source-text, so none set to proven.'
