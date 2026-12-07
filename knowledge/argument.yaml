@@ -13,6 +13,81 @@ thesis:
     контроле; само исследование называет это предварительным направленным сигналом, а не воспроизводимым
     эффектом, а гипотеза о скорости деления при CH19 не подтверждена.
   source_locator: README.md:92
+  context:
+    for:
+    - title: Strong static magnetic field effects on yeast proliferation and distribution
+      doi: 10.1016/j.bioelechem.2004.04.002
+      year: 2004
+      relation: supports
+      note_en: 'S. cerevisiae in 9-14 T gradient fields: proliferation rate fell after 16 h versus control.
+        Strong static field, not the ASRP emitter.'
+      note_ru: 'S. cerevisiae в градиентных полях 9-14 Тл: скорость пролиферации снижалась после 16 ч относительно
+        контроля. Сильное статическое поле, не излучатель ASRP.'
+    - title: Effects of low-frequency magnetic fields on the viability of yeast Saccharomyces cerevisiae
+      doi: 10.1016/j.bioelechem.2006.03.029
+      year: 2007
+      relation: supports
+      note_en: 50 Hz field up to 10 mT for up to 24 min lowered yeast numbers and slowed growth (abstract).
+      note_ru: Поле 50 Гц до 10 мТл до 24 мин снижало число дрожжей и замедляло рост (реферат).
+    - title: Hypomagnetic Field and Its Effect on the Growth and Survival of Microorganisms
+      doi: 10.3390/microorganisms13061362
+      year: 2025
+      relation: supports
+      note_en: 'Hypomagnetic chamber, 24 h to 7 days: S. cerevisiae growth inhibited by 23 %, reversible on
+        return to normal field (abstract).'
+      note_ru: 'Гипомагнитная камера, от 24 ч до 7 суток: рост S. cerevisiae подавлялся на 23 %, обратимо при
+        возврате к нормальному полю (реферат).'
+    - title: Complex impact of hypomagnetic fields on yeast growth, volatile components emissions, and cell
+        surface morphology
+      doi: 10.1128/spectrum.02677-26
+      year: 2026
+      relation: supports
+      note_en: 'Hypomagnetic exposure inhibited S. cerevisiae growth by up to 42 % in 10 mL cultures and not
+        in 250 mL cultures (abstract): culture volume modifies the response.'
+      note_ru: 'Гипомагнитное воздействие подавляло рост S. cerevisiae до 42 % в культурах 10 мл и не влияло
+        в 250 мл (реферат): объём культуры меняет отклик.'
+    against:
+    - title: Search for influence of 1.5 Tesla magnetic field on growth of yeast cells
+      doi: 10.1002/bem.2250150602
+      year: 1994
+      relation: fails-to-replicate
+      note_en: 'Hemocytometer cell densities over about seven divisions inside and outside an MRI field: no
+        convincing statistical evidence of an effect (abstract). Different exposure from the ASRP emitter.'
+      note_ru: 'Плотность клеток по гемоцитометру за около семи делений внутри и вне поля МРТ: убедительных
+        статистических признаков эффекта нет (реферат). Воздействие иное, чем у излучателя ASRP.'
+    - title: Assessment of 0.5 T static field exposure effect on yeast and HEK cells using electrorotation
+      doi: 10.1016/j.bpj.2013.01.063
+      year: 2013
+      relation: fails-to-replicate
+      note_en: After 48 h in a 0.5 T static field, electrorotation spectra of yeast did not differ from unexposed;
+        the abstract notes this extends earlier reports of no static-field effect on yeast. The endpoint is
+        electrical properties, not growth.
+      note_ru: После 48 ч в статическом поле 0,5 Тл спектры электровращения дрожжей не отличались от необлучённых;
+        в реферате отмечено, что это продолжает прежние сообщения об отсутствии эффекта статического поля на
+        дрожжи. Исход - электрические свойства, а не рост.
+    - title: High-frequency, high-intensity electromagnetic field effects on Saccharomyces cerevisiae conversion
+        yields and growth rates in a reverberant environment
+      doi: 10.1016/j.biortech.2018.03.130
+      year: 2018
+      relation: fails-to-replicate
+      note_en: In a characterised bioreactor, 900 and 2400 MHz exposure (about 6 and 3 V/m) did not significantly
+        change S. cerevisiae growth rate or ethanol yield (abstract).
+      note_ru: В охарактеризованном биореакторе воздействие 900 и 2400 МГц (около 6 и 3 В/м) не изменило значимо
+        скорость роста и выход этанола S. cerevisiae (реферат).
+    summary_en: 'No independent work on the ASRP hyperbolic field emitter or on its channels was found, so no
+      outside study tests the thesis directly, and no review or meta-analysis of field effects on yeast growth
+      was found. Related work on other fields is mixed: strong static, 50 Hz and hypomagnetic exposures report
+      changes in yeast growth or viability, while 1.5 T static, 0.5 T static and 900-2400 MHz
+      exposures report none. This literature neither supports nor refutes the thesis for this emitter, and the
+      studies differ in field type, dose and endpoint.'
+    summary_ru: 'Независимых работ по излучателю гиперболического поля ASRP и его каналам не найдено, поэтому
+      ни одно внешнее исследование не проверяет тезис напрямую; обзоров и метаанализов о влиянии полей на рост
+      дрожжей тоже не найдено. Работы по другим полям неоднозначны: сильные статические, 50 Гц и гипомагнитные
+      воздействия дают изменения роста, жизнеспособности или выхода этанола у дрожжей, а статические 1,5 Тл
+      и 0,5 Тл и 900-2400 МГц их не дают. Эта литература не подтверждает и не опровергает тезис для данного
+      излучателя, а работы различаются типом поля, дозой и исходом.'
+    checked_by: agent:sonnet:run-hyperbolic-saccharomyces-0801
+    checked_at: '2026-12-07'
 premises:
 - id: p-density-order
   claim_en: In the two cycles that have cell counts (cycles 2 and 3), CH17 shows more yeast cells per

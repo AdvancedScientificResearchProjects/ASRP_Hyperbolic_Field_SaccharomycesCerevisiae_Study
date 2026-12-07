@@ -168,6 +168,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0101
 - id: f-p1-thesis-readme-caveat-two-of-three-cycles
+  tier: core
+  basis: source-text
   claim_en: The study states that only two of three cycles agree, the data are pseudoreplicated, the p-values
     are descriptive and at least 5 cycles are needed.
   claim_ru: Исследование заявляет, что согласуются лишь два цикла из трёх, данные псевдоповторные, p-значения
@@ -176,7 +178,7 @@ findings:
   polarity: negative
   scope_en: Density batch
   scope_ru: Партия по плотности
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -229,6 +231,8 @@ findings:
   - Три цикла достаточно сопоставимы, чтобы считать их повторами одного эксперимента.
   - Исследование верно сообщает направление по циклам.
 - id: f-p1-thesis-readme-p-values-descriptive
+  tier: core
+  basis: source-text
   claim_en: The study states that its p-values are descriptive, shown for scale and direction only and
     not as formal proof.
   claim_ru: 'Исследование заявляет, что его p-значения описательные: показаны для масштаба и направления,
@@ -237,7 +241,7 @@ findings:
   polarity: 'null'
   scope_en: All p-values in the density report
   scope_ru: Все p-значения в отчёте по плотности
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -297,6 +301,8 @@ findings:
   - Описательные p-значения показывают лишь масштаб и направление.
   - Анализ на уровне цикла требует не менее пяти циклов, чтобы иметь мощность.
 - id: f-p1-thesis-readme-channel-label-from-journal
+  tier: core
+  basis: source-text
   claim_en: 'The study states that a photograph does not carry its condition: channel, medium, replicate
     and magnification come from a handwritten three-page lab journal transcribed into a mapping CSV, so
     every channel comparison rests on that transcription.'
@@ -307,7 +313,7 @@ findings:
   polarity: 'null'
   scope_en: Whole image set (990 photos, 81 mapping rows)
   scope_ru: Весь набор снимков (990 фото, 81 строка сопоставления)
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -361,6 +367,8 @@ findings:
   - Переписанный журнал соответствует физическому порядку образцов.
   - Ошибки сопоставления, если есть, случайны и не связаны с каналом.
 - id: f-p1-thesis-readme-numbers-reproduce-report
+  tier: core
+  basis: source-text
   claim_en: The study states that the numbers on its results page (per-channel field counts 82, 112, 110,
     94 and the 100x mean counts), recomputed from results/cv_analysis/white_counts.csv joined to data/photos/journal-mapping.csv,
     reproduce the density report; this checks the arithmetic and the join, not the imaging itself.
@@ -372,7 +380,7 @@ findings:
   polarity: positive
   scope_en: Cell-count table (398 fields)
   scope_ru: Таблица числа клеток (398 полей)
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -433,6 +441,8 @@ findings:
   - Собственный пересчёт исследования верен и сделан на закоммиченных файлах.
   - Воспроизведение числа из того же CSV не проверяет сам CSV.
 - id: f-p1-thesis-readme-analysed-data-single-batch
+  tier: core
+  basis: source-text
   claim_en: The study states that the only data analysed so far is a single batch of static microscopy
     photographs (3 cycles) that yields cell density, not fermentation and not viability.
   claim_ru: Исследование заявляет, что единственные проанализированные к настоящему времени данные - одна
@@ -442,7 +452,7 @@ findings:
   polarity: positive
   scope_en: Whole study
   scope_ru: Всё исследование
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -492,6 +502,8 @@ findings:
   - Репозиторий содержит все данные, которые проанализировало исследование.
   - Циклы 1-3 считаются одной партией съёмки.
 - id: f-p1-thesis-readme-registered-programme-fermentation
+  tier: core
+  basis: source-text
   claim_en: The study states that the registered programme is fermentation kinetics (gas production, turbidity,
     time to onset, summarised in three indices) and that the analysed density data is not that programme.
   claim_ru: Исследование заявляет, что зарегистрированная программа - кинетика ферментации (газообразование,
@@ -501,7 +513,7 @@ findings:
   polarity: 'null'
   scope_en: Registered plan versus analysed data
   scope_ru: Зарегистрированный план и проанализированные данные
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: n/a
   evidence:
@@ -558,6 +570,8 @@ findings:
   - README и страница OSF описывают одну программу.
   - Программа остаётся в плане и не оставлена.
 - id: f-p1-thesis-readme-first-batch-no-viability-stain
+  tier: core
+  basis: source-text
   claim_en: The study states that the first imaging batch used no viability stain and that staining, OD600
     measurements and fermentation outcomes remain pending.
   claim_ru: Исследование заявляет, что в первой партии снимков краситель жизнеспособности не использовался,
@@ -566,7 +580,7 @@ findings:
   polarity: negative
   scope_en: First batch
   scope_ru: Первая партия
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -625,6 +639,8 @@ findings:
   - Протокол первой партии верно описан исследованием.
   - Без красителя живые и мёртвые клетки на фото не различить.
 - id: f-p1-thesis-readme-fermentation-viability-untested
+  tier: core
+  basis: source-text
   claim_en: The study states that fermentation kinetics, viability and the channel 19 division-rate hypothesis
     have not been tested, and that the combined group CH17+CH19 is not shown.
   claim_ru: Исследование заявляет, что кинетика брожения, жизнеспособность и гипотеза скорости деления
@@ -633,7 +649,7 @@ findings:
   polarity: negative
   scope_en: Registered primary track
   scope_ru: Зарегистрированная основная ветка
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -689,6 +705,8 @@ findings:
   - Статус в README отражает полное состояние работы.
   - Неучтённых результатов нет.
 - id: f-p1-thesis-readme-only-density-signal-shown
+  tier: core
+  basis: source-text
   claim_en: The study states that what its files support is one preliminary density signal and that everything
     else, including the registered fermentation programme, is a plan.
   claim_ru: Исследование заявляет, что его файлы подтверждают один предварительный сигнал по плотности,
@@ -697,7 +715,7 @@ findings:
   polarity: negative
   scope_en: Whole study
   scope_ru: Всё исследование
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -746,6 +764,8 @@ findings:
   - Всё остальное в README - план, прогноз или IP-притязание.
   - Файлы - вся доказательная база.
 - id: f-p1-thesis-readme-results-do-not-establish-effect
+  tier: core
+  basis: source-text
   claim_en: The study states that its results come from one imaging batch and do not establish a reproducible
     effect.
   claim_ru: Исследование заявляет, что его результаты получены из одной партии снимков и не устанавливают
@@ -754,7 +774,7 @@ findings:
   polarity: negative
   scope_en: Whole study
   scope_ru: Всё исследование
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -1097,6 +1117,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0101
 - id: f-p1-thesis-readme-readme-reproducible-vs-report
+  tier: core
+  basis: source-text
   claim_en: The study states that the earlier README says the effect is "reproducible" while the density
     report says "not yet a reproducible effect", and that the report is the stricter source.
   claim_ru: Исследование заявляет, что более ранний README называет эффект «воспроизводимым», тогда как
@@ -1105,7 +1127,7 @@ findings:
   polarity: negative
   scope_en: Earlier README versus report conclusion
   scope_ru: Прежний README и вывод отчёта
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -1369,6 +1391,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0101
 - id: f-p1-thesis-readme-blinding-at-scoring-only
+  tier: core
+  basis: source-text
   claim_en: The study states that blinding is applied at scoring only, channel attribution comes from
     a handwritten journal and there is no randomisation record, although the registered design says randomized
     double-blind.
@@ -1379,7 +1403,7 @@ findings:
   polarity: negative
   scope_en: Design of the analysed batch
   scope_ru: Дизайн проанализированной партии
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -1939,6 +1963,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0101
 - id: f-p2-density-results-count-ch17-plus83
+  tier: core
+  basis: study-text
   claim_en: At 100x, cycles 2-3, the mean cyto2 cell count per field is 205 for CH17 against 112 for control
     CH0 (+83 %).
   claim_ru: При 100x в циклах 2-3 средний счёт клеток cyto2 на поле равен 205 для CH17 против 112 в контроле
@@ -2017,6 +2043,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-count-ch21-minus21
+  tier: core
+  basis: study-text
   claim_en: At 100x, cycles 2-3, the mean cyto2 cell count per field is 88 for CH21 against 112 for control
     (-21 %).
   claim_ru: При 100x в циклах 2-3 средний счёт клеток cyto2 на поле равен 88 для CH21 против 112 в контроле
@@ -2096,6 +2124,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-count-ch19-equals-control
+  tier: core
+  basis: study-text
   claim_en: 'At 100x the mean cyto2 cell count for CH19 (118) is close to control (112, +5 %): no count
     difference is seen for CH19.'
   claim_ru: 'При 100x средний счёт клеток cyto2 для CH19 (118) близок к контролю (112, +5 %): различия
@@ -2169,6 +2199,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-count-order
+  tier: core
+  basis: study-text
   claim_en: 'By cyto2 count at 100x the channel order is CH17 > CH19 ~ CH0 > CH21: CH17 densest, CH21
     below control.'
   claim_ru: 'По счёту cyto2 при 100x порядок каналов: CH17 > CH19 ~ CH0 > CH21: CH17 самый плотный, CH21
@@ -2179,7 +2211,7 @@ findings:
     are pseudoreplicates within a cycle
   scope_ru: Число клеток в поле 100x (cyto2), только циклы 2 и 3; около 400 полей; масштабной линейки
     нет; поля внутри цикла - псевдореплики
-  record_status: proven
+  record_status: stated
   evidence_level: E1
   design: observational
   evidence:
@@ -2282,6 +2314,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-percycle-rank
+  tier: core
+  basis: study-text
   claim_en: 'In both cycles with 100x counts (2 and 3), CH17 ranks first and CH21 ranks fourth by cyto2
     count (cycle 2: CH0 95, CH17 226, CH19 94, CH21 64; cycle 3: 128, 191, 137, 109).'
   claim_ru: 'В обоих циклах со счётом при 100x (2 и 3) CH17 стоит первым, CH21 четвёртым по счёту cyto2
@@ -2290,7 +2324,7 @@ findings:
   polarity: positive
   scope_en: Two cycles only; the cycle is the replicate unit
   scope_ru: Только два цикла; цикл - единица репликации
-  record_status: proven
+  record_status: stated
   evidence_level: E2
   design: observational
   evidence:
@@ -2350,6 +2384,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-count-n2-cycles
+  tier: core
+  basis: study-text
   claim_en: The count effect rests on N = 2 cycles, because cyto2 counts exist only for 100x fields, which
     are present in cycles 2 and 3 only; at the replicate level it is untestable.
   claim_ru: 'Эффект по счёту опирается на N = 2 цикла: счёт cyto2 есть только для полей 100x, а они есть
@@ -2412,6 +2448,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-cycle1-reversal
+  tier: core
+  basis: study-text
   claim_en: In cycle 1 (occupancy, the only metric available there) CH21 is the densest channel (0.246,
     +74 % vs control 0.141) and CH17 is second, which inverts both headline claims.
   claim_ru: 'В цикле 1 (занятость - единственная метрика там) CH21 самый плотный канал (0,246, +74 % к
@@ -2477,6 +2515,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-cycle1-robust
+  tier: core
+  basis: study-text
   claim_en: Within cycle 1, the reversal (CH21 denser than control) holds on all three CV density metrics,
     with per-field P(CH21 > CH0) of about 81-83 %.
   claim_ru: Внутри цикла 1 обращение порядка (CH21 плотнее контроля) сохраняется по всем трём CV-метрикам
@@ -2485,7 +2525,7 @@ findings:
   polarity: negative
   scope_en: Within cycle 1; CV metrics share the same pixels
   scope_ru: Внутри цикла 1; CV-метрики используют одни и те же пиксели
-  record_status: proven
+  record_status: stated
   evidence_level: E1
   design: observational
   evidence:
@@ -2528,6 +2568,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-cycle1-protocol
+  tier: core
+  basis: source-text
   claim_en: The density report states that cycle 1 used a different imaging protocol (no magnification
     split, n = 24 control fields, absolute occupancy about 0.14 against about 0.45 in cycles 2-3), so
     its comparability with the later cycles is limited.
@@ -2587,6 +2629,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-two-of-three
+  tier: core
+  basis: study-text
   claim_en: Two of three cycles support the CH17-up / CH21-down ordering; one of three contradicts it
     (sign-flipped).
   claim_ru: Два из трёх циклов поддерживают порядок CH17 вверх / CH21 вниз; один из трёх ему противоречит
@@ -2595,7 +2639,7 @@ findings:
   polarity: negative
   scope_en: Three cycles, one imaging protocol change
   scope_ru: Три цикла, смена протокола съёмки
-  record_status: proven
+  record_status: stated
   evidence_level: E1
   design: observational
   evidence:
@@ -2650,6 +2694,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-llm-order
+  tier: core
+  basis: source-text
   claim_en: The density report states that the blind LLM score, pooled over cycles 1-3, ranks CH17 highest
     (median estimate 500, +61 %) and CH21 lowest (200, -35 %) against control 310 (CH19 290, -6 %); the
     LLM is a scoring pipeline separate from the CV methods but reads the same photographs, and its CH19/control
@@ -2664,7 +2710,7 @@ findings:
     per results/llm_full/llm_full.json); channel hidden
   scope_ru: 920 полей из циклов 1-3 (оба увеличения вместе), по одному проходу LLM на поле (claude-opus-4-8
     по results/llm_full/llm_full.json); канал скрыт
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -2739,6 +2785,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-agreement-100x
+  tier: core
+  basis: study-text
   claim_en: 'At 100x the three methods agree strongly per field: Spearman rho is 0.88 (cyto2 count with
     occupancy, n = 398), 0.89 (occupancy with LLM, n = 376) and 0.81 (cyto2 count with LLM, n = 376).'
   claim_ru: 'При 100x три метода сильно согласуются по полям: ρ Спирмена 0,88 (счёт cyto2 и занятость,
@@ -2747,7 +2795,7 @@ findings:
   polarity: positive
   scope_en: Per-field, 100x; fields are pseudoreplicates
   scope_ru: По полям, 100x; поля - псевдоповторы
-  record_status: proven
+  record_status: stated
   evidence_level: E1
   design: observational
   evidence:
@@ -2803,6 +2851,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-agreement-10x
+  tier: core
+  basis: study-text
   claim_en: At 10x agreement between occupancy and LLM weakens to Spearman rho = 0.62 (n = 370); the study
     attributes this to confluent lawns being hard to quantify by counting or by eye.
   claim_ru: При 10x согласие между занятостью и LLM ослабевает до rho Спирмена = 0,62 (n = 370); исследование
@@ -2811,7 +2861,7 @@ findings:
   polarity: positive
   scope_en: 10x fields
   scope_ru: По полям, 10x; поля - псевдоповторы
-  record_status: proven
+  record_status: stated
   evidence_level: E1
   design: observational
   evidence:
@@ -2866,6 +2916,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-methods-not-independent
+  tier: core
+  basis: source-text
   claim_en: 'The three methods are method-independent but not observation-independent: all three read
     the same photographs and the two CV methods run on identical pixels, so their agreement guards against
     an algorithm artefact, not against a shared imaging confound (focus, dilution, session).'
@@ -2876,7 +2928,7 @@ findings:
   polarity: negative
   scope_en: null
   scope_ru: null
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -3066,6 +3118,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-pseudoreplication
+  tier: core
+  basis: source-text
   claim_en: Fields within an experiment cycle are technical sub-samples (pseudoreplicates), so per-field
     p-values (Kruskal-Wallis p < 1e-4) are inflated and descriptive only; evidence rests on consistency
     across cycles, magnifications and methods.
@@ -3076,7 +3130,7 @@ findings:
   polarity: negative
   scope_en: All per-field statistics of the batch
   scope_ru: Вся статистика по полям партии
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -3152,13 +3206,15 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-count-undercount
+  tier: core
+  basis: source-text
   claim_en: The study states that cyto2 undercounts by about 40 % in dense fields.
   claim_ru: Исследование утверждает, что cyto2 недосчитывает около 40 % клеток в плотных полях.
   type: observation
   polarity: negative
   scope_en: Dense 100x fields
   scope_ru: Плотные поля 100x
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: observational
   evidence:
@@ -3248,6 +3304,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-no-scale-bar
+  tier: core
+  basis: study-text
   claim_en: The images have no scale bar, so densities are relative (cells per field, occupancy fraction),
     not cells per mL or per micrometre.
   claim_ru: На снимках нет масштабной линейки, поэтому плотности относительные (клеток на поле, доля занятости),
@@ -3302,6 +3360,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-no-viability
+  tier: core
+  basis: study-text
   claim_en: The analysed batch has no vital stain, so the live/dead fraction is not assessed; the density
     result says nothing about viability.
   claim_ru: В проанализированной партии нет витального красителя, поэтому доля живых и мёртвых не оценена;
@@ -3356,6 +3416,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-confound-not-excluded
+  tier: core
+  basis: study-text
   claim_en: Per-channel imaging confounds (focus, dilution, session) are not fully excluded.
   claim_ru: Возможные различия съёмки по каналам (фокус, разведение, сессия) полностью не исключены.
   type: observation
@@ -3410,6 +3472,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-confirmation-needs-5
+  tier: core
+  basis: source-text
   claim_en: The study states that confirmation needs at least 5 cycles under a single imaging protocol;
     until then the signal is directional and preliminary, not confirmatory.
   claim_ru: Исследование заявляет, что для подтверждения нужно не менее 5 циклов при едином протоколе
@@ -3418,7 +3482,7 @@ findings:
   polarity: 'null'
   scope_en: Report verdict; no power calculation for the five-cycle figure is in the repository
   scope_ru: Вывод отчёта; расчёта мощности для числа в пять циклов в репозитории нет
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -3465,6 +3529,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-combined-evidence-verdict
+  tier: core
+  basis: source-text
   claim_en: 'The study''s own verdict: the density result is a directional signal in cycles 2-3, not yet
     a reproducible effect, because it rests on 3 cycles (only 2 with count data), one of which contradicts
     it.'
@@ -3475,7 +3541,7 @@ findings:
   polarity: 'null'
   scope_en: null
   scope_ru: null
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: expert-opinion
   evidence:
@@ -3697,6 +3763,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-ch19-count-expected
+  tier: core
+  basis: source-text
   claim_en: After the v2 correction the study frames CH19 count equal to control as the expected outcome
     and not a null finding, because the CH19 hypothesis is kinetic and morphological (division rate and
     cell shape), not a density increase.
@@ -3707,7 +3775,7 @@ findings:
   polarity: 'null'
   scope_en: CH19, count at 100x
   scope_ru: CH19, счёт при 100x
-  record_status: stated
+  record_status: proven
   evidence_level: E0
   design: theoretical
   evidence:
@@ -3756,6 +3824,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-ch19-area
+  tier: core
+  basis: study-text
   claim_en: CH19 cells are about 7.6 % smaller in mean area than control (n = 110 vs 82 fields, p about
     6e-5, descriptive).
   claim_ru: Клетки CH19 примерно на 7,6 % меньше контроля по средней площади (n = 110 против 82 полей,
@@ -3820,6 +3890,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-area-all-channels-smaller
+  tier: core
+  basis: study-text
   claim_en: Every field channel has smaller mean cell area than control (CH17 -12.7 %, CH19 -7.6 %, CH21
     -6.1 %), so the area reduction is not specific to CH19.
   claim_ru: Все каналы с полем имеют меньшую среднюю площадь клеток, чем контроль (CH17 -12,7 %, CH19
@@ -3887,6 +3959,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-ch19-not-elongated
+  tier: core
+  basis: study-text
   claim_en: 'CH19 cells are not more elongated than control: eccentricity is marginally lower (0.544 vs
     0.560, p = 0.039) and aspect ratio is flat (1.246 vs 1.256, not significant), the opposite of the
     thinner-cell prediction.'
@@ -3897,7 +3971,7 @@ findings:
   polarity: negative
   scope_en: 100x, 110 vs 82 fields, endpoint
   scope_ru: 100x, 110 против 82 полей, конечная точка
-  record_status: proven
+  record_status: stated
   evidence_level: E1
   design: observational
   evidence:
@@ -3943,6 +4017,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-ch19-budding-flat
+  tier: core
+  basis: study-text
   claim_en: 'The division-rate proxy for CH19 is flat: blind LLM budding score differs by about -0.01
     on a 0-3 scale (n = 104) and cyto2 solidity is 0.023 vs 0.016.'
   claim_ru: 'Прокси скорости деления для CH19 плоский: оценка почкования слепой LLM отличается примерно
@@ -3951,7 +4027,7 @@ findings:
   polarity: 'null'
   scope_en: Single endpoint snapshot
   scope_ru: Одна конечная точка
-  record_status: proven
+  record_status: stated
   evidence_level: E1
   design: observational
   evidence:
@@ -3993,6 +4069,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-ch19-verdict-unsupported
+  tier: core
+  basis: study-text
   claim_en: On this endpoint dataset neither the thinner / elongated-cell prediction nor accelerated division
     for CH19 is supported.
   claim_ru: На этих конечных данных для CH19 не поддержано ни предсказание о более тонких и вытянутых
@@ -4050,6 +4128,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-ch19-kinetic-untestable
+  tier: core
+  basis: source-text
   claim_en: The study states that the CH19 kinetic hypothesis (division rate) cannot be tested from its
     static endpoint images and needs OD600 doubling time and time-lapse.
   claim_ru: Исследование утверждает, что кинетическую гипотезу CH19 (скорость деления) нельзя проверить
@@ -4058,7 +4138,7 @@ findings:
   polarity: negative
   scope_en: null
   scope_ru: null
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -4241,6 +4321,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-area-not-diagnostic
+  tier: core
+  basis: source-text
   claim_en: The study states that the 7.6 % CH19 area reduction is consistent with, but not diagnostic
     of, faster division, and that a single-timepoint budding fraction cannot separate faster division
     from G2/M arrest.
@@ -4444,6 +4526,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-journal-mapping-coverage
+  tier: core
+  basis: study-text
   claim_en: The channel, medium, cycle and magnification of the fields are taken from a transcribed handwritten
     lab journal, cross-verified at 99.5 % coverage; the originals are not in the repository.
   claim_ru: Канал, среда, цикл и увеличение полей взяты из переписанного рукописного лабораторного журнала,
@@ -4503,6 +4587,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0102
 - id: f-p2-density-results-no-fermentation-data
+  tier: core
+  basis: study-text
   claim_en: No fermentation, gas, OD600 or kinetic data exist in the repository, although the README names
     fermentation rate, gas production and onset (indices FAI, FDI, FPI) as the primary outcome.
   claim_ru: В репозитории нет данных о ферментации, газе, OD600 и кинетике, хотя README называет первичным
@@ -6660,6 +6746,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0104
 - id: f-p4-archive-fieldlit-reproducible-directional-effect
+  tier: core
+  basis: source-text
   claim_en: The README reports a reproducible directional effect of field channels on yeast cell density
     across three image-analysis methods, reproducible in 2 of 3 cycles; the same README says cycle 1 reverses
     the ordering and the data are pseudoreplicated.

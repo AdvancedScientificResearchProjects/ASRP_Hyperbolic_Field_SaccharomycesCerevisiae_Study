@@ -1,0 +1,65 @@
+standard: asrp-knowledge/1.1
+run_id: run-hyperbolic-saccharomyces-0801
+date: '2026-12-07'
+corner: hyperbolic-saccharomyces
+step: sources
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-sources-appraisal/1.1
+inputs:
+- path: knowledge/findings.yaml
+  sha256: 896e8db04c4175620664b625d0a1100486aac086cee191f4e4fe3582515dfd1e
+- path: knowledge/sources.yaml
+  sha256: 899d886a5dd3bd43f9fc6ba8a478d71ea767da42154296ea3eaa100f16eab540
+- path: knowledge/argument.yaml
+  sha256: 815ae33ceed59f50e777f365996442dbb59142866406e6e9b7f3f5abe6221536
+- path: README.md
+  sha256: 02209f684755f06a4f25978a8d5953fc1e1da05f72203e31d0bbe30bf0243835
+- path: OSF_PREREGISTRATION.md
+  sha256: 6dab0f198ffba73e1290422f86260306cccdc9e89601afae4c6ec5cb8b530ae8
+- path: guide/EVIDENCE.md
+  sha256: 07c475d68a2a15cfe1c6bc5d9f5bbb8a7a479df11fd7c81822154402ab88a656
+- path: guide/RESULTS.md
+  sha256: 28d0dd3d0965fb28fe52ed1e5526a87633cf4228a58e5b2facedc65142028e1a
+- path: guide/OPEN.md
+  sha256: a0933bd18c298aaa680a19e30e6275e1f77a3ce3e8f55198baa3c497d89d860d
+- path: guide/DATA.md
+  sha256: 7554806f8fa2df504033e5580c529ddfb55bfec48595000375f0aa642345eb1f
+- path: reports/2026-06-09_density-analysis/report_en.md
+  sha256: 85ffe31727c02a96b370f26d673bfb5aadeb11dd62bab97ab8b8ce6d177240f9
+- path: reports/experiment_protocol_en.md
+  sha256: e88b431ca7dc95ccba5b67bf2d280533d3aded2f92b1172a6e56a3e1e712df16
+- path: archive/README_2026-11-19_pre-showcase.md
+  sha256: 5edb6b5f87c8d43caafc64d4f12f293f01ad5f2073e84ef33c71b0c8f4922416
+- path: knowledge/files/lazic2018/paper.txt
+  sha256: d8eb2e58e8870124ffb6c3f0e8144ecc23a35738b5cb0b913333e46f09c0ebd8
+- path: knowledge/files/spearman1904/paper.txt
+  sha256: d1aa5e1e2c54c34ce7aa4a31ed53fc61b37dcb2503972df6e9335db558baa0b8
+- path: knowledge/files/student1907/paper.txt
+  sha256: 0e4cfd20d45e494a0b9a003817b8b05af5634ffbdb3313a725d997543c982979
+outputs:
+- path: knowledge/sources.yaml
+  sha256: f61b6a1ce79da69ff06d193e32054a8128f438840ff8af17a5bbbfd73cb7d683
+- path: knowledge/findings.yaml
+  sha256: 103bbdecab7ce4c7a939be5976871315ee33662b8bbf5ab6f0b9a8da0b97adbe
+- path: knowledge/argument.yaml
+  sha256: 9010cbff95488a755da13edda330e60b60730c3faeb7b0356f83bfc9712eb434
+counts:
+  appraised: 9
+  full_text: 7
+  abstract: 2
+  metadata_only: 0
+  followups: 4
+  thesis_context: true
+  findings_upgraded_to_source_text: 21
+  context_for: 5
+  context_against: 3
+notes: 'Appraisal of the 9 sources under 44 core findings (4 external: lazic2018, spearman1904, student1907
+  read in stored text, stringer2021cellpose abstract only; 5 own documents). Level 2 follow-up written for
+  the 4 external sources under critical premises; level 3 thesis.context with 5 for and 3 against (no independent
+  literature on the hyperbolic emitter exists; related EM-field yeast studies are mixed). 21 core findings
+  of the form ''the study states ...'' whose quote was verified verbatim at path:line in an own document were
+  set to basis source-text; numeric/data findings stay study-text. record_status and evidence_level untouched.
+  OpenAlex cited_by lists (50 per source) were obtained; the free OpenAlex budget was then exhausted (rate
+  limit), so title searches and abstracts came from Europe PMC. stringer2021cellpose has no 40 % undercount
+  claim in its abstract; citation_fidelity not-checked. No PDFs fetched; no new paper.txt stored.'

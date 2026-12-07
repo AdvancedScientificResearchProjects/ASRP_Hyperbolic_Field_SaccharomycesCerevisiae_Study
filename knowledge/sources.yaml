@@ -160,6 +160,53 @@ sources:
     not checked (no full text).'
   notes_ru: 'Связь с исследованием: исследование называет программный инструмент, а не его статью; уровень
     в sources.json: L3; вердикт в references/README.md: not checked (no full text).'
+  appraisal:
+    basis: abstract
+    design: n/a
+    n: null
+    control: unknown
+    blinding: unknown
+    preregistered: unknown
+    coi: unknown
+    effect:
+      size: trained on over 70,000 segmented objects; abstract reports no accuracy figures
+      ci: null
+      p: null
+    level: E1
+    citation_fidelity: not-checked
+    notes_en: 'Abstract (PubMed 33318659) read: a generalist deep-learning segmentation method trained on a
+      varied cell image set, with a 3D extension. The abstract says nothing about the cyto2 model, yeast, dense
+      fields or a 40 % undercount, so the paper cannot support or refute the study''s undercount figure, which
+      has no stated ground truth; only the tool''s existence is supported. Level E1 because only the abstract
+      was read.'
+    notes_ru: 'Прочитан реферат (PubMed 33318659): универсальный метод сегментации на основе глубокого обучения,
+      обученный на разнообразном наборе изображений клеток, с 3D-расширением. В реферате нет ничего о модели
+      cyto2, дрожжах, плотных полях и недосчёте 40 %, поэтому статья не подтверждает и не опровергает цифру
+      исследования, у которой нет заявленной эталонной разметки; подтверждено только существование инструмента.
+      Уровень E1, так как прочитан лишь реферат.'
+    appraised_by: agent:sonnet:run-hyperbolic-saccharomyces-0801
+    appraised_at: '2026-12-07'
+  followup:
+    status: not-tested
+    items:
+    - title: 'Cellpose 2.0: how to train your own model'
+      doi: 10.1038/s41592-022-01663-4
+      year: 2022
+      relation: supports
+      note_en: 'Abstract and stored full text: pretrained models can perform suboptimally on images unlike their
+        training data, and segmentation of very dense regions differs between model styles. By the same group,
+        so not independent.'
+      note_ru: 'Реферат и сохранённый полный текст: предобученные модели могут работать хуже на изображениях,
+        непохожих на обучающие, а сегментация очень плотных областей различается между стилями моделей. Та же
+        группа, поэтому не независимо.'
+    notes_en: No work found that tests cyto2 on yeast photographed through an eyepiece or checks the 40 % undercount.
+      The tool itself is widely used (5,170 citations in OpenAlex). The 50 most-cited citing works are applications;
+      none is a critique or retraction.
+    notes_ru: Работ, проверяющих cyto2 на дрожжах, снятых через окуляр, или цифру недосчёта 40 %, не найдено.
+      Сам инструмент широко используется (5170 цитирований в OpenAlex). Среди 50 наиболее цитируемых цитирующих
+      работ - применения; критики и отзыва нет.
+    checked_by: agent:sonnet:run-hyperbolic-saccharomyces-0801
+    checked_at: '2026-12-07'
 - id: pachitariu2022cellpose2
   kind: article
   title: 'Cellpose 2.0: how to train your own model'
@@ -482,6 +529,43 @@ sources:
     L3; вердикт в references/README.md: not checked (no full text). Полный текст хранится только как извлечённый
     текст (репозиторий запрещает коммитить PDF); адреса электронной почты авторов заменены на «[email
     removed]».'
+  appraisal:
+    basis: full-text
+    design: theoretical
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    effect:
+      size: null
+      ci: null
+      p: null
+    level: E1
+    citation_fidelity: matches
+    notes_en: 'Foundational method paper: defines rank correlation and shows that a correlation between two
+      series is distorted whenever both depend on the same third variable. The finding uses this general principle
+      by analogy (two image methods reading the same pixels share a possible imaging confound); the paper itself
+      is about psychological test scores and does not mention images. Level E1: argued and illustrated, not
+      an empirical test of the analogy.'
+    notes_ru: 'Основополагающая методическая статья: вводит ранговую корреляцию и показывает, что корреляция
+      двух рядов искажается, когда оба зависят от одной и той же третьей переменной. Находка применяет этот
+      общий принцип по аналогии (два метода по изображениям читают одни и те же пиксели и могут разделять общее
+      искажение съёмки); сама статья касается психологических тестов и об изображениях не говорит. Уровень E1:
+      принцип обоснован и проиллюстрирован, но аналогия эмпирически не проверена.'
+    appraised_by: agent:sonnet:run-hyperbolic-saccharomyces-0801
+    appraised_at: '2026-12-07'
+  followup:
+    status: not-tested
+    items: []
+    notes_en: Classical statistical result. The 50 most-cited citing works (titles only) are general methods
+      and applied papers; none is a critique or retraction, and no work on the specific claim (distortion by
+      a common third variable) was read.
+    notes_ru: Классический статистический результат. Среди 50 наиболее цитируемых цитирующих работ (только названия)
+      - общие методические и прикладные статьи; критики и отзыва нет, а работ именно по этому утверждению (искажение
+      общей третьей переменной) не прочитано.
+    checked_by: agent:sonnet:run-hyperbolic-saccharomyces-0801
+    checked_at: '2026-12-07'
 - id: tukey1949
   kind: article
   title: Comparing Individual Means in the Analysis of Variance
@@ -577,6 +661,66 @@ sources:
     L3; вердикт в references/README.md: matches. Работа также цитируется в репозитории краудфандинга (вне
     этого уголка). Полный текст хранится только как извлечённый текст (репозиторий запрещает коммитить
     PDF); адреса электронной почты авторов заменены на «[email removed]».'
+  appraisal:
+    basis: full-text
+    design: literature-review
+    n: 200
+    control: n/a
+    blinding: n/a
+    preregistered: unknown
+    coi: 'no'
+    effect:
+      size: 46% of 200 surveyed animal studies had pseudoreplication; 22% had genuine replication; 32% unclear
+      ci: '46%: 38-53%; 22%: 17-29%'
+      p: null
+    level: E2
+    citation_fidelity: matches
+    notes_en: 'Perspective article with a survey of 200 random animal experiments (2011-2016, parent-treated,
+      offspring-measured designs); it defines genuine replication versus pseudoreplication and shows that confusing
+      them inflates the apparent evidence. The study''s use (fields of one cycle are sub-samples, so per-field
+      p-values are inflated) matches the paper''s principle. Limits: the survey covers one animal design, not
+      cell-culture microscopy fields, and says nothing about yeast imaging.'
+    notes_ru: 'Статья-перспектива с обзором 200 случайных экспериментов на животных (2011-2016; воздействие
+      на родителей, измерение у потомства); определяет истинную репликацию и псевдорепликацию и показывает,
+      что их смешение завышает видимую силу доказательств. Использование в исследовании (поля одного цикла -
+      подвыборки, поэтому p-значения по полям завышены) соответствует принципу статьи. Ограничения: обзор охватывает
+      один тип плана на животных, а не поля микроскопии клеточных культур, и ничего не говорит о съёмке дрожжей.'
+    appraised_by: agent:sonnet:run-hyperbolic-saccharomyces-0801
+    appraised_at: '2026-12-07'
+  followup:
+    status: replicated
+    items:
+    - title: 'Pseudoreplication in physiology: More means less'
+      doi: 10.1085/jgp.202012826
+      year: 2021
+      relation: supports
+      note_en: Simulations show that treating cells from one animal as independent gives false positives; hierarchical
+        analysis fixes it.
+      note_ru: Симуляции показывают, что считать клетки одного животного независимыми даёт ложноположительные
+        результаты; иерархический анализ это устраняет.
+    - title: A Bayesian predictive approach for dealing with pseudoreplication
+      doi: 10.1038/s41598-020-59384-7
+      year: 2020
+      relation: supports
+      note_en: States that pseudoreplication inflates sample size and contributes to irreproducibility, and
+        offers a method for it.
+      note_ru: Указывает, что псевдорепликация завышает объём выборки и ведёт к невоспроизводимости, и предлагает
+        метод её учёта.
+    - title: 'SuperPlots: Communicating reproducibility and variability in cell biology'
+      doi: 10.1083/jcb.202001064
+      year: 2020
+      relation: supports
+      note_en: Says n for tests should count biological replicates, independent measurements from separate experiments.
+      note_ru: Указывает, что n в тестах должно считать биологические повторы, то есть независимые измерения
+        из отдельных экспериментов.
+    notes_en: The principle (pseudoreplication inflates evidence) is reproduced in later independent simulation
+      and methods papers; none of the 50 most-cited citing works (titles reviewed) is a critique or retraction.
+      The survey rate (46 %) was not re-measured by the works read.
+    notes_ru: Принцип (псевдорепликация завышает доказательства) воспроизведён в более поздних независимых работах
+      по симуляциям и методам; среди 50 наиболее цитируемых цитирующих работ (просмотрены названия) нет критики
+      или отзыва. Частота из обзора (46 %) прочитанными работами заново не измерялась.
+    checked_by: agent:sonnet:run-hyperbolic-saccharomyces-0801
+    checked_at: '2026-12-07'
 - id: lazic2010
   kind: article
   title: 'The problem of pseudoreplication in neuroscientific studies: is it affecting your analysis?'
@@ -753,6 +897,51 @@ sources:
     L3; вердикт в references/README.md: not checked (no full text). Работа также цитируется в репозитории
     краудфандинга (вне этого уголка). Полный текст хранится только как извлечённый текст (репозиторий
     запрещает коммитить PDF); адреса электронной почты авторов заменены на «[email removed]».'
+  appraisal:
+    basis: full-text
+    design: observational
+    n: 400
+    control: n/a
+    blinding: n/a
+    preregistered: 'no'
+    coi: unknown
+    effect:
+      size: cell counts per square fit a Poisson (exponential-series) distribution
+      ci: null
+      p: goodness-of-fit P = 0.37-0.72 in the tabulated fits
+    level: E2
+    citation_fidelity: matches
+    notes_en: 'Counts of yeast cells over 400 haemacytometer squares in four distributions are compared with
+      the binomial/Poisson law; the paper states that a drop may not represent the bulk liquid, so several drops
+      are normally taken. The finding uses this only as a qualifier (sampling error of a drop is a separate
+      source of variation from counting error). Limits: a small 1907 dataset (counts shown in tables), and the
+      study under appraisal does not cite it.'
+    notes_ru: 'Подсчёты клеток дрожжей по 400 квадратам гемоцитометра в четырёх распределениях сравниваются
+      с биномиальным/пуассоновским законом; в статье сказано, что капля может не представлять всю жидкость,
+      поэтому обычно берут несколько капель. Находка использует это лишь как уточнение (ошибка капли - отдельный
+      источник вариации от ошибки счёта). Ограничения: малый набор данных 1907 года (счёты приведены в таблицах);
+      исследование не цитирует эту работу.'
+    appraised_by: agent:sonnet:run-hyperbolic-saccharomyces-0801
+    appraised_at: '2026-12-07'
+  followup:
+    status: replicated
+    items:
+    - title: The contribution of simple random sampling to observed variations in faecal egg counts
+      doi: 10.1016/j.vetpar.2012.03.043
+      year: 2012
+      relation: supports
+      note_en: Abstract says Student's 1907 yeast haemocytometer counts conformed to a Poisson process and that
+        parasite egg counts do the same.
+      note_ru: В реферате сказано, что счёты дрожжей в гемоцитометре у Student (1907) соответствовали пуассоновскому
+        процессу и что счёты яиц паразитов тоже.
+    notes_en: Poisson behaviour of cell counts is routine textbook knowledge; one later paper abstract restates
+      it for another count type. No critique or retraction found among the 50 most-cited citing works (titles
+      reviewed).
+    notes_ru: Пуассоновское поведение счётов клеток - рутинное учебное знание; в одной более поздней статье
+      (реферат) оно подтверждено для другого типа счёта. Критики и отзыва среди 50 наиболее цитируемых цитирующих
+      работ (названия) не найдено.
+    checked_by: agent:sonnet:run-hyperbolic-saccharomyces-0801
+    checked_at: '2026-12-07'
 - id: holman2015
   kind: article
   title: 'Evidence of Experimental Bias in the Life Sciences: Why We Need Blind Data Recording'
@@ -1292,6 +1481,35 @@ sources:
   notes_ru: 'Собственный аналитический отчёт исследования: подсчёт клеток (CV), заполненность и слепая
     оценка LLM на 990 полях микроскопии, 3 цикла. Источник главного сигнала по плотности. Русская версия:
     report_ru.md.'
+  appraisal:
+    basis: full-text
+    design: observational
+    n: 3
+    control: 'yes'
+    blinding: single
+    preregistered: unknown
+    coi: 'yes'
+    effect:
+      size: 'cyto2 count per 100x field, cycles 2-3: CH17 205 vs control 112 (+83%), CH21 88 (-21%); cycle 1
+        occupancy reverses (CH21 +74%)'
+      ci: null
+      p: per-field Kruskal-Wallis p < 1e-4, descriptive only (pseudoreplicated)
+    level: E1
+    citation_fidelity: matches
+    notes_en: 'Read in full. One observational image batch (990 fields, 3 cycles, 4 channels, 2 media) scored
+      by cyto2, an occupancy score and a blind LLM; true replicates are the 3 cycles, and counts exist for only
+      2. Limits stated by the report itself: cycle 1 reverses the order under a different protocol, no scale
+      bar, channel labels come from a transcribed handwritten journal, blinding only at scoring, shared pixels,
+      ASRP-affiliated authors testing their own emitter. It is a preliminary directional signal, not a confirmed
+      effect.'
+    notes_ru: 'Прочитан целиком. Одна наблюдательная партия снимков (990 полей, 3 цикла, 4 канала, 2 среды),
+      оценённая cyto2, показателем заполненности и слепой LLM; настоящие повторы - 3 цикла, а подсчёт клеток
+      есть только для 2. Ограничения названы самим отчётом: цикл 1 меняет порядок на обратный при ином протоколе,
+      нет масштабной линейки, метки каналов взяты из переписанного рукописного журнала, ослепление только при
+      оценке, общие пиксели, авторы связаны с ASRP и проверяют собственный излучатель. Это предварительный направленный
+      сигнал, а не подтверждённый эффект.'
+    appraised_by: agent:sonnet:run-hyperbolic-saccharomyces-0801
+    appraised_at: '2026-12-07'
 - id: own-experiment-protocol
   kind: own-publication
   title: Experiment protocol (English/Russian), as kept in the study repository
@@ -1316,6 +1534,32 @@ sources:
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
   notes_en: 'Protocol of the cycles: media, replicates, failed sample, staining plan. Russian twin: experiment_protocol_ru.md.'
   notes_ru: 'Протокол циклов: среды, повторы, неудавшийся образец, план окрашивания. Русская версия: experiment_protocol_ru.md.'
+  appraisal:
+    basis: full-text
+    design: observational
+    n: 3
+    control: 'yes'
+    blinding: unknown
+    preregistered: unknown
+    coi: 'yes'
+    effect:
+      size: null
+      ci: null
+      p: null
+    level: E1
+    citation_fidelity: matches
+    notes_en: 'Read in full. It documents setup (4 channels, N and P media, 80 min exposure, Petri dishes, 3
+      cycles of freshly prepared samples), microscopy by phone through the eyepiece, the registered methylene
+      blue protocol and one excluded failed sample. It states that the first batch used no viability stain.
+      Limits: a protocol description with no data and no randomisation or blinding procedure; parameters were
+      extracted from a handwritten journal.'
+    notes_ru: 'Прочитан целиком. Описывает постановку (4 канала, среды N и P, экспозиция 80 мин, чашки Петри,
+      3 цикла со свежими образцами), микроскопию телефоном через окуляр, зарегистрированный протокол с метиленовым
+      синим и один исключённый неудавшийся образец. Указано, что в первой партии не было окраски на жизнеспособность.
+      Ограничения: это описание протокола без данных и без процедуры рандомизации и ослепления; параметры извлечены
+      из рукописного журнала.'
+    appraised_by: agent:sonnet:run-hyperbolic-saccharomyces-0801
+    appraised_at: '2026-12-07'
 - id: own-osf-preregistration-file
   kind: own-publication
   title: 'OSF_PREREGISTRATION.md: preregistration text kept in the repository (first committed 2026-06-10,
@@ -1345,6 +1589,32 @@ sources:
   notes_ru: 'Копия текста регистрации в репозитории: 11 гипотез, дизайн, план анализа. Исследование само
     отмечает, что файл добавлен после получения данных, поэтому сам по себе он не является регистрацией
     до данных (guide/EVIDENCE.md). Связанная запись: asrp2026yeast-osf.'
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: 'no'
+    coi: 'yes'
+    effect:
+      size: null
+      ci: null
+      p: null
+    level: E1
+    citation_fidelity: matches
+    notes_en: 'Read in full (144 lines). The in-repository file lists hypotheses, outcomes, design (RCT, double-blind,
+      N = 25-50), and an analysis plan (LME, Tukey), but it was first committed on 2026-06-10, after the data
+      and the density report, and contains an observed result inside its key elements (''found: raises cell
+      count x1.6-1.8''). The registration DOI is pending and the frozen April OSF text is not in the repository,
+      so it cannot show that hypotheses were fixed before the data (hence preregistered: no for this file).'
+    notes_ru: 'Прочитан целиком (144 строки). Файл в репозитории перечисляет гипотезы, исходы, план (RCT, двойное
+      слепое, N = 25-50) и анализ (LME, Тьюки), но впервые закоммичен 2026-06-10, после данных и отчёта по плотности,
+      и содержит уже полученный результат в ключевых элементах (''found: raises cell count x1.6-1.8''). DOI
+      регистрации не выдан, а исходный апрельский текст OSF в репозитории отсутствует, поэтому файл не доказывает,
+      что гипотезы зафиксированы до данных (отсюда preregistered: no для этого файла).'
+    appraised_by: agent:sonnet:run-hyperbolic-saccharomyces-0801
+    appraised_at: '2026-12-07'
 - id: own-study-guide
   kind: own-publication
   title: Study guide pages (guide/*.md) and README of the repository, status preliminary
@@ -1370,6 +1640,31 @@ sources:
     NAVIGATION and the two READMEs. They state the thesis and the claimed-versus-shown ledger.
   notes_ru: Страницы руководства STUDY, DESIGN, DATA, RESULTS, EVIDENCE, OPEN, ECOSYSTEM, ETHICS, GLOSSARY,
     FIGURES, NAVIGATION и два README. Они излагают тезис и реестр заявленного и показанного.
+  appraisal:
+    basis: full-text
+    design: n/a
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: 'yes'
+    effect:
+      size: null
+      ci: null
+      p: null
+    level: E1
+    citation_fidelity: matches
+    notes_en: Read README, RESULTS, EVIDENCE, OPEN and the DATA excerpt in full; other guide pages only by search.
+      The guide restates the density report, adds a claimed-versus-shown ledger with path:line sources and recomputed
+      counts (tools/facts.py), and lists ten repository inconsistencies. Strong on candour about limits; it
+      holds no new data, and the recomputation checks arithmetic and the join, not the imaging.
+    notes_ru: Полностью прочитаны README, RESULTS, EVIDENCE, OPEN и выдержка DATA; остальные страницы руководства
+      - только поиском. Руководство пересказывает отчёт по плотности, добавляет реестр заявленного и показанного
+      с источниками path:line и пересчитанными числами (tools/facts.py) и перечисляет десять несоответствий
+      в репозитории. Откровенно о границах; новых данных не содержит, а пересчёт проверяет арифметику и соединение
+      таблиц, но не съёмку.
+    appraised_by: agent:sonnet:run-hyperbolic-saccharomyces-0801
+    appraised_at: '2026-12-07'
 - id: own-archive-readme-2026-11-19
   kind: own-publication
   title: Archived earlier README (pre-showcase), 2026-11-19
@@ -1396,6 +1691,32 @@ sources:
     directional effect" that the study later corrected.
   notes_ru: Прежний README с зарегистрированной программой, номером патентной заявки и утверждением о
     «воспроизводимом направленном эффекте», которое исследование позднее скорректировало.
+  appraisal:
+    basis: abstract
+    design: n/a
+    n: null
+    control: unknown
+    blinding: unknown
+    preregistered: unknown
+    coi: 'yes'
+    effect:
+      size: null
+      ci: null
+      p: null
+    level: E0
+    citation_fidelity: matches
+    notes_en: Only the passages cited by findings (lines 66, 187, 204, 311, 402, 469) and their context were
+      read, not the full 715 lines. This earlier README states a double-blind RCT with N = 25-50 and five groups,
+      an OD600 mixed-model plan, a 'reproducible directional effect' on density, and a patent application number.
+      The data in the repository show four groups, blinding at scoring only and no fermentation data, so these
+      are claims without support (E0); the study later corrected the wording.
+    notes_ru: Прочитаны только места, на которые ссылаются находки (строки 66, 187, 204, 311, 402, 469), и их
+      контекст, а не все 715 строк. Прежний README заявляет двойное слепое RCT с N = 25-50 и пятью группами,
+      план смешанной модели по OD600, 'воспроизводимый направленный эффект' по плотности и номер патентной заявки.
+      Данные в репозитории показывают четыре группы, ослепление только при оценке и отсутствие данных по брожению,
+      поэтому это утверждения без подтверждения (E0); позже исследование исправило формулировку.
+    appraised_by: agent:sonnet:run-hyperbolic-saccharomyces-0801
+    appraised_at: '2026-12-07'
 - id: own-microscopy-batch-2026-04
   kind: internal-experiment
   title: 'Microscopy batch: 990 yeast fields, 3 experiment cycles, control CH0 and channels CH17/CH19/CH21
