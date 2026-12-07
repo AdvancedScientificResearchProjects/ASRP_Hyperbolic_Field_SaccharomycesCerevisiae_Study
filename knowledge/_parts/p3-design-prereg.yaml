@@ -1,0 +1,2266 @@
+- id: f-p3-design-prereg-osf-registered-2026-04-04
+  claim_en: The in-repository OSF registration page states that the study was registered on OSF (project osf.io/vxkum) on
+    2026-04-04, before data collection.
+  claim_ru: Страница регистрации OSF в репозитории сообщает, что исследование зарегистрировано на OSF (проект osf.io/vxkum)
+    2026-04-04, до сбора данных.
+  type: observation
+  polarity: positive
+  scope_en: Statement of the study about itself; the OSF page was not fetched or archived; the repository copy was committed
+    after the data.
+  scope_ru: Утверждение исследования о самом себе; страница OSF не загружалась и не архивировалась; копия в репозитории внесена
+    после данных.
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:14
+    quote: '| **Date Registered / Дата Регистрации** | 2026-04-04 |'
+    relation: supports
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:3
+    quote: '**THIS STUDY WAS PREREGISTERED BEFORE DATA COLLECTION:**'
+    relation: supports
+  - source: own-study-guide
+    locator: guide/DESIGN.md:34
+    quote: The repository's own copy of the registration was first committed after the data
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A time-stamped OSF registry snapshot dated after the first image capture (the dated photographs start
+    2026-04-19, and 792 images carry no date) would refute the claim that registration came before data.
+  falsifiable_by_ru: Снимок реестра OSF с отметкой времени позже первой съёмки опровергнет тезис о регистрации до данных (датированные
+    фото начинаются 2026-04-19, 792 снимка без даты).
+  alternatives_en:
+  - The text in the repository was written after the data and only carries the registered date; the registered content may
+    differ from the repository copy.
+  alternatives_ru:
+  - Текст в репозитории написан после данных и лишь воспроизводит дату регистрации; зарегистрированное содержание может отличаться
+    от копии.
+  assumptions_en:
+  - The OSF project osf.io/vxkum exists and its registration timestamp equals 2026-04-04.
+  assumptions_ru:
+  - Проект OSF osf.io/vxkum существует, отметка времени регистрации равна 2026-04-04.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-registration-doi-pending
+  claim_en: The registration has no DOI yet and is not archived on archive.org.
+  claim_ru: У регистрации пока нет DOI, она не заархивирована на archive.org.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:13
+    quote: '| **Registration DOI** | [TBD — pending] / [Ожидается] |'
+    relation: supports
+  - source: own-study-guide
+    locator: guide/ECOSYSTEM.md:36
+    quote: '| **Status** | Registered (per the README); registration DOI still pending, not archived |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-osf-accepted-2026-04-07
+  claim_en: The OSF registration was submitted on Apr 4, 2026 and accepted on Apr 7, 2026.
+  claim_ru: Регистрация OSF подана 4 апреля 2026 и принята 7 апреля 2026.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-study-guide
+    locator: guide/ECOSYSTEM.md:42
+    quote: '| **Date accepted** | Apr 7, 2026 |'
+    relation: supports
+  - source: own-study-guide
+    locator: guide/ECOSYSTEM.md:41
+    quote: '| **Date submitted** | Apr 4, 2026 |'
+    relation: supports
+  - source: own-experiment-protocol
+    locator: reports/experiment_protocol_en.md:112
+    quote: (registered Apr 4, 2026; accepted Apr 7, 2026)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-registered-title-differs
+  claim_en: The registered title speaks of cell dynamics and morphology, while the README subtitle speaks of fermentation
+    dynamics; the guide hypotheses H1-H3 and the primary outcomes in DESIGN.md are about fermentation, whereas the registration
+    page lists cell count, occupancy and LLM density score as primary outcomes.
+  claim_ru: Зарегистрированное название говорит о динамике и морфологии клеток, а подзаголовок README - о динамике ферментации;
+    гипотезы H1-H3 и первичные исходы в DESIGN.md относятся к ферментации, а на странице регистрации первичные исходы - счёт
+    клеток, занятость и оценка плотности LLM.
+  type: observation
+  polarity: negative
+  scope_en: Two documents of the same study describe different primary outcomes.
+  scope_ru: Два документа одного исследования описывают разные первичные исходы.
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-study-guide
+    locator: guide/ECOSYSTEM.md:46
+    quote: The registered title ("... Cell Dynamics and Morphology") differs from the README subtitle ("... Fermentation Dynamics").
+    relation: supports
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:87
+    quote: '| **Cell count per field / Счёт клеток на кадр** |'
+    relation: supports
+  - source: own-study-guide
+    locator: guide/DESIGN.md:152
+    quote: '| **Fermentation activity (rate)** | Observable gas production and turbidity changes over time |'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: One registered primary-outcome list that matches both documents would remove the mismatch.
+  falsifiable_by_ru: Единый зарегистрированный список первичных исходов, совпадающий с обоими документами, снимет расхождение.
+  alternatives_en:
+  - DESIGN.md hypotheses follow an earlier README text, while the registration page follows the later protocol.
+  alternatives_ru:
+  - Гипотезы DESIGN.md взяты из раннего README, страница регистрации - из позднего протокола.
+  assumptions_en:
+  - Both documents claim to describe the same OSF registration.
+  assumptions_ru:
+  - Оба документа заявляют, что описывают одну регистрацию OSF.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-design-type
+  claim_en: 'Registered design: randomized, double-blind, controlled; channel is a between-subjects factor, medium (N/P) and
+    cycle are within-subjects factors.'
+  claim_ru: 'Зарегистрированный дизайн: рандомизированный, двойной слепой, контролируемый; канал - межсубъектный фактор, среда
+    (N/P) и цикл - внутрисубъектные факторы.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:57
+    quote: Randomized, double-blind, controlled; between-subjects (channel) × within-subjects (media N/P, cycle)
+    relation: supports
+  - source: own-study-guide
+    locator: guide/DESIGN.md:18
+    quote: '| **Study type** | Randomized Controlled Experiment, double-blind (as registered) |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-randomization-rng
+  claim_en: 'Registered randomization: simple random assignment by a random-number generator at sample level.'
+  claim_ru: 'Зарегистрированная рандомизация: простое случайное распределение генератором случайных чисел на уровне образца.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:118
+    quote: '| **Randomization / Рандомизация** | Simple random assignment via RNG at sample level'
+    relation: supports
+  - source: own-study-guide
+    locator: guide/DESIGN.md:92
+    quote: '| **Randomization** | Simple random assignment via RNG at sample level |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-sample-size
+  claim_en: Registered total sample size is N = 25-50 (5-10 samples per condition); the page gives no power calculation.
+  claim_ru: Зарегистрированный объём выборки N = 25-50 (5-10 образцов на условие); расчёта мощности страница не содержит.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:119
+    quote: '| **Total Sample Size / Объём Выборки** | N = 25–50 (5–10 per condition) |'
+    relation: supports
+  - source: own-study-guide
+    locator: guide/DESIGN.md:22
+    quote: '| **Total sample size** | N = 25-50 |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-blinding-stages
+  claim_en: 'Registered blinding: filenames carry only set and magnification codes, scoring scripts and the LLM receive no
+    channel labels, channel keys are applied only at final aggregation.'
+  claim_ru: 'Зарегистрированное ослепление: имена файлов содержат только код набора и увеличение, скрипты и LLM не получают
+    меток канала, ключи каналов применяются только при финальном слиянии.'
+  type: method
+  polarity: positive
+  scope_en: Process claim; the study text does not show an independent audit of the blinding.
+  scope_ru: Утверждение о процессе; независимого аудита ослепления в тексте нет.
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:73
+    quote: '| Image capture / Съёмка изображений | Yes / Да | Filenames contain set/magnification codes only; channel not
+      embedded'
+    relation: supports
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:76
+    quote: '| Aggregation / Агрегация | Unblind / Раскрытие | Channel keys applied at final merge;'
+    relation: supports
+  - source: own-study-guide
+    locator: guide/DATA.md:86
+    quote: 'Blinding in practice: the scoring scripts (`scripts/llm_analysis/`) pass neutral file names and no condition to
+      the model; the channel is joined afterwards through the journal mapping.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A script or file listing in which channel labels reach the scorer before aggregation (labels in paths,
+    EXIF or prompts) would refute the claim of blind scoring.
+  falsifiable_by_ru: Скрипт или список файлов, где метки канала попадают к оценщику до слияния (в путях, EXIF, промптах),
+    опровергнет утверждение о слепом скоринге.
+  alternatives_en:
+  - The person who photographed the samples and wrote the lab journal knew the conditions, so blinding at capture was only
+    filename-level.
+  alternatives_ru:
+  - Человек, снимавший образцы и ведший журнал, знал условия; ослепление при съёмке было лишь на уровне имён файлов.
+  assumptions_en:
+  - Image content (labels, containers, handwriting) reveals no channel to the scorer.
+  assumptions_ru:
+  - Содержимое кадров (подписи, ёмкости, почерк) не раскрывает канал оценщику.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-channel-from-journal
+  claim_en: The experimental condition of each photograph is not stored in the image; it comes from a handwritten three-page
+    lab journal transcribed into journal-mapping.csv, so every channel comparison rests on that transcription.
+  claim_ru: Экспериментальное условие снимка не хранится в изображении; оно берётся из рукописного журнала на три страницы,
+    перенесённого в journal-mapping.csv, поэтому любое сравнение каналов опирается на эту расшифровку.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: observational
+  evidence:
+  - source: own-study-guide
+    locator: guide/DATA.md:27
+    quote: A photograph does not carry its experimental condition.
+    relation: supports
+  - source: own-study-guide
+    locator: guide/DATA.md:27
+    quote: Every comparison between channels therefore rests on that transcription;
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A re-transcription of the journal against the original pages that changes the channel of many mapped
+    images would show the dependency is material.
+  falsifiable_by_ru: Повторная сверка журнала с оригиналом, меняющая канал многих снимков, покажет существенность зависимости.
+  alternatives_en:
+  - Transcription errors or journal-to-photo mismatches create apparent channel effects or hide real ones.
+  alternatives_ru:
+  - Ошибки расшифровки или несовпадение журнала и фото создают кажущиеся эффекты каналов или скрывают реальные.
+  assumptions_en:
+  - The handwritten journal is accurate and complete.
+  assumptions_ru:
+  - Рукописный журнал точен и полон.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-prereg-ch19-prediction
+  claim_en: 'Preregistered prediction for CH19: accelerated cell division with thinner, more elongated cells; cell count about
+    equal to control or modestly higher; not a large count increase.'
+  claim_ru: 'Предсказание для CH19 в регистрации: ускорение деления клеток и более тонкие, вытянутые клетки; счёт клеток около
+    контроля или чуть выше; не большой прирост счёта.'
+  type: prediction
+  polarity: positive
+  scope_en: Registered prediction, a hypothesis not a result; 100x fields, media N and P.
+  scope_ru: Зарегистрированное предсказание, гипотеза, а не результат; поля 100x, среды N и P.
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:127
+    quote: Accelerated cell division + thinner/more elongated cells; cell count ≈ control or modestly higher; kinetic and
+      morphological outcome, NOT large count increase
+    relation: supports
+  - source: own-study-guide
+    locator: guide/DESIGN.md:46
+    quote: count ≈ control is the expected outcome for CH19; the count increase belongs to CH17
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A 100x CH19 vs CH0 comparison at cycle level showing thicker or rounder cells, or a lower budding index,
+    or a large count rise would refute this prediction.
+  falsifiable_by_ru: Сравнение CH19 и CH0 при 100x на уровне циклов с более толстыми или круглыми клетками, меньшим индексом
+    почкования или большим приростом счёта опровергнет предсказание.
+  alternatives_en:
+  - Stationary-phase or quiescent cells are smaller and could mimic shrinkage without faster division.
+  alternatives_ru:
+  - Клетки стационарной фазы или покоя мельче и могут имитировать уменьшение без ускорения деления.
+  assumptions_en:
+  - Cell count and budding index from single endpoint photographs reflect division rate.
+  assumptions_ru:
+  - Счёт клеток и индекс почкования по одиночным конечным снимкам отражают скорость деления.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-prereg-ch21-prediction
+  claim_en: 'Preregistered prediction for CH21: decelerated cell division, cell count below control.'
+  claim_ru: 'Предсказание для CH21 в регистрации: замедление деления клеток, счёт клеток ниже контроля.'
+  type: prediction
+  polarity: positive
+  scope_en: Registered prediction, hypothesis not result.
+  scope_ru: Зарегистрированное предсказание, гипотеза, а не результат.
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:128
+    quote: '| **CH21** | Decelerated cell division — cell count below control'
+    relation: supports
+  - source: own-study-guide
+    locator: guide/DESIGN.md:108
+    quote: '| **CH21** | Delayed fermentation phases | Lagged behind control |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A CH21 count equal to or above CH0 at the cycle level across the replicate cycles would refute it.
+  falsifiable_by_ru: Счёт при CH21, равный или выше CH0 на уровне циклов в повторных циклах, опровергнет предсказание.
+  alternatives_en:
+  - Count differences come from dilution or focus differences between dishes, not from division rate.
+  alternatives_ru:
+  - Различия счёта вызваны разбавлением или фокусом между чашками, а не скоростью деления.
+  assumptions_en:
+  - Count below control equals slower division rather than cell loss.
+  assumptions_ru:
+  - Счёт ниже контроля означает замедление деления, а не потерю клеток.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-prereg-ch17-unknown
+  claim_en: 'CH17 has no directional prediction: three scenarios (a) direction like CH19, (b) qualitatively different morphological
+    changes, (c) no measurable effect.'
+  claim_ru: 'Для CH17 нет направленного предсказания: три сценария (a) направление как у CH19, (b) качественно иные морфологические
+    изменения, (c) нет измеримого эффекта.'
+  type: prediction
+  polarity: 'null'
+  scope_en: Exploratory channel.
+  scope_ru: Исследовательский канал.
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:126
+    quote: 'A-priori unknown; three scenarios: (a) direction similar to CH19, (b) qualitatively different morphological changes,
+      (c) no measurable effect'
+    relation: supports
+  - source: own-study-guide
+    locator: guide/DESIGN.md:62
+    quote: The effect of CH17 is currently unknown.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-ch17-count-increase-clarification
+  claim_en: The study states that the large cell-count increase seen in preliminary data (cycles 001-003) belongs to CH17,
+    not CH19, and that this split was set in the registered protocol before result aggregation.
+  claim_ru: Исследование утверждает, что большой прирост счёта клеток в предварительных данных (циклы 001-003) относится к
+    CH17, а не к CH19, и что это разграничение закреплено в зарегистрированном протоколе до агрегации результатов.
+  type: observation
+  polarity: positive
+  scope_en: Hypothesis-timing claim; the repository copy was committed after the data and the phrase appears as a note after
+    results were seen.
+  scope_ru: Утверждение о времени формулировки гипотезы; копия в репозитории внесена после данных, а примечание появилось,
+    когда результаты были известны.
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:130
+    quote: The large cell-count increase observed in preliminary data (cycles 001–003) belongs to **CH17**, not CH19.
+    relation: supports
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:130
+    quote: This distinction was established in the registered protocol prior to result aggregation.
+    relation: supports
+  - source: own-study-guide
+    locator: guide/DESIGN.md:34
+    quote: The repository's own copy of the registration was first committed after the data
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: The original OSF registration text (version of 2026-04-04) lacking the CH17/CH19 count clarification,
+    or showing CH19 predicted as a count increase, would refute the claim.
+  falsifiable_by_ru: Исходный текст регистрации OSF (версия 2026-04-04) без разграничения CH17/CH19 или с предсказанием роста
+    счёта для CH19 опровергнет утверждение.
+  alternatives_en:
+  - The clarification was written after seeing the data (post-hoc relabelling of CH19 as non-count), which would make the
+    CH19 prediction unfalsifiable by count.
+  alternatives_ru:
+  - Уточнение написано после просмотра данных (постфактум), что делает предсказание для CH19 нефальсифицируемым по счёту.
+  assumptions_en:
+  - The preliminary data were not seen before the clarification was recorded.
+  assumptions_ru:
+  - Предварительные данные не были известны до фиксации уточнения.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-h3-directional-from-plasma
+  claim_en: Hypothesis H3 transfers the CH19 (faster) and CH21 (slower) direction from prior observations in the companion
+    blood plasma study.
+  claim_ru: Гипотеза H3 переносит направление CH19 (быстрее) и CH21 (медленнее) из прежних наблюдений в сопутствующем исследовании
+    плазмы крови.
+  type: prediction
+  polarity: positive
+  scope_en: The plasma study is an ASRP registration (asrp2026chrono-osf); the study guide says it gives hypotheses only.
+  scope_ru: Исследование плазмы - регистрация ASRP (asrp2026chrono-osf); руководство называет её лишь источником гипотез.
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-study-guide
+    locator: guide/DESIGN.md:46
+    quote: Based on prior observations in plasma systems (companion Blood Plasma Study, osf.io/8q42f, DOI 10.17605/OSF.IO/GWA9E)
+    relation: supports
+  - source: own-study-guide
+    locator: guide/ECOSYSTEM.md:30
+    quote: 'The plasma study is a source of *hypotheses*, not of evidence for this study:'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: unknown
+  falsifiable_by_en: A plasma-study record where CH19 does not accelerate or CH21 does not slow clot dynamics removes the
+    stated basis of H3.
+  falsifiable_by_ru: Запись исследования плазмы, где CH19 не ускоряет или CH21 не замедляет коагуляцию, лишит H3 заявленной
+    основы.
+  alternatives_en:
+  - A plasma clotting pattern need not carry over to a living yeast culture; the direction may be arbitrary.
+  alternatives_ru:
+  - Картина свёртывания плазмы не обязана переноситься на живую культуру дрожжей; направление может быть произвольным.
+  assumptions_en:
+  - The plasma-study channel semantics (CH19 fast, CH21 slow) apply to yeast with the same emitter settings.
+  assumptions_ru:
+  - Семантика каналов плазмы (CH19 быстро, CH21 медленно) применима к дрожжам при тех же настройках эмиттера.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-plasma-channel-precedents
+  claim_en: The protocol maps CH19 to fast clot formation plus lysis and CH21 to a dense, slow clot in the blood plasma study;
+    CH17 was not tested there.
+  claim_ru: Протокол сопоставляет CH19 с быстрым образованием сгустка и лизисом, CH21 - с плотным медленным сгустком в исследовании
+    плазмы; CH17 там не проверялся.
+  type: observation
+  polarity: positive
+  scope_en: Plasma-study findings are reported secondhand; the plasma repository was not read in this step.
+  scope_ru: Результаты плазмы приведены из вторых рук; репозиторий плазмы на этом шаге не читался.
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-experiment-protocol
+    locator: reports/experiment_protocol_en.md:28
+    quote: '| **CH19** | Time acceleration | Fast clot formation + lysis in plasma |'
+    relation: supports
+  - source: own-experiment-protocol
+    locator: reports/experiment_protocol_en.md:29
+    quote: '| **CH21** | Time deceleration | Dense, slow clot in plasma |'
+    relation: supports
+  - source: own-experiment-protocol
+    locator: reports/experiment_protocol_en.md:27
+    quote: '| **CH17** | Unknown effect (H7) | Not tested in plasma study |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-repo-cites-no-article
+  claim_en: The study states that this repository cites no published article.
+  claim_ru: Исследование заявляет, что в этом репозитории не цитируется ни одна опубликованная статья.
+  type: observation
+  polarity: negative
+  scope_en: Statement in ECOSYSTEM.md; the sources list holds 40 works from references/sources.json, which the study treats
+    as not cited in its guide.
+  scope_ru: Утверждение ECOSYSTEM.md; в списке источников 40 работ из references/sources.json, которые руководство не считает
+    цитируемыми.
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-study-guide
+    locator: guide/ECOSYSTEM.md:30
+    quote: This repository cites no published article.
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-combined-group-not-in-data
+  claim_en: 'The combined group CH17+CH19, planned in the design, is absent from the data: it is not in the journal mapping
+    or in the photographs.'
+  claim_ru: 'Комбинированная группа CH17+CH19, запланированная в дизайне, в данных отсутствует: её нет ни в журнальном сопоставлении,
+    ни на фотографиях.'
+  type: null-result
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: observational
+  evidence:
+  - source: own-study-guide
+    locator: guide/DESIGN.md:101
+    quote: 'The data holds four of these five groups: the combined group CH17+CH19 is not in the journal mapping or in the
+      photographs'
+    relation: supports
+  - source: own-study-guide
+    locator: guide/DESIGN.md:88
+    quote: '| **Groups** | Control, CH19, CH21, CH17, CH17+CH19 |'
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-registered-primary-outcomes
+  claim_en: Registered primary outcomes are cell count per field (YeastSAM), occupancy (OpenCV) and a 1-5 blind LLM density
+    score, all at 100x.
+  claim_ru: 'Зарегистрированные первичные исходы: счёт клеток на кадр (YeastSAM), занятость (OpenCV) и слепая оценка плотности
+    LLM по шкале 1-5, всё при 100x.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:87
+    quote: Number of segmented cells (YeastSAM) per microscopy field
+    relation: supports
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:88
+    quote: Fraction of field area covered by cells (OpenCV)
+    relation: supports
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:89
+    quote: Ordinal density rating by blind Claude Opus 4.8 (1–5 scale)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-registered-secondary-outcomes
+  claim_en: Registered secondary outcomes are cell area, elongation (major/minor axis ratio), budding index and an LLM morphology
+    score.
+  claim_ru: 'Зарегистрированные вторичные исходы: площадь клетки, удлинённость (отношение осей), индекс почкования и оценка
+    морфологии LLM.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:97
+    quote: '| **Cell area / Площадь клетки** | Mean cell area in pixels² (YeastSAM segmentation mask)'
+    relation: supports
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:99
+    quote: '| **Budding index / Индекс почкования** | Fraction of cells with visible bud (YeastSAM)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-segmentation-deviation-cyto2
+  claim_en: 'The registered YeastSAM segmentation was not used for the delivered cell counts: counts come from Cellpose cyto2
+    and YeastSAM is listed as planned, not run.'
+  claim_ru: 'Зарегистрированная сегментация YeastSAM не использовалась для полученных счётов клеток: счёт сделан Cellpose
+    cyto2, YeastSAM значится как запланированный, не запущенный.'
+  type: observation
+  polarity: negative
+  scope_en: Deviation between registered and executed tool; the guide does not say whether it was disclosed on OSF.
+  scope_ru: Расхождение между зарегистрированным и применённым инструментом; руководство не говорит, раскрыто ли оно на OSF.
+  record_status: stated
+  evidence_level: E0
+  design: observational
+  evidence:
+  - source: own-study-guide
+    locator: guide/DATA.md:39
+    quote: The tools below that are not in `scripts/` (YeastSAM, AMiGA, the CIELAB turbidity regression, napari) are **planned**,
+      not run.
+    relation: supports
+  - source: own-study-guide
+    locator: guide/DATA.md:22
+    quote: '| cyto2 cell counts |'
+    relation: supports
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:87
+    quote: Number of segmented cells (YeastSAM) per microscopy field
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A script in scripts/ that calls YeastSAM and writes counts used in the report would refute the claim.
+  falsifiable_by_ru: Скрипт в scripts/, вызывающий YeastSAM и пишущий счёты для отчёта, опровергнет утверждение.
+  alternatives_en:
+  - YeastSAM was run outside the repository and its output was not stored.
+  alternatives_ru:
+  - YeastSAM запускали вне репозитория, результат не сохранён.
+  assumptions_en:
+  - The repository scripts folder lists every analysis run.
+  assumptions_ru:
+  - Папка scripts репозитория перечисляет все выполненные анализы.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-count-invalid-at-10x
+  claim_en: Cell counting is not meaningful at 10x (confluent lawn); occupancy and texture are used there, and comparisons
+    are made only within the same magnification.
+  claim_ru: Счёт клеток при 10x не информативен (сплошной газон); там используются занятость и текстура, сравнения проводятся
+    только внутри одного увеличения.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:91
+    quote: Cell count is not meaningful at 10× (confluent lawn)
+    relation: supports
+  - source: own-experiment-protocol
+    locator: reports/experiment_protocol_en.md:66
+    quote: 'Note: comparisons must be made within the same magnification level only'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-viability-assay-registered
+  claim_en: 'Registered viability assay: methylene blue (0.1 mg/mL in 2% sodium citrate dihydrate), 100 uL suspension + 100
+    uL stain, 5 min at room temperature; dead cells stain blue, budding cells with a slight tinge count as live.'
+  claim_ru: 'Зарегистрированный анализ жизнеспособности: метиленовый синий (0,1 мг/мл в 2% дигидрата цитрата натрия), 100
+    мкл суспензии + 100 мкл красителя, 5 мин при комнатной температуре; мёртвые клетки синеют, почкующиеся со слабым оттенком
+    считаются живыми.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-experiment-protocol
+    locator: reports/experiment_protocol_en.md:72
+    quote: '1. Prepare staining solution: 0.1 mg/mL methylene blue in 2% sodium citrate dihydrate.'
+    relation: supports
+  - source: own-experiment-protocol
+    locator: reports/experiment_protocol_en.md:79
+    quote: 'Budding cells with slight blue tinge: count as live'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-stain-strength-inconsistent
+  claim_en: 'The stain strength is written two ways in the study documents: 0.1% MB + 0.01% sodium citrate in the earlier
+    README and 0.1 mg/mL in 2% sodium citrate dihydrate in the protocol; a 0.1% solution is 1 mg/mL, ten times stronger.'
+  claim_ru: 'Концентрация красителя записана в документах двумя способами: 0,1% MB + 0,01% цитрата в раннем README и 0,1 мг/мл
+    в 2% дигидрата цитрата в протоколе; раствор 0,1% - это 1 мг/мл, в десять раз крепче.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-study-guide
+    locator: guide/DESIGN.md:144
+    quote: The stain strength is written two ways in the earlier README
+    relation: supports
+  - source: own-study-guide
+    locator: guide/DESIGN.md:27
+    quote: '| **Viability assay** | Methylene blue staining (0.1% MB + 0.01% sodium citrate)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-first-batch-no-viability-stain
+  claim_en: The first analysed microscopy batch (2026-06-09 analysis, 990 fields, cycles 001-003) used no viability stain,
+    so it reports cell density only, not live/dead viability; staining, OD600 and fermentation outcomes are pending.
+  claim_ru: Первая проанализированная партия микроскопии (анализ 2026-06-09, 990 кадров, циклы 001-003) не использовала витальный
+    краситель, поэтому даёт только плотность клеток, а не живые/мёртвые; окрашивание, OD600 и ферментация не готовы.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: observational
+  evidence:
+  - source: own-experiment-protocol
+    locator: reports/experiment_protocol_en.md:81
+    quote: That batch reports **cell density only**, not live/dead viability.
+    relation: supports
+  - source: own-study-guide
+    locator: guide/DESIGN.md:142
+    quote: (researcher-confirmed; the blue cast in those images is medium/illumination)
+    relation: supports
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:117
+    quote: '| **Viability Assay (registered, not yet applied to first batch)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A stored staining protocol record or stained-slide photographs for the 2026-04 batch would refute the
+    claim.
+  falsifiable_by_ru: Запись об окрашивании или фото окрашенных препаратов партии 2026-04 опровергнет утверждение.
+  alternatives_en:
+  - The blue cast could still partly come from residual dye; the claim rests on researcher confirmation only.
+  alternatives_ru:
+  - Синеватый оттенок мог частично идти от остатков красителя; утверждение опирается лишь на слова исследователя.
+  assumptions_en:
+  - The researcher confirmation is accurate.
+  assumptions_ru:
+  - Подтверждение исследователя верно.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-fermentation-analysis-not-run
+  claim_en: 'The planned LME analysis of optical density (log(OD) ~ Condition * Timepoint + (1 | SampleID)) was not run: the
+    repository holds no optical-density data.'
+  claim_ru: 'Запланированный LME-анализ оптической плотности (log(OD) ~ Condition * Timepoint + (1 | SampleID)) не выполнен:
+    в репозитории нет данных оптической плотности.'
+  type: null-result
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: observational
+  evidence:
+  - source: own-study-guide
+    locator: guide/DESIGN.md:187
+    quote: 'This analysis is **planned and not run**: there is no optical-density data in the repository.'
+    relation: supports
+  - source: own-study-guide
+    locator: guide/DESIGN.md:176
+    quote: log(OD) ~ Condition * Timepoint + (1 | SampleID)
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: An OD600 data table of the exposed samples in the repository or on OSF would refute the claim of absent
+    OD data.
+  falsifiable_by_ru: Таблица OD600 облучённых образцов в репозитории или на OSF опровергнет утверждение об отсутствии данных.
+  alternatives_en:
+  - OD data exist outside the repository.
+  alternatives_ru:
+  - Данные OD есть вне репозитория.
+  assumptions_en:
+  - The repository is the study record of what was measured.
+  assumptions_ru:
+  - Репозиторий - полная запись того, что измерено.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-registered-stat-plan
+  claim_en: 'Registered statistics: linear mixed-effects model (condition x timepoint), Tukey-Kramer post-hoc, p < .05 two-tailed.'
+  claim_ru: 'Зарегистрированная статистика: линейная модель со смешанными эффектами (условие x время), пост-хок Тьюки-Крамера,
+    p < .05 двусторонний.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:65
+    quote: LME (condition × timepoint), Tukey-Kramer post-hoc, p < .05 (two-tailed)
+    relation: supports
+  - source: own-study-guide
+    locator: guide/DESIGN.md:181
+    quote: '- **Post-hoc:** Tukey-adjusted pairwise comparisons'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-success-criteria
+  claim_en: 'Registered success criteria: p < 0.05 on the primary outcome, moderate effect size (d >= 0.4), transfer to at
+    least one secondary outcome; subjective-only effects count as weak evidence.'
+  claim_ru: 'Критерии успеха: p < 0.05 по первичному исходу, умеренный размер эффекта (d >= 0.4), перенос на хотя бы один
+    вторичный исход; чисто субъективные эффекты - слабое свидетельство.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-study-guide
+    locator: guide/DESIGN.md:192
+    quote: '- Moderate effect size (d >= 0.4)'
+    relation: supports
+  - source: own-study-guide
+    locator: guide/DESIGN.md:194
+    quote: '- Subjective-only effects without quantitative confirmation = weak evidence'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-exclusion-rules
+  claim_en: 'Registered exclusion rules: data are excluded only for contamination, preparation failure or recording failure;
+    outliers are reported but kept; missing values are not imputed.'
+  claim_ru: 'Правила исключения: данные исключаются только при загрязнении, сбое подготовки или записи; выбросы указываются,
+    но не удаляются; пропуски не заполняются.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-study-guide
+    locator: guide/DESIGN.md:198
+    quote: '- Contamination, preparation failure, or recording failure only'
+    relation: supports
+  - source: own-study-guide
+    locator: guide/DESIGN.md:199
+    quote: '- Outliers reported but not removed'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-failed-sample-2-0-p1
+  claim_en: Sample 2-0-P1 failed (spilled or absent) and is excluded from the analysis.
+  claim_ru: Образец 2-0-P1 не состоялся (пролит или отсутствует) и исключён из анализа.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: observational
+  evidence:
+  - source: own-experiment-protocol
+    locator: reports/experiment_protocol_en.md:106
+    quote: '- Sample **2-0-P1**: failed group — sample spilled / absent (journal dashes confirmed correct). Excluded from
+      analysis.'
+    relation: supports
+  - source: own-study-guide
+    locator: guide/DATA.md:21
+    quote: <!--n:mapping_blank_rows-->2<!--/n--> blank rows (one failed sample)
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-cycle-is-replicate-unit
+  claim_en: The replicate unit is the experiment cycle (sets 001, 002, 003), each a separate irradiation with freshly prepared
+    samples; fields from one cycle are technical sub-samples, and treating them as independent is pseudoreplication.
+  claim_ru: Единица повторности - экспериментальный цикл (наборы 001, 002, 003), каждый - отдельное облучение со свежими образцами;
+    кадры одного цикла - технические подвыборки, их независимое использование - псевдорепликация.
+  type: method
+  polarity: positive
+  scope_en: With three cycles, cycle-level tests have very little power; the glossary says the count result rests on only
+    2 cycles.
+  scope_ru: При трёх циклах мощность тестов на уровне циклов мала; глоссарий говорит, что результат по счёту опирается лишь
+    на 2 цикла.
+  record_status: stated
+  evidence_level: E0
+  design: observational
+  evidence:
+  - source: own-study-guide
+    locator: guide/DATA.md:33
+    quote: '**Unit of replication.** The replicate is the experiment cycle (set 001, 002, 003), not the photo.'
+    relation: supports
+  - source: own-experiment-protocol
+    locator: reports/experiment_protocol_en.md:41
+    quote: Each cycle is a separate irradiation event with freshly prepared samples.
+    relation: supports
+  - source: lazic2018
+    locator: knowledge/files/lazic2018/paper.txt:70
+    quote: The second type is replication that does not increase the sample size and is called
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A design record showing that fields from one cycle came from separately prepared and irradiated dishes
+    would make them biological replicates and refute the pseudoreplication claim.
+  falsifiable_by_ru: Запись о том, что кадры одного цикла сняты с отдельно приготовленных и облучённых чашек, сделает их биологическими
+    повторностями и опровергнет вывод о псевдорепликации.
+  alternatives_en:
+  - Each dish is an independent unit and the cycle is a blocking factor, not the unit.
+  alternatives_ru:
+  - Каждая чашка - независимая единица, а цикл - блокирующий фактор, не единица повторности.
+  assumptions_en:
+  - Fields of one cycle come from the same dish per condition.
+  assumptions_ru:
+  - Кадры одного цикла происходят из одной чашки на условие.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-pseudoreplication-descriptive-p
+  claim_en: Because photographs from the same dish are not independent, the study treats its p-values as descriptive only
+    (scale and direction), not as formal tests.
+  claim_ru: Поскольку фото одной чашки не независимы, исследование считает свои p-значения только описательными (масштаб и
+    направление), а не формальными тестами.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-study-guide
+    locator: guide/GLOSSARY.md:36
+    quote: The p-value is shown for scale/direction only, not as a formal significance test, because the independent-samples
+      assumption is violated
+    relation: supports
+  - source: own-study-guide
+    locator: guide/GLOSSARY.md:20
+    quote: '**pseudoreplication** — photos from the same dish count as 1 replicate, not many; this is why the p-values are
+      descriptive only.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-cv-methods-not-independent
+  claim_en: The three density methods (cyto2 count, occupancy, blind LLM score) are independent algorithms but not independent
+    observations; the two computer-vision methods read the same pixels.
+  claim_ru: Три метода оценки плотности (счёт cyto2, занятость, слепая оценка LLM) - независимые алгоритмы, но не независимые
+    наблюдения; два метода компьютерного зрения читают одни и те же пиксели.
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: observational
+  evidence:
+  - source: own-study-guide
+    locator: guide/DATA.md:33
+    quote: 'The three methods are independent algorithms but not independent observations: the two computer-vision methods
+      read the same pixels.'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-triangulated-three-stacks-claim
+  claim_en: 'The study states that the density signal was triangulated across three analysis stacks: blind LLM vision, deep-learning
+    segmentation and segmentation-free classical computer vision.'
+  claim_ru: 'Исследование заявляет, что сигнал плотности подтверждён тремя стеками анализа: слепое LLM-зрение, глубокая сегментация
+    и классическое зрение без сегментации.'
+  type: observation
+  polarity: positive
+  scope_en: Process statement only; the result itself is outside the files of this step.
+  scope_ru: Только утверждение о процессе; сам результат вне файлов этого шага.
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-study-guide
+    locator: guide/DATA.md:78
+    quote: The density signal was triangulated across three independent analysis stacks
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A per-cycle table showing that the three methods disagree in direction for the same channel contrast
+    would refute the claim of triangulation.
+  falsifiable_by_ru: Таблица по циклам, где три метода расходятся по направлению для одного контраста каналов, опровергнет
+    вывод о триангуляции.
+  alternatives_en:
+  - Shared imaging confounds (focus, dilution, lighting) drive all three methods in the same way.
+  alternatives_ru:
+  - Общие артефакты съёмки (фокус, разбавление, свет) одинаково влияют на все три метода.
+  assumptions_en:
+  - The three methods are independent enough for agreement to be informative.
+  assumptions_ru:
+  - Три метода достаточно независимы, чтобы их согласие было информативным.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-image-set-990
+  claim_en: 'The image set has 990 files: 972 HEIC eyepiece fields and 18 PNG digital microscopy images.'
+  claim_ru: 'Набор изображений содержит 990 файлов: 972 поля HEIC с окуляра и 18 PNG цифровой микроскопии.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: observational
+  evidence:
+  - source: own-study-guide
+    locator: guide/DATA.md:17
+    quote: '| Image files in the manifest | <!--n:images_total-->990<!--/n--> (<!--n:images_heic-->972<!--/n--> HEIC eyepiece
+      fields + <!--n:images_png-->18<!--/n--> PNG digital microscopy) |'
+    relation: supports
+  - source: own-experiment-protocol
+    locator: reports/experiment_protocol_en.md:98
+    quote: '- 990 microscopy fields analysed in first imaging batch (2026-06-09)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    n: 990
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-images-dated-subset
+  claim_en: Only 198 of 990 images carry an observation date (2026-04-19 to 2026-04-22); 792 are undated.
+  claim_ru: Лишь 198 из 990 снимков имеют дату наблюдения (2026-04-19 - 2026-04-22); 792 без даты.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: observational
+  evidence:
+  - source: own-study-guide
+    locator: guide/DATA.md:19
+    quote: '| Images that carry an observation date | <!--n:images_dated-->198<!--/n--> (<!--n:date_first-->2026-04-19<!--/n-->
+      to <!--n:date_last-->2026-04-22<!--/n-->); <!--n:images_undated-->792<!--/n--> are undated |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    n: 990
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-journal-mapping-coverage
+  claim_en: 'The journal mapping has 81 rows covering 967 images in 3 cycles (set 1: 17 rows, set 2: 32, set 3: 32), with
+    confidence 72 high, 6 medium, 3 low and 2 blank rows (one failed sample).'
+  claim_ru: 'Журнальное сопоставление содержит 81 строку, покрывающую 967 снимков в 3 циклах (набор 1: 17 строк, набор 2:
+    32, набор 3: 32); достоверность 72 высокая, 6 средняя, 3 низкая и 2 пустые строки (один неудавшийся образец).'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: observational
+  evidence:
+  - source: own-study-guide
+    locator: guide/DATA.md:20
+    quote: '| Journal mapping | <!--n:mapping_rows-->81<!--/n--> rows covering <!--n:mapping_images-->967<!--/n--> images
+      in <!--n:cycles-->3<!--/n--> cycles'
+    relation: supports
+  - source: own-study-guide
+    locator: guide/DATA.md:21
+    quote: '| Mapping confidence | <!--n:conf_high-->72<!--/n--> high, <!--n:conf_med-->6<!--/n--> medium, <!--n:conf_low-->3<!--/n-->
+      low;'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  effect:
+    n: 967
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-analysed-field-counts
+  claim_en: 'Analysis coverage: cyto2 cell counts on 398 fields at 100x, occupancy scores on 972 fields, blind LLM scores
+    on 920 fields (final single-pass run) after two pilot runs of 24 images.'
+  claim_ru: 'Охват анализа: счёт клеток cyto2 на 398 кадрах при 100x, занятость на 972 кадрах, слепые оценки LLM на 920 кадрах
+    (итоговый однопроходный прогон) после двух пилотных прогонов по 24 снимка.'
+  type: observation
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: observational
+  evidence:
+  - source: own-study-guide
+    locator: guide/DATA.md:22
+    quote: '| cyto2 cell counts | <!--n:count_fields-->398<!--/n--> fields at 100× |'
+    relation: supports
+  - source: own-study-guide
+    locator: guide/DATA.md:23
+    quote: '| Occupancy scores | <!--n:occupancy_fields-->972<!--/n--> fields |'
+    relation: supports
+  - source: own-study-guide
+    locator: guide/DATA.md:24
+    quote: '| Blind LLM scores | <!--n:llm_fields-->920<!--/n--> fields (final single-pass run);'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-llm-pilot-stain-assumption
+  claim_en: Two earlier pilot blind LLM runs assumed a methylene-blue-type stain that the researcher later ruled out; the
+    final scoring is results/llm_full/llm_full.json.
+  claim_ru: Два ранних пилотных слепых прогона LLM исходили из красителя типа метиленового синего, который исследователь позже
+    исключил; итоговая оценка - results/llm_full/llm_full.json.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: observational
+  evidence:
+  - source: own-study-guide
+    locator: guide/DATA.md:86
+    quote: Two earlier pilot runs in `results/llm_blind/` assume a methylene-blue-type stain that was later ruled out by the
+      researcher
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-placeholder-analysis-bins
+  claim_en: The protocol-aligned analysis folders control-NN and sample-chXX hold only placeholder files; protocols/ is an
+    empty placeholder.
+  claim_ru: Папки анализа по протоколу control-NN и sample-chXX содержат только файлы-заглушки; protocols/ - пустая заглушка.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: observational
+  evidence:
+  - source: own-study-guide
+    locator: guide/DATA.md:93
+    quote: '| Protocol-aligned analysis bins, placeholders only |'
+    relation: supports
+  - source: own-study-guide
+    locator: guide/DATA.md:100
+    quote: '| `protocols/` | Empty placeholder |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-opus-llm-role
+  claim_en: Claude Opus 4.8 (claude-opus-4-8) was used as a blind vision density scorer; the study states model and role openly.
+  claim_ru: Claude Opus 4.8 (claude-opus-4-8) использовалась как слепой оценщик плотности по изображениям; исследование открыто
+    указывает модель и роль.
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-study-guide
+    locator: guide/DATA.md:82
+    quote: '| **Anthropic** | Claude Opus 4.8 (claude-opus-4-8) | Blind vision density scoring | Done (920 fields, LLM-scored
+      subset) |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-planned-stack-not-run
+  claim_en: The planned analysis stack (Cellpose3 restore, YeastSAM, ImageJ colony counting, CIELAB turbidity, AMiGA growth
+    curves, napari QC) is not in scripts/ and was not run; the repository holds cyto2 segmentation, an occupancy score and
+    a blind LLM scoring script.
+  claim_ru: Запланированный стек анализа (Cellpose3, YeastSAM, ImageJ, турбидиметрия CIELAB, AMiGA, napari) не лежит в scripts/
+    и не запускался; в репозитории есть сегментация cyto2, оценка занятости и скрипт слепого LLM-скоринга.
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: observational
+  evidence:
+  - source: own-study-guide
+    locator: guide/DATA.md:39
+    quote: 'What the repository actually contains is narrower: cyto2 segmentation, a segmentation-free occupancy score and
+      a blind LLM scoring script'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-yeastsam-accuracy-claim
+  claim_en: The study tool table states that YeastSAM reaches 72% accuracy on budding cells versus 9-18% for Cellpose3.
+  claim_ru: Таблица инструментов исследования утверждает, что YeastSAM достигает 72% точности на почкующихся клетках против
+    9-18% у Cellpose3.
+  type: review-statement
+  polarity: positive
+  scope_en: Reported secondhand; the YeastSAM paper (zhao2025yeastsam, zhao2026yeastsam) has no stored full text.
+  scope_ru: Приводится из вторых рук; полного текста YeastSAM (zhao2025yeastsam, zhao2026yeastsam) нет в хранилище.
+  record_status: stated
+  evidence_level: E0
+  design: literature-review
+  evidence:
+  - source: own-study-guide
+    locator: guide/DATA.md:44
+    quote: '| **Cell segmentation** | YeastSAM | 72% accuracy on budding cells vs 9-18% Cellpose3 |'
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-turbidity-r2-081-claim
+  claim_en: August et al. report that a colour-image (CIELAB) regression predicts optical density with cross-validated R2
+    = 0.81; the study cites this as R2=0.81 on S. cerevisiae with an iPhone.
+  claim_ru: August и соавторы сообщают, что регрессия по цветным изображениям (CIELAB) предсказывает оптическую плотность
+    с перекрёстной проверкой R2 = 0,81; исследование приводит это как R2=0.81 для S. cerevisiae с iPhone.
+  type: review-statement
+  polarity: positive
+  scope_en: The source fits shake-flask images with leave-one-experiment-out validation; transfer to Petri-dish eyepiece photos
+    is not shown.
+  scope_ru: Источник использует снимки колб с перекрёстной проверкой по экспериментам; перенос на снимки чашек Петри через
+    окуляр не показан.
+  record_status: stated
+  evidence_level: E0
+  design: observational
+  evidence:
+  - source: own-study-guide
+    locator: guide/DATA.md:46
+    quote: '| **Turbidity (OD600 proxy)** | CIELAB regression (OpenCV) | R²=0.81 on S. cerevisiae with iPhone |'
+    relation: supports
+  - source: august2019
+    locator: knowledge/files/august2019/paper.txt:458
+    quote: and R2 = 0.81. Figure 8 presents measured OD values
+    relation: supports
+  independence:
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-imaging-confound-endpoint
+  claim_en: 'Endpoint photography is not time-lapse: it shows the cell state at one moment, not division rate, and imaging
+    confounds (focus, dilution, lighting) can mimic channel differences.'
+  claim_ru: 'Конечная фотосъёмка - не покадровая: она показывает состояние клеток в один момент, а не скорость деления, и
+    артефакты съёмки (фокус, разбавление, свет) могут имитировать различия каналов.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: observational
+  evidence:
+  - source: own-experiment-protocol
+    locator: reports/experiment_protocol_en.md:59
+    quote: '- Imaging mode: endpoint photography (not time-lapse)'
+    relation: supports
+  - source: own-study-guide
+    locator: guide/GLOSSARY.md:90
+    quote: '| **time-lapse microscopy** | Filming the same cells repeatedly over hours; directly measures division rate, unlike
+      a single snapshot |'
+    relation: supports
+  - source: own-study-guide
+    locator: guide/GLOSSARY.md:99
+    quote: '| **confound / imaging confound** | An uncontrolled factor other than the treatment that could explain a difference'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A time-lapse series of the same dishes showing division-rate differences would show endpoint counts do
+    track division.
+  falsifiable_by_ru: Покадровая серия тех же чашек с различиями скорости деления покажет, что конечные счёты отражают деление.
+  alternatives_en:
+  - Different focus, dilution or lighting between channels produce the count differences.
+  alternatives_ru:
+  - Разный фокус, разбавление или освещение между каналами создают различия счёта.
+  assumptions_en:
+  - Dilution and focus were equal across channels.
+  assumptions_ru:
+  - Разбавление и фокус были одинаковы для каналов.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-stationary-and-g2m-mimic
+  claim_en: The glossary states that stationary-phase cells are smaller and could mimic the predicted CH19 shrinkage, and
+    that G2/M-arrested cells show buds yet are hard to tell from fast division in one photo.
+  claim_ru: Глоссарий утверждает, что клетки стационарной фазы мельче и могут имитировать предсказанное для CH19 уменьшение,
+    а клетки с G2/M-блоком имеют почки, но по одному снимку трудно отличимы от быстрого деления.
+  type: mechanism
+  polarity: positive
+  scope_en: General biology claim with no citation in the glossary; sources kato2021 and schmidtglenewinkel2014 are not stored.
+  scope_ru: Общее биологическое утверждение без ссылки в глоссарии; источники kato2021 и schmidtglenewinkel2014 не сохранены.
+  record_status: stated
+  evidence_level: E0
+  design: expert-opinion
+  evidence:
+  - source: own-study-guide
+    locator: guide/GLOSSARY.md:92
+    quote: such cells are smaller and could mimic the predicted CH19 shrinkage
+    relation: supports
+  - source: own-study-guide
+    locator: guide/GLOSSARY.md:89
+    quote: hard to tell from fast division in one photo
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A size-distribution measurement showing stationary-phase S. cerevisiae cells are not smaller than exponential
+    ones would refute the first part.
+  falsifiable_by_ru: Измерение распределения размеров, показывающее, что клетки стационарной фазы S. cerevisiae не мельче
+    экспоненциальных, опровергнет первую часть.
+  alternatives_en:
+  - Cell size depends on strain and medium so that shrinkage may differ in this dry-yeast system.
+  alternatives_ru:
+  - Размер клеток зависит от штамма и среды, в системе сухих дрожжей уменьшение может отличаться.
+  assumptions_en:
+  - The general literature on yeast cell size applies to the Dr. Oetker dry yeast.
+  assumptions_ru:
+  - Общая литература по размеру клеток дрожжей применима к сухим дрожжам Dr. Oetker.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-channels-are-software-ids
+  claim_en: CH0 is the emitter off (control); CH17, CH19, CH21 are three emitter configurations whose numbers are control-software
+    identifiers, not physical frequencies.
+  claim_ru: CH0 - выключенный эмиттер (контроль); CH17, CH19, CH21 - три конфигурации эмиттера, чьи номера - идентификаторы
+    программы управления, а не физические частоты.
+  type: definition
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-study-guide
+    locator: guide/GLOSSARY.md:105
+    quote: The numbers are control-software identifiers, not physical frequencies
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-emission-parameters
+  claim_en: 'Registered exposure: 80 minutes per session, emitter 60 W average / 144 W peak (6 nodes, clean sine wave), complete
+    darkness monitored by photoresistors.'
+  claim_ru: 'Зарегистрированное воздействие: 80 минут за сессию, эмиттер 60 Вт средн. / 144 Вт пик (6 узлов, чистая синусоида),
+    полная темнота под контролем фоторезисторов.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:109
+    quote: '| **Irradiation Duration / Длительность Облучения** | 80 minutes (1h 20m) per session'
+    relation: supports
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:110
+    quote: '| **Emitter Power / Мощность Излучателя** | 60W avg / 144W peak (6 nodes, clean sine wave)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-temperature-two-sites
+  claim_en: 'Samples were handled at two temperatures: 10 C in the basement irradiation area and 18 C in the third-floor lab;
+    the documents do not say which step was done where for each condition.'
+  claim_ru: 'Образцы обрабатывали при двух температурах: 10 C в подвальной зоне облучения и 18 C в лаборатории на третьем
+    этаже; документы не говорят, какой этап для какого условия где проводился.'
+  type: observation
+  polarity: negative
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: observational
+  evidence:
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:115
+    quote: '| **Temperature / Температура** | 10°C (basement / подвал); 18°C (3rd floor lab / лаборатория) |'
+    relation: supports
+  - source: own-experiment-protocol
+    locator: reports/experiment_protocol_en.md:19
+    quote: '- Temperature: 10°C (basement irradiation area); 18°C (3rd floor lab)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A log showing all conditions were irradiated and imaged at the same temperature would remove this concern.
+  falsifiable_by_ru: Журнал, где все условия облучались и снимались при одной температуре, снимёт замечание.
+  alternatives_en:
+  - A temperature difference between irradiation and imaging sites acts on all conditions equally and is only a nuisance.
+  alternatives_ru:
+  - Разница температур между местами облучения и съёмки действует на все условия одинаково и является лишь помехой.
+  assumptions_en:
+  - All channels were irradiated at the same site in each cycle.
+  assumptions_ru:
+  - Все каналы в каждом цикле облучались в одном месте.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-observation-schedule
+  claim_en: 'Registered observation schedule: before irradiation and immediately after (photo + microscopy), 3 h and 6 h (photo),
+    12 h (photo + microscopy), 24 h and 48 h (photo + microscopy + staining).'
+  claim_ru: 'Зарегистрированный график наблюдений: до облучения и сразу после (фото + микроскопия), 3 ч и 6 ч (фото), 12 ч
+    (фото + микроскопия), 24 ч и 48 ч (фото + микроскопия + окрашивание).'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-experiment-protocol
+    locator: reports/experiment_protocol_en.md:52
+    quote: '| 24h post-exposure | Photograph + microscopy + staining |'
+    relation: supports
+  - source: own-study-guide
+    locator: guide/DESIGN.md:129
+    quote: '| 12h | Photograph + microscopy |'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
+- id: f-p3-design-prereg-two-media-n-p
+  claim_en: 'Two media are prepared per condition: N, a neutral solution (growth medium baseline), and P, a nutrient solution
+    (enriched growth medium); each condition is tested in both.'
+  claim_ru: 'Для каждого условия готовят две среды: N - нейтральный раствор (базовая среда) и P - питательный раствор (обогащённая
+    среда); каждое условие проверяется в обеих.'
+  type: method
+  polarity: positive
+  scope_en: null
+  scope_ru: null
+  record_status: stated
+  evidence_level: E0
+  design: n/a
+  evidence:
+  - source: own-experiment-protocol
+    locator: reports/experiment_protocol_en.md:9
+    quote: '- **N** — neutral solution (growth medium baseline)'
+    relation: supports
+  - source: own-experiment-protocol
+    locator: reports/experiment_protocol_en.md:10
+    quote: '- **P** — nutrient solution (enriched growth medium)'
+    relation: supports
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: null
+  falsifiable_by_ru: null
+  alternatives_en: []
+  alternatives_ru: []
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103

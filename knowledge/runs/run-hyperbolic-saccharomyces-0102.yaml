@@ -1,0 +1,30 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-saccharomyces-0102
+date: '2026-12-07'
+corner: hyperbolic-saccharomyces
+step: extract
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-extract/1.0
+inputs:
+- path: reports/2026-06-09_density-analysis/report_en.md
+  sha256: 85ffe31727c02a96b370f26d673bfb5aadeb11dd62bab97ab8b8ce6d177240f9
+- path: guide/RESULTS.md
+  sha256: 28d0dd3d0965fb28fe52ed1e5526a87633cf4228a58e5b2facedc65142028e1a
+- path: guide/EVIDENCE.md
+  sha256: 07c475d68a2a15cfe1c6bc5d9f5bbb8a7a479df11fd7c81822154402ab88a656
+- path: guide/FIGURES.md
+  sha256: 6282dd27f06ce5735d5d15d8e282ed2efd391b8004cd547b244c20cb393fe7da
+- path: guide/OPEN.md
+  sha256: a0933bd18c298aaa680a19e30e6275e1f77a3ce3e8f55198baa3c497d89d860d
+- path: knowledge/sources.yaml
+  sha256: 899d886a5dd3bd43f9fc6ba8a478d71ea767da42154296ea3eaa100f16eab540
+outputs:
+- path: knowledge/_parts/p2-density-results.yaml
+  sha256: b2dcb1f8b470d6928768a4f1b22350c7f15b4862b21247918cc3ad8222a4e4b5
+counts:
+  sources: 0
+  findings: 59
+notes: Part p2-density-results. Quotes self-checked by script (whitespace-normalised,
+  lines line..line+3). guide/FIGURES.md holds only figure indexes; no finding taken
+  from it.

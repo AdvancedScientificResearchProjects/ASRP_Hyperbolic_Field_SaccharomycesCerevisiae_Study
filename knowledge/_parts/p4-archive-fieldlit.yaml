@@ -1,0 +1,1094 @@
+- id: f-p4-archive-fieldlit-all-hypotheses-prereg
+  claim_en: The archived README (2026-11-19) states that all hypotheses were preregistered on OSF before data collection.
+  claim_ru: Архивный README (19.11.2026) утверждает, что все гипотезы были предварительно зарегистрированы на OSF до начала
+    сбора данных.
+  type: review-statement
+  polarity: positive
+  scope_en: Statement in the pre-showcase README about osf.io/vxkum (submitted Apr 4, accepted Apr 7, 2026); first analysed
+    batch dated 2026-06-09.
+  scope_ru: Утверждение в README до витрины про osf.io/vxkum (подано 4 апр., принято 7 апр. 2026); первый проанализированный
+    пакет датирован 09.06.2026.
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:109
+    quote: '*All hypotheses are preregistered on OSF ([osf.io/vxkum](https://osf.io/vxkum)) prior to data collection.*'
+    relation: supports
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:457
+    quote: '| **Date Accepted / Дата принятия** | Apr 7, 2026 |'
+    relation: qualifies
+  independence: &id001
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: 'no'
+  falsifiable_by_en: A time-stamped OSF registration that lacks any of the 11 hypotheses, or a data file with a creation date
+    before 2026-04-07, would refute the claim.
+  falsifiable_by_ru: Регистрация OSF с отметкой времени, где нет любой из 11 гипотез, либо файл данных с датой создания раньше
+    07.04.2026, опровергнет утверждение.
+  alternatives_en:
+  - The registration covers the fermentation-kinetics protocol only; the later density analysis was a separate, unregistered
+    analysis of images.
+  alternatives_ru:
+  - Регистрация охватывает только протокол кинетики ферментации; позднейший анализ плотности был отдельным незарегистрированным
+    анализом снимков.
+  assumptions_en:
+  - The claim concerns the hypotheses and not the analysis plan; the README gives no hash or version of the registered text.
+  assumptions_ru:
+  - Утверждение касается гипотез, а не плана анализа; README не даёт хэша или версии зарегистрированного текста.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0104
+- id: f-p4-archive-fieldlit-density-batch-registered-programme
+  claim_en: The README presents the density batch as the first analysed slice of a larger preregistered programme; the same
+    README states that staining, OD600 and fermentation outcomes of that programme are still pending.
+  claim_ru: README представляет пакет плотности как первый проанализированный срез более широкой предзарегистрированной программы;
+    тот же README указывает, что окрашивание, OD600 и результаты ферментации этой программы ещё в работе.
+  type: review-statement
+  polarity: positive
+  scope_en: Roadmap statement of the pre-showcase README; density was measured, fermentation kinetics were not.
+  scope_ru: Утверждение из дорожной карты README до витрины; плотность измерена, кинетика ферментации — нет.
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:709
+    quote: The density batch is the first analysed slice of a larger preregistered programme.
+    relation: supports
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:237
+    quote: Staining / OD600 / fermentation outcomes remain pending.
+    relation: qualifies
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:151
+    quote: The effect of CH17 is currently unknown.
+    relation: qualifies
+  independence: *id001
+  falsifiable_by_en: A registered outcome list that names cell density per field as a primary or secondary outcome would show
+    the density batch is inside the registered programme; absence of it would show the batch is exploratory.
+  falsifiable_by_ru: Список зарегистрированных исходов с плотностью клеток на кадр как первичным или вторичным исходом показал
+    бы, что пакет плотности входит в зарегистрированную программу; его отсутствие покажет, что пакет разведочный.
+  alternatives_en:
+  - The density result is an exploratory side analysis; no registered confirmatory test was run on it.
+  alternatives_ru:
+  - Результат плотности — разведочный побочный анализ; зарегистрированный подтверждающий тест на нём не проводили.
+  assumptions_en:
+  - Registered primary outcomes are fermentation rate, gas production and temporal progression of activity (Overview section
+    of the README).
+  assumptions_ru:
+  - Зарегистрированные первичные исходы — скорость ферментации, газообразование и временная прогрессия активности (раздел
+    Overview README).
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0104
+- id: f-p4-archive-fieldlit-reproducible-directional-effect
+  claim_en: The README reports a reproducible directional effect of field channels on yeast cell density across three image-analysis
+    methods, reproducible in 2 of 3 cycles; the same README says cycle 1 reverses the ordering and the data are pseudoreplicated.
+  claim_ru: README сообщает о воспроизводимом направленном эффекте каналов поля на плотность клеток дрожжей по трём методам
+    анализа изображений, воспроизводимом в 2 из 3 циклов; тот же README указывает, что цикл 1 обращает порядок, а данные псевдореплицированы.
+  type: observation
+  polarity: positive
+  scope_en: First imaging batch, cycles 001-003, 920-field LLM-scored subset of 990 images; one operator, one yeast batch.
+  scope_ru: Первый пакет снимков, циклы 001-003, подмножество 920 полей из 990 снимков, оценённое LLM; один оператор, одна
+    партия дрожжей.
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:402
+    quote: A reproducible directional effect on cell density was found across three independent image-analysis methods
+    relation: supports
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:370
+    quote: reproducible in 2 of 3 cycles
+    relation: supports
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:392
+    quote: Preliminary — 2 of 3 cycles agree; cycle 1 reverses ordering; pseudoreplicated, descriptive p-values; needs ≥5
+      cycles.
+    relation: undermines
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:415
+    quote: 3 cycles only, cycle 1 disagrees, no scale bar; evidence is cross-method/-cycle consistency, not p-values.
+    relation: undermines
+  independence: *id001
+  effect:
+    size: null
+    ci: null
+    n: 920 fields, 3 cycles
+    p: null
+  falsifiable_by_en: A fourth and fifth cycle in which the ordering CH17 > control > CH21 fails in the 100x cell count would
+    refute a reproducible directional effect; so would an analysis with cycle as the unit in which the channel contrast is
+    within cycle-to-cycle variation.
+  falsifiable_by_ru: Четвёртый и пятый цикл, где порядок CH17 > контроль > CH21 по счёту клеток при 100x не воспроизводится,
+    опровергнет воспроизводимый эффект; так же и анализ с циклом как единицей, где контраст каналов не выходит за межцикловую
+    вариацию.
+  alternatives_en:
+  - Cycle-to-cycle variation (culture age, inoculum, temperature in the basement versus the lab) explains the differences
+    between channels.
+  - Position of each sample relative to the emitter or the microscope field choice produces the density differences.
+  alternatives_ru:
+  - Межцикловая вариация (возраст культуры, инокулят, температура в подвале и в лаборатории) объясняет различия между каналами.
+  - Положение образца относительно излучателя или выбор поля микроскопа создаёт различия плотности.
+  assumptions_en:
+  - The three methods are treated as independent although they score the same images.
+  - Fields are treated as replicates; the README itself calls this pseudoreplication.
+  assumptions_ru:
+  - Три метода считаются независимыми, хотя оценивают одни и те же снимки.
+  - Поля считаются повторностями; сам README называет это псевдорепликацией.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0104
+- id: f-p4-archive-fieldlit-ch17-plus-83-percent
+  claim_en: The README reports 205 cells per field at 100x for CH17 against 112 for control (+83 %), and calls CH17 the strongest
+    growth enhancer; the same README marks the batch as preliminary and not confirmatory.
+  claim_ru: README сообщает 205 клеток на поле при 100x для CH17 против 112 в контроле (+83 %) и называет CH17 сильнейшим
+    стимулятором роста; тот же README помечает пакет как предварительный, не подтверждающий.
+  type: observation
+  polarity: positive
+  scope_en: CV cell count, 100x, cycles 2-3; control is CH0 (emitter off). Counts are per-field means.
+  scope_ru: CV-счёт клеток, 100x, циклы 2-3; контроль — CH0 (излучатель выключен). Счёт — средние по полю.
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:378
+    quote: '| **Cell count 100× / Счёт клеток 100×** | 112 | **205 (+83%)** | 118 (+5%) | **88 (−21%)** |'
+    relation: supports
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:388
+    quote: '| **CH17** | +83% cell count, ≈1.6–1.8× control, densest in every method (cycles 2–3, 100×)'
+    relation: supports
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:415
+    quote: '> **Preliminary, not confirmatory / Предварительно, не доказательство:**'
+    relation: qualifies
+  independence: *id001
+  effect:
+    size: +83 % (205 vs 112 cells per field)
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A replication with at least 5 cycles, cycle as the analysis unit, in which the CH17 versus CH0 cell count
+    ratio has a confidence interval containing 1, would refute the +83 % claim.
+  falsifiable_by_ru: Повтор минимум из 5 циклов с циклом как единицей анализа, где доверительный интервал отношения счёта
+    CH17 к CH0 содержит 1, опровергнет утверждение о +83 %.
+  alternatives_en:
+  - The +83 % comes from cycles 2-3 only; cycle 1 shows the opposite ordering, so a cycle effect may drive the number.
+  - Image-selection or focus differences between conditions change counts per field.
+  alternatives_ru:
+  - Рост +83 % получен только в циклах 2-3; цикл 1 показывает обратный порядок, поэтому число может создавать эффект цикла.
+  - Различия в выборе кадров или фокусе между условиями меняют счёт на поле.
+  assumptions_en:
+  - Cell count per field is a valid proxy of culture growth; no OD600 or viability data back it.
+  assumptions_ru:
+  - Счёт клеток на поле — достоверный показатель роста культуры; данных OD600 или жизнеспособности нет.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0104
+- id: f-p4-archive-fieldlit-ch17-no-a-priori-prediction
+  claim_en: The README states that no prediction was made for CH17 before the experiment (hypothesis H7 lists three open scenarios),
+    so the CH17 density increase is not a confirmation of a registered prediction.
+  claim_ru: README указывает, что для CH17 до эксперимента прогноза не делали (гипотеза H7 содержит три открытых сценария),
+    поэтому рост плотности при CH17 не подтверждает зарегистрированный прогноз.
+  type: review-statement
+  polarity: positive
+  scope_en: Hypothesis H7 and glossary entry of the pre-showcase README.
+  scope_ru: Гипотеза H7 и статья глоссария README до витрины.
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:151
+    quote: The effect of CH17 is currently unknown. It may (a) produce a weaker directional effect similar to CH19
+    relation: supports
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:625
+    quote: CH17 was "a priori unknown" = no prediction was made for it
+    relation: supports
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:204
+    quote: '| **CH17** | Unknown -- 3 scenarios (H7) / Неизвестен -- 3 сценария | Found in blue whale research / Найден в
+      исследовании голубых китов |'
+    relation: supports
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:388
+    quote: '**CH17** | +83% cell count'
+    relation: qualifies
+  independence: *id001
+  falsifiable_by_en: A dated pre-data document that predicts a CH17 density increase would refute this finding.
+  falsifiable_by_ru: Датированный документ до сбора данных, предсказывающий рост плотности при CH17, опроверг бы это утверждение.
+  alternatives_en:
+  - H7 scenario (a) "weaker directional effect similar to CH19" implicitly allowed growth; the effect is then partly predicted.
+  alternatives_ru:
+  - Сценарий (a) гипотезы H7 «более слабый направленный эффект, как у CH19» неявно допускал рост; тогда эффект частично предсказан.
+  assumptions_en:
+  - The README glossary describes the status at registration time faithfully.
+  assumptions_ru:
+  - Глоссарий README верно описывает состояние на момент регистрации.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0104
+- id: f-p4-archive-fieldlit-plasma-precedent-for-channel-predictions
+  claim_en: The README states that the companion Blood Plasma Study provided the plasma-system precedents for the directional
+    channel predictions (CH19 accelerating, CH21 delaying); it records CH17 only as "found in blue whale research".
+  claim_ru: README указывает, что сопутствующее Исследование плазмы крови дало плазменные прецеденты для направленных канальных
+    предсказаний (CH19 ускоряет, CH21 замедляет); для CH17 указано лишь «найден в исследовании голубых китов».
+  type: review-statement
+  polarity: positive
+  scope_en: Precedent column of the channel-prediction table and ecosystem table; the plasma record is an ASRP work, not an
+    independent source.
+  scope_ru: Колонка прецедентов таблицы предсказаний и таблица экосистемы; плазменная запись — работа ASRP, не независимый
+    источник.
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:202
+    quote: '| **CH19** | Accelerated fermentation phases / Ускорение фаз ферментации | Most coagulated + lysis / Максимальная
+      коагуляция + лизис |'
+    relation: supports
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:203
+    quote: '| **CH21** | Delayed fermentation phases / Замедление фаз ферментации | Lagged behind control / Отставал от контроля
+      |'
+    relation: supports
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:566
+    quote: provided the plasma-system precedents for the directional channel hypotheses in this repo
+    relation: supports
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:127
+    quote: Based on prior observations in plasma systems
+    relation: qualifies
+  independence:
+    independent_sources: 0
+    shared_authors: 'yes'
+    asrp_affiliated: 'yes'
+    circular: unknown
+  alternatives_en:
+  - Plasma coagulation and yeast fermentation share no known mechanism; the plasma precedent is an analogy, not evidence for
+    the yeast result.
+  alternatives_ru:
+  - У свёртывания плазмы и ферментации дрожжей нет известного общего механизма; плазменный прецедент — аналогия, не доказательство
+    для дрожжей.
+  assumptions_en:
+  - A direction seen in plasma transfers to yeast for the same emitter channel.
+  assumptions_ru:
+  - Направление, замеченное в плазме, переносится на дрожжи для того же канала излучателя.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0104
+- id: f-p4-archive-fieldlit-ch21-below-control
+  claim_en: The README reports CH21 at 88 cells per field against 112 for control (-21 %), consistent with the predicted deceleration,
+    but notes that cycle 1 reverses this ordering.
+  claim_ru: README сообщает для CH21 88 клеток на поле против 112 в контроле (-21 %), что согласуется с предсказанным замедлением,
+    но отмечает, что цикл 1 это обращает.
+  type: observation
+  polarity: positive
+  scope_en: CV cell count at 100x; cycles 2-3 agree, cycle 1 shows the reverse.
+  scope_ru: CV-счёт при 100x; циклы 2-3 согласуются, цикл 1 показывает обратное.
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:389
+    quote: '| **CH21** | −21% cell count, below control, sparsest in every method'
+    relation: supports
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:389
+    quote: Deceleration, as predicted — but cycle 1 reverses this
+    relation: qualifies
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:402
+    quote: Directionally consistent with the protocol prediction that CH21 decelerates division.
+    relation: supports
+  independence: *id001
+  effect:
+    size: -21 % (88 vs 112 cells per field)
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A replication of at least 5 cycles in which the CH21 versus CH0 count ratio has a confidence interval
+    containing 1 or lying above 1 would refute the claim.
+  falsifiable_by_ru: Повтор минимум из 5 циклов, где доверительный интервал отношения счёта CH21 к CH0 содержит 1 или лежит
+    выше 1, опроверг бы утверждение.
+  alternatives_en:
+  - Cycle 1 shows the reverse, so cycle-level variation may account for the pooled -21 %.
+  alternatives_ru:
+  - Цикл 1 показывает обратное, поэтому межцикловая вариация может объяснять сводные -21 %.
+  assumptions_en:
+  - Lower density reflects slower division and not cell loss; no viability data exist for this batch.
+  assumptions_ru:
+  - Меньшая плотность отражает медленное деление, а не потерю клеток; данных жизнеспособности для этого пакета нет.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0104
+- id: f-p4-archive-fieldlit-ch19-not-different-from-control
+  claim_en: The README reports that CH19 matches control by cell count (+5 %) and that the hypothesised faster division or
+    thinner cells are not supported on this endpoint batch.
+  claim_ru: README сообщает, что CH19 по счёту клеток совпадает с контролем (+5 %), а предполагаемые более быстрое деление
+    или более тонкие клетки на этом пакете не подтверждаются.
+  type: null-result
+  polarity: negative
+  scope_en: Endpoint imaging batch; kinetics were not measured, so the null concerns density and shape only.
+  scope_ru: Пакет конечной точки; кинетику не измеряли, поэтому нулевой результат касается только плотности и формы.
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:370
+    quote: CH19 matches control by count (its hypothesised kinetic/morphological effect
+    relation: supports
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:390
+    quote: Thinner/faster-division hypothesis NOT supported on this endpoint batch
+    relation: supports
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:382
+    quote: '| **Cell shape (elongation) / Форма (вытянутость)** | baseline / база | n.s. (not significant / незначимо) | rounder,
+      not thinner / круглее, не тоньше |'
+    relation: supports
+  independence: *id001
+  effect:
+    size: +5 % (118 vs 112)
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: A time-lapse with per-cell morphometry showing faster division or thinner cells under CH19 would refute
+    the null for those endpoints.
+  falsifiable_by_ru: Тайм-лапс с поклеточной морфометрией, показывающий более быстрое деление или более тонкие клетки при
+    CH19, опроверг бы нулевой результат по этим конечным точкам.
+  alternatives_en:
+  - An endpoint snapshot cannot see a transient kinetic difference; the null does not refute accelerated early division.
+  alternatives_ru:
+  - Снимок конечной точки не видит временную кинетическую разницу; нулевой результат не опровергает ускоренное раннее деление.
+  assumptions_en:
+  - Count at the endpoint is the only readout; division rate is not measured.
+  assumptions_ru:
+  - Единственный показатель — счёт на конечной точке; скорость деления не измерена.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0104
+- id: f-p4-archive-fieldlit-cell-area-smaller-all-channels
+  claim_en: The README reports smaller cell area at 100x in all field channels versus control (CH17 -12.7 %, CH19 -7.6 %,
+    CH21 -6.1 %) with descriptive p-values, and states the data are pseudoreplicated.
+  claim_ru: README сообщает меньшую площадь клеток при 100x во всех каналах поля по сравнению с контролем (CH17 -12,7 %, CH19
+    -7,6 %, CH21 -6,1 %) с описательными p-значениями и указывает, что данные псевдореплицированы.
+  type: observation
+  polarity: positive
+  scope_en: Per-cell area from CV segmentation, 100x; no scale bar in the images, so area is in pixels or relative units.
+  scope_ru: Площадь клеток по CV-сегментации, 100x; на снимках нет масштабной линейки, поэтому площадь в пикселях или относительных
+    единицах.
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:381
+    quote: '| **Cell area 100× / Площадь клеток 100×** | baseline / база | −12.7% (p≈6e-11'
+    relation: supports
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:392
+    quote: Preliminary — 2 of 3 cycles agree; cycle 1 reverses ordering; pseudoreplicated, descriptive p-values; needs ≥5
+      cycles.
+    relation: undermines
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:390
+    quote: but so are all field channels
+    relation: qualifies
+  independence: *id001
+  effect:
+    size: -12.7 % / -7.6 % / -6.1 %
+    ci: null
+    n: null
+    p: 6e-11 / 6e-5 / 4e-3 (descriptive)
+  falsifiable_by_en: A re-analysis with cycle or sample as the unit in which the area contrast is not distinguishable from
+    zero would refute the claim.
+  falsifiable_by_ru: Повторный анализ с циклом или образцом как единицей, где контраст площади неотличим от нуля, опроверг
+    бы утверждение.
+  alternatives_en:
+  - 'Cell-size shift follows from density: crowded fields change segmentation and apparent cell size.'
+  - A shift common to all three field channels may be a handling or cycle effect and not a channel effect.
+  alternatives_ru:
+  - 'Сдвиг размера клеток следует из плотности: переполненные поля меняют сегментацию и кажущийся размер.'
+  - Сдвиг, общий для трёх каналов, может быть эффектом обработки или цикла, а не канала.
+  assumptions_en:
+  - Per-cell units are treated as independent for the p-values, which the README calls pseudoreplicated.
+  assumptions_ru:
+  - Для p-значений клетки считаются независимыми, что README называет псевдорепликацией.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0104
+- id: f-p4-archive-fieldlit-cross-method-agreement-spearman
+  claim_en: The README reports per-field rank agreement between the three density methods at 100x (Spearman rho 0.88, 0.89
+    and 0.81), and calls the methods independent although all three score the same images.
+  claim_ru: README сообщает согласие рангов по полям между тремя методами плотности при 100x (ρ Спирмена 0,88, 0,89 и 0,81)
+    и называет методы независимыми, хотя все три оценивают одни и те же снимки.
+  type: correlation
+  polarity: positive
+  scope_en: Per-field correlation between CV count, CV occupancy and blind LLM scoring on the same 100x images.
+  scope_ru: Корреляция по полям между CV-счётом, CV-занятостью и слепой LLM-оценкой на одних и тех же снимках 100x.
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:413
+    quote: 'Per-field method agreement (Spearman): CV-count ↔ occupancy ρ=0.88; occupancy ↔ LLM ρ=0.89; CV-count ↔ LLM ρ=0.81
+      (at 100×).'
+    relation: supports
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:402
+    quote: three independent image-analysis methods
+    relation: qualifies
+  independence: *id001
+  effect:
+    size: rho 0.88 / 0.89 / 0.81
+    ci: null
+    n: null
+    p: null
+  falsifiable_by_en: Agreement between the methods on a separately acquired image set that drops below a rank correlation
+    of about 0.5 would refute generality of the agreement.
+  falsifiable_by_ru: Согласие методов на отдельно полученном наборе снимков с рангом корреляции ниже около 0,5 опровергло
+    бы общность согласия.
+  alternatives_en:
+  - Agreement shows that the methods measure image content alike; it does not show that the content tracks culture growth
+    or the field.
+  alternatives_ru:
+  - Согласие показывает, что методы одинаково измеряют содержимое снимка; оно не показывает, что содержимое отражает рост
+    культуры или поле.
+  assumptions_en:
+  - Shared inputs make method errors correlated, so agreement is weaker evidence than independent replication.
+  assumptions_ru:
+  - Общие входные данные делают ошибки методов коррелированными, поэтому согласие слабее независимого повтора.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0104
+- id: f-p4-archive-fieldlit-first-batch-no-viability-stain
+  claim_en: The README states that the first analysed microscopy batch (2026-06-09) used no viability stain, although the
+    registered protocol specifies methylene blue staining, so the batch reports cell density only and no live/dead data.
+  claim_ru: README указывает, что первый проанализированный пакет микроскопии (09.06.2026) не использовал окрашивание жизнеспособности,
+    хотя зарегистрированный протокол предусматривает метиленовый синий, поэтому пакет даёт только плотность клеток без данных
+    живые/мёртвые.
+  type: method
+  polarity: negative
+  scope_en: Deviation of the first analysed batch from the registered viability protocol; confirmed by the researcher per
+    the README.
+  scope_ru: Отклонение первого проанализированного пакета от зарегистрированного протокола жизнеспособности; подтверждено
+    исследователем по README.
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:237
+    quote: This is the *registered* viability protocol.
+    relation: supports
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:237
+    quote: used NO viability stain
+    relation: qualifies
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:100
+    quote: '| **Viability Assay / Анализ жизнеспособности** | Methylene blue staining'
+    relation: supports
+  independence: *id001
+  falsifiable_by_en: Stained images in the 2026-06-09 data folder or a lab log of staining on that batch would refute the
+    statement.
+  falsifiable_by_ru: Окрашенные снимки в папке данных за 09.06.2026 или лабораторный журнал окрашивания этого пакета опровергли
+    бы утверждение.
+  alternatives_en:
+  - The blue cast in the images (read by the README as medium or illumination) could come from the stain.
+  alternatives_ru:
+  - Синий оттенок снимков (в README объяснён средой или подсветкой) мог бы происходить от красителя.
+  assumptions_en:
+  - The researcher confirmation cited in the README is accurate; the README gives no log.
+  assumptions_ru:
+  - Подтверждение исследователя, на которое ссылается README, верно; журнала README не приводит.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0104
+- id: f-p4-archive-fieldlit-rct-double-blind-design-claim
+  claim_en: The README describes the study as a randomized, double-blind controlled experiment with N = 25-50, while the first
+    analysed batch is three cycles with a subset of 920 fields scored by an LLM and called pseudoreplicated.
+  claim_ru: README описывает исследование как рандомизированный двойной слепой контролируемый эксперимент с N = 25-50, тогда
+    как первый проанализированный пакет — три цикла с подмножеством 920 полей, оценённым LLM, и назван псевдореплицированным.
+  type: review-statement
+  polarity: positive
+  scope_en: Design as described in Key Metrics versus what the first batch actually provides.
+  scope_ru: Дизайн по таблице Key Metrics и то, что фактически даёт первый пакет.
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:91
+    quote: '| **Study Type / Тип исследования** | Randomized Controlled Experiment, double-blind'
+    relation: supports
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:95
+    quote: '| **Total Sample Size / Общий размер выборки** | N = 25-50 |'
+    relation: supports
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:392
+    quote: pseudoreplicated, descriptive p-values
+    relation: qualifies
+  independence: *id001
+  falsifiable_by_en: A randomisation log (RNG output) and a blinding code key for the 2026-06-09 batch would support the design
+    claim; their absence would refute it for that batch.
+  falsifiable_by_ru: Журнал рандомизации (вывод ГСЧ) и ключ кодов ослепления для пакета 09.06.2026 подтвердили бы заявленный
+    дизайн; их отсутствие опровергло бы его для этого пакета.
+  alternatives_en:
+  - The batch was run as a sequential three-cycle pilot, not as the registered RCT.
+  alternatives_ru:
+  - Пакет был проведён как последовательный пилот из трёх циклов, а не как зарегистрированное РКИ.
+  assumptions_en:
+  - Key Metrics describes the registered plan and not the executed batch.
+  assumptions_ru:
+  - Key Metrics описывает зарегистрированный план, а не выполненный пакет.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0104
+- id: f-p4-archive-fieldlit-llm-blind-scoring-subset
+  claim_en: The README states that blind vision scoring of cell density was done by Claude Opus 4.8 on 920 fields, a subset
+    of the 990 images, in parallel with Cellpose segmentation and classical CV.
+  claim_ru: README указывает, что слепую визуальную оценку плотности клеток выполнил Claude Opus 4.8 на 920 полях, подмножестве
+    из 990 снимков, параллельно с сегментацией Cellpose и классическим CV.
+  type: method
+  polarity: positive
+  scope_en: Analysis stack of the first batch; LLM output is a density score, not a count.
+  scope_ru: Аналитический стек первого пакета; результат LLM — оценка плотности, а не счёт.
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:435
+    quote: '| **Anthropic** | Claude Opus 4.8 (claude-opus-4-8) | Blind vision density scoring'
+    relation: supports
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:370
+    quote: 920 fields, LLM-scored subset
+    relation: supports
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:436
+    quote: '| **Cellpose** | cyto2 (cellpose 3.x) | CV cell segmentation / count'
+    relation: supports
+  independence: *id001
+  alternatives_en:
+  - The subset of 920 of 990 images may be selected non-randomly.
+  alternatives_ru:
+  - Подмножество из 920 из 990 снимков могло быть отобрано нерандомно.
+  assumptions_en:
+  - The LLM was blind to channel labels; the README says so without a log.
+  assumptions_ru:
+  - LLM не знала меток каналов; README говорит это без журнала.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0104
+- id: f-p4-archive-fieldlit-patent-application-kz-2025-1095
+  claim_en: The README names patent application KZ 2025/1095.1 (Fractal Biomedical Hyperbolic Field System) as the basis of
+    the emitter hardware and channel configurations CH17/CH19/CH21, with status "Substantive Exam" as of 2026-11-19; a patent
+    application is no evidence that the emitter has a biological effect.
+  claim_ru: README называет заявку KZ 2025/1095.1 (Фрактальная биомедицинская система гиперболического поля) основой аппаратных
+    излучателей и конфигураций каналов CH17/CH19/CH21 со статусом «Substantive Exam» на 19.11.2026; патентная заявка не доказывает
+    биологического эффекта излучателя.
+  type: review-statement
+  polarity: positive
+  scope_en: Legal status as the study states it publicly; not verified against the Kazpatent register. Listed for owner review.
+  scope_ru: Правовой статус в изложении исследования; не проверен по реестру Казпатента. Передан владельцу на проверку.
+  record_status: stated
+  evidence_level: E1
+  design: n/a
+  evidence:
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:103
+    quote: '| **Patent / Патент** | KZ 2025/1095.1 (Fractal Biomedical Hyperbolic Field System) |'
+    relation: supports
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:465
+    quote: the emitter hardware and channel configurations (CH17/CH19/CH21) used here are the same hardware family covered
+      by that filing
+    relation: supports
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:469
+    quote: '| **Fractal Biomedical Hyperbolic Field System** | KZ 2025/1095.1 | Substantive Exam'
+    relation: supports
+  independence: *id001
+  alternatives_en:
+  - The application number and status may have changed after 2026-11-19; the study later corrected the patent wording.
+  alternatives_ru:
+  - Номер и статус заявки могли измениться после 19.11.2026; исследование позже исправило формулировку о патенте.
+  assumptions_en:
+  - The study statement of status is quoted, not checked.
+  assumptions_ru:
+  - Заявленный в исследовании статус приведён как цитата, не проверен.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0104
+- id: f-p4-archive-fieldlit-sladicekova-lf-emf-inhibits-growth
+  claim_en: Sladicekova et al. report that a 900 Hz, 2.3 mT low-frequency magnetic field inhibited growth of Saccharomyces
+    cerevisiae over 8 hours versus a shielded control; exposed samples had lower cell concentration in every one of five paired
+    measurements.
+  claim_ru: Sladicekova и соавт. сообщают, что низкочастотное магнитное поле 900 Гц, 2,3 мТл подавляло рост Saccharomyces
+    cerevisiae за 8 часов по сравнению с экранированным контролем; у экспонированных образцов концентрация клеток была ниже
+    во всех пяти парных измерениях.
+  type: causal
+  polarity: positive
+  scope_en: Five paired experiments, YPD medium at 28 °C, counts in one Neubauer square per measurement; control shielded
+    to one sixth of the field, not zero.
+  scope_ru: Пять парных опытов, среда YPD при 28 °C, счёт в одном квадрате камеры Нейбауэра; контроль экранирован до одной
+    шестой поля, не до нуля.
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: sladicekova2021
+    locator: knowledge/files/sladicekova2021/paper.txt:19
+    quote: The results indicate that LF EMF at given parameters has an inhibitory effect on the growth and mul-
+    relation: supports
+  - source: sladicekova2021
+    locator: knowledge/files/sladicekova2021/paper.txt:232
+    quote: In each of the measurements it was confirmed that the cell concentration in the E sam-
+    relation: supports
+  - source: sladicekova2021
+    locator: knowledge/files/sladicekova2021/paper.txt:91
+    quote: The measured magnetic flux density inside the shielding box was six-fold lower comparing
+    relation: qualifies
+  independence: &id002
+    independent_sources: 1
+    shared_authors: 'no'
+    asrp_affiliated: 'no'
+    circular: 'no'
+  effect:
+    size: E/C ratio 0.72 at 8 h
+    ci: null
+    n: 5
+    p: 0.048
+  falsifiable_by_en: A pre-registered replication with 20 or more paired runs, blinded counting and a zero-field control that
+    shows an E/C ratio at 8 h not different from 1 would refute the inhibition.
+  falsifiable_by_ru: Предрегистрированный повтор из 20 и более парных опытов со слепым подсчётом и контролем с нулевым полем,
+    где отношение E/C на 8 ч неотличимо от 1, опроверг бы подавление.
+  alternatives_en:
+  - Temperature or air-flow differences between the two incubator cavities cause the growth difference.
+  - Unblinded manual counting of a single square per sample introduces counting bias.
+  alternatives_ru:
+  - Различия температуры или потока воздуха между двумя полостями инкубатора вызывают разницу роста.
+  - Неслепой ручной подсчёт одного квадрата на образец вносит смещение.
+  assumptions_en:
+  - The shielded cavity differs from the exposed one only in field strength.
+  assumptions_ru:
+  - Экранированная полость отличается от экспонированной только напряжённостью поля.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0104
+- id: f-p4-archive-fieldlit-sladicekova-ratio-p-borderline
+  claim_en: Sladicekova et al. give the mean exposed-to-control concentration ratio at 8 hours as 0.716 ± 0.13 (p up to 0.0482)
+    from five measurements, and note that the standard deviation grew with time.
+  claim_ru: Sladicekova и соавт. приводят среднее отношение концентраций экспонированных и контрольных клеток на 8 часах 0,716
+    ± 0,13 (p до 0,0482) по пяти измерениям и отмечают рост стандартного отклонения со временем.
+  type: observation
+  polarity: positive
+  scope_en: Paired test, N = 5, endpoint 8 h; Table 2 gives p = 0.0480 for the same point, so the text and the table differ
+    in the third digit.
+  scope_ru: Парный критерий, N = 5, конечная точка 8 ч; таблица 2 даёт p = 0,0480 для той же точки, текст и таблица различаются
+    в третьей цифре.
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: sladicekova2021
+    locator: knowledge/files/sladicekova2021/paper.txt:235
+    quote: arithmetic mean of the ratios of the concentrations of E
+    relation: supports
+  - source: sladicekova2021
+    locator: knowledge/files/sladicekova2021/paper.txt:304
+    quote: that the SD increased significantly over time, which is actually seen in the decreasing P
+    relation: qualifies
+  independence: *id002
+  effect:
+    size: 0.716 ± 0.13
+    ci: null
+    n: 5
+    p: '0.0482'
+  falsifiable_by_en: A larger replication with the E/C ratio at 8 h near 1 would refute the effect size.
+  falsifiable_by_ru: Более крупный повтор с отношением E/C на 8 ч около 1 опроверг бы величину эффекта.
+  alternatives_en:
+  - With N = 5 and p close to 0.05 the result is compatible with chance.
+  alternatives_ru:
+  - При N = 5 и p около 0,05 результат совместим со случайностью.
+  assumptions_en:
+  - Paired test assumptions (normality) hold; the paper states they passed a normality test.
+  assumptions_ru:
+  - Допущения парного критерия (нормальность) выполнены; статья сообщает, что тест нормальности пройден.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0104
+- id: f-p4-archive-fieldlit-sladicekova-prior-yeast-emf-inhibition
+  claim_en: Sladicekova et al. state that earlier work reported reduced yeast growth under low-frequency EMF (Novak 2007;
+    Barabas 2015; Bereta at 1600 Hz).
+  claim_ru: Sladicekova и соавт. указывают, что более ранние работы сообщали о сниженном росте дрожжей при низкочастотном
+    ЭМП (Novak 2007; Barabas 2015; Bereta на 1600 Гц).
+  type: review-statement
+  polarity: positive
+  scope_en: Authors summary of cited studies; not checked against those studies.
+  scope_ru: Резюме авторов по цитируемым работам; не сверено с этими работами.
+  record_status: stated
+  evidence_level: E1
+  design: literature-review
+  evidence:
+  - source: sladicekova2021
+    locator: knowledge/files/sladicekova2021/paper.txt:67
+    quote: that the number and growth of yeast of the genus Saccharomyces cerevisiae were reduced
+    relation: supports
+  - source: sladicekova2021
+    locator: knowledge/files/sladicekova2021/paper.txt:307
+    quote: inhibitory effect of EMF on yeast cell growth was also observed at similar exposure para-
+    relation: supports
+  independence: *id002
+  alternatives_en:
+  - The cited studies may differ in field type, frequency and temperature, which the summary hides.
+  alternatives_ru:
+  - Цитируемые работы могут различаться типом поля, частотой и температурой, чего резюме не показывает.
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0104
+- id: f-p4-archive-fieldlit-kthiri-smf-250mt-growth-decrease-recovery
+  claim_en: Kthiri et al. report that a static magnetic field of 250 mT lowered S. cerevisiae growth and viable cell count
+    at 6 hours, with no difference at 3 hours and recovery to near control by 9 hours.
+  claim_ru: Kthiri и соавт. сообщают, что статическое магнитное поле 250 мТл снижало рост и число жизнеспособных клеток S.
+    cerevisiae на 6 часах, без различий на 3 часах и с восстановлением почти до контроля к 9 часам.
+  type: causal
+  polarity: positive
+  scope_en: BY4741 wild type, YPD at 30 °C, six independent experiments; OD600 and CFU readouts; field 250 mT, static.
+  scope_ru: Дикий тип BY4741, YPD при 30 °C, шесть независимых опытов; OD600 и КОЕ; поле 250 мТл, статическое.
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: kthiri2019
+    locator: knowledge/files/kthiri2019/paper.txt:228
+    quote: SMF exposure induced a decrease in cell growth at 6 h compared to unexposed cells. The
+    relation: supports
+  - source: kthiri2019
+    locator: knowledge/files/kthiri2019/paper.txt:232
+    quote: reveal that there is no significant difference (p > 0.05) between exposed and control samples at
+    relation: supports
+  - source: kthiri2019
+    locator: knowledge/files/kthiri2019/paper.txt:234
+    quote: an increase of CFU in exposed cells at 9 h which was almost comparable with control.
+    relation: supports
+  independence: *id002
+  effect:
+    size: OD600 0.59 vs 3.5 at 6 h
+    ci: null
+    n: 6
+    p: null
+  falsifiable_by_en: A replication with temperature logged inside the exposed and control vessels that shows the 6 h growth
+    difference vanishes would refute the field cause.
+  falsifiable_by_ru: Повтор с регистрацией температуры внутри экспонированного и контрольного сосудов, где разница роста на
+    6 ч исчезает, опроверг бы полевую причину.
+  alternatives_en:
+  - Heating by the coils or water-circulation differences changes growth, not the field.
+  - The OD600 values 0.59 and 3.5 at 6 h look out of line with 0.3 at 3 h and need a check of the source.
+  alternatives_ru:
+  - Нагрев катушками или различия водной циркуляции меняют рост, а не поле.
+  - Значения OD600 0,59 и 3,5 на 6 ч выглядят несогласованными с 0,3 на 3 ч и требуют проверки по источнику.
+  assumptions_en:
+  - Control cultures sat in the same coil with the current off.
+  assumptions_ru:
+  - Контрольные культуры находились в той же катушке с выключенным током.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0104
+- id: f-p4-archive-fieldlit-kthiri-oxidative-stress-markers
+  claim_en: Kthiri et al. report that 9 hours of 250 mT static field raised catalase (about two-fold), SOD, protein carbonyls
+    and MDA, and lowered glutathione peroxidase about two-fold, and interpret this as oxidative stress.
+  claim_ru: Kthiri и соавт. сообщают, что 9 часов статического поля 250 мТл повысили каталазу (примерно вдвое), СОД, карбонилы
+    белков и МДА и снизили глутатионпероксидазу примерно вдвое, и трактуют это как окислительный стресс.
+  type: mechanism
+  polarity: positive
+  scope_en: Enzyme assays on cell extracts at 6 h and 9 h; three determinations per assay; mechanism is inferred from marker
+    changes.
+  scope_ru: Ферментные анализы клеточных экстрактов на 6 и 9 ч; по три определения; механизм выведен из изменения маркеров.
+  record_status: stated
+  evidence_level: E1
+  design: observational
+  evidence:
+  - source: kthiri2019
+    locator: knowledge/files/kthiri2019/paper.txt:238
+    quote: However, after 9 h of exposure, a significant almost two-fold increase of CAT activity
+    relation: supports
+  - source: kthiri2019
+    locator: knowledge/files/kthiri2019/paper.txt:242
+    quote: 3C). In contrast, GPX activity was strongly reduced after 9 h of exposure which decreased
+    relation: supports
+  - source: kthiri2019
+    locator: knowledge/files/kthiri2019/paper.txt:268
+    quote: increase of MDA concentration (P < 0.05) was observed in SMF-exposed cells at 9 h (Fig 5).
+    relation: supports
+  - source: kthiri2019
+    locator: knowledge/files/kthiri2019/paper.txt:267
+    quote: SMF exposure for 6 h caused approximately 50% decrease in MDA levels.
+    relation: qualifies
+  independence: *id002
+  falsifiable_by_en: A rescue by an antioxidant that leaves the marker changes unchanged, or the same markers rising in a
+    thermal-only control, would refute a field-driven oxidative stress.
+  falsifiable_by_ru: Спасение антиоксидантом, не меняющее маркеры, либо рост тех же маркеров в чисто тепловом контроле опроверг
+    бы вызванный полем окислительный стресс.
+  alternatives_en:
+  - Marker shifts follow from the growth-phase difference between exposed and control cultures at the sampling time.
+  alternatives_ru:
+  - Сдвиги маркеров следуют из различия фазы роста экспонированной и контрольной культур в момент отбора.
+  assumptions_en:
+  - Enzyme activity changes reflect reactive oxygen species production and not a growth-phase artefact.
+  assumptions_ru:
+  - Изменения активности ферментов отражают образование активных форм кислорода, а не артефакт фазы роста.
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0104
+- id: f-p4-archive-fieldlit-kthiri-literature-contradictory-and-null
+  claim_en: Kthiri et al. state that earlier studies of magnetic fields on yeast gave contradictory results, including no
+    change in growth at 0.35 and 2.45 mT (static and 50 Hz, 24 and 72 h) and none at 159 mT on agar plates.
+  claim_ru: Kthiri и соавт. указывают, что прежние исследования магнитных полей на дрожжах дали противоречивые результаты,
+    включая отсутствие изменения роста при 0,35 и 2,45 мТл (статическое и 50 Гц, 24 и 72 ч) и при 159 мТл на агаре.
+  type: review-statement
+  polarity: 'null'
+  scope_en: Authors summary of cited studies; not checked against those studies.
+  scope_ru: Резюме авторов по цитируемым работам; не сверено с этими работами.
+  record_status: stated
+  evidence_level: E1
+  design: literature-review
+  evidence:
+  - source: kthiri2019
+    locator: knowledge/files/kthiri2019/paper.txt:272
+    quote: studies have previously exposed yeast cells to varying strengths and durations of both static
+    relation: supports
+  - source: kthiri2019
+    locator: knowledge/files/kthiri2019/paper.txt:273
+    quote: and alternative MFs, the results have often been contradictory. For example, it was shown that
+    relation: supports
+  - source: kthiri2019
+    locator: knowledge/files/kthiri2019/paper.txt:283
+    quote: at 0.35 and 2.45 mT with exposure times of 24 and 72 h failed to alter the growth of WS8105-
+    relation: supports
+  independence: *id002
+  alternatives_en:
+  - The inconsistency may follow from differences in strain, medium, temperature control and readout, not from field strength
+    alone.
+  alternatives_ru:
+  - Несогласованность может следовать из различий штамма, среды, контроля температуры и показателя, а не только напряжённости
+    поля.
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0104
+- id: f-p4-archive-fieldlit-kthiri-yeast-wild-type-resistant
+  claim_en: Kthiri et al. state that wild-type yeasts are relatively resistant to external stressors due to efficient repair
+    mechanisms, even at high doses of physical or chemical agents.
+  claim_ru: Kthiri и соавт. указывают, что дикие дрожжи относительно устойчивы к внешним стрессорам благодаря эффективным
+    механизмам репарации даже при высоких дозах физических или химических агентов.
+  type: review-statement
+  polarity: positive
+  scope_en: General statement in the introduction; context for how large a field effect on yeast can be expected.
+  scope_ru: Общее утверждение во введении; контекст для оценки возможной величины эффекта поля на дрожжи.
+  record_status: stated
+  evidence_level: E1
+  design: literature-review
+  evidence:
+  - source: kthiri2019
+    locator: knowledge/files/kthiri2019/paper.txt:95
+    quote: Wild type yeasts are relatively resis-
+    relation: supports
+  independence: *id002
+  alternatives_en:
+  - Resistance is relative; high-dose stressors still reduce growth, as the same paper shows at 250 mT.
+  alternatives_ru:
+  - Устойчивость относительна; стрессоры в высокой дозе всё же снижают рост, как показывает эта же статья при 250 мТл.
+  assumptions_en: []
+  assumptions_ru: []
+  verification:
+    mechanical: pending
+    semantic: pending
+    verified_by: null
+    verified_at: null
+    signed_by: []
+    spot_checked: 'no'
+  external: 'no'
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0104
