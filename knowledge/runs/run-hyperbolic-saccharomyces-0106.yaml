@@ -1,0 +1,39 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-saccharomyces-0106
+date: '2026-12-07'
+corner: hyperbolic-saccharomyces
+step: extract
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-extract/1.0
+inputs:
+- path: knowledge/sources.yaml
+  sha256: 899d886a5dd3bd43f9fc6ba8a478d71ea767da42154296ea3eaa100f16eab540
+- path: knowledge/files/pachitariu2022cellpose2/paper.txt
+  sha256: f94aa7adf6384599faaa2b6f08cc0e33ae0f46cfda95906821a0926521d040c3
+- path: knowledge/files/stringer2025cellpose3/paper.txt
+  sha256: fce41c1e909779dd16ab97e953f6053c6a97dd7e4d8b3224487f816eaad1dd14
+- path: knowledge/files/august2019/paper.txt
+  sha256: 59a8b990ae4d268df81220ec5f14f7b957226278e37a64365f8ee05f4eacff46
+- path: knowledge/files/student1907/paper.txt
+  sha256: 0e4cfd20d45e494a0b9a003817b8b05af5634ffbdb3313a725d997543c982979
+- path: knowledge/files/spearman1904/paper.txt
+  sha256: d1aa5e1e2c54c34ce7aa4a31ed53fc61b37dcb2503972df6e9335db558baa0b8
+- path: reports/2026-06-09_density-analysis/report_en.md
+  sha256: 85ffe31727c02a96b370f26d673bfb5aadeb11dd62bab97ab8b8ce6d177240f9
+- path: guide/DATA.md
+  sha256: 7554806f8fa2df504033e5580c529ddfb55bfec48595000375f0aa642345eb1f
+- path: guide/RESULTS.md
+  sha256: 28d0dd3d0965fb28fe52ed1e5526a87633cf4228a58e5b2facedc65142028e1a
+- path: references/notes/pachitariu2022cellpose2.md
+  sha256: 3f457e41c420d4da9e9882422960ffc2a4062e192714c454b2bd4d1bb3f7d2c7
+outputs:
+- path: knowledge/_parts/p6-methods-fulltext.yaml
+  sha256: c8fb7cc49d16c75f3eb8687f54a17c0e0ecc0557f09685010e9368c676301115
+counts:
+  sources: 0
+  findings: 40
+notes: Part p6-methods-fulltext. 40 findings from stored full texts of Cellpose 2.0, Cellpose3, August
+  2019, Student 1907, Spearman 1904 and the study own methods statements. All quotes self-checked mechanically
+  (normalised quote found in lines line-1..line+3). All records record_status stated, evidence_level E1,
+  verification pending. Student 1907 and Spearman 1904 are not cited in the study text itself.

@@ -1,0 +1,77 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-saccharomyces-0105
+date: '2026-12-07'
+corner: hyperbolic-saccharomyces
+step: extract
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-extract/1.0
+inputs:
+- path: references/README.md
+  sha256: f74e8b2569998aa99932307c32a452beddfcb567ac2e8feb34f37f2b2e9326bf
+- path: references/notes/asrp2026yeast_osf.md
+  sha256: 4dc7c6205baf4be555c702d1a34b0ce15e955284b050c89a3c68136cd42e88a7
+- path: references/notes/august2019.md
+  sha256: 51e2f538bf136da021e9e088f0c44f7a4fefacc972caf4776b388000b2c945ba
+- path: references/notes/ditalia2007.md
+  sha256: 0d7eb8407107fab790a8dffd632a63e701dc48f1dbdc808d15274cfb5391e90a
+- path: references/notes/gos1997.md
+  sha256: 5bbafc27990c1c1c637377cf407d641779adfc8afc3f2dfa154dc7342b2e5232
+- path: references/notes/grundler1983.md
+  sha256: fb77e55f8eb088e938ef89a702af41dab61c0332120deedc446cbedf855676c6
+- path: references/notes/holman2015.md
+  sha256: 663bcf33f1ebbb27540e90f934c6b5ddf608dffcb1f1f7c0d01f1502624d1546
+- path: references/notes/hurlbert1984.md
+  sha256: 44a403c76ce3a3b40be2f72ac95f93c1b48d3dd2c34007a1d03145e83b176810
+- path: references/notes/jorgensen2004.md
+  sha256: b0b984c026fdd8f50bb571809a3a416f135f02b0c73c0389afba96ce3f60ec25
+- path: references/notes/kato2021.md
+  sha256: f0da49759890e0949719a3d944b002277f860d1f477e1f703daf13930c3dec62
+- path: references/notes/kthiri2019.md
+  sha256: fe6b5e1a7774b928ef0219d3af8bf6be0120a2f07a2eb0b57a5e0e0dc2bcb1a3
+- path: references/notes/lakens2017.md
+  sha256: 6674decac7a40285ff162bb0d713950c15d2e214155a1f1e02b8e37b80b7a402
+- path: references/notes/lazic2010.md
+  sha256: 79c46b6744e5b5aae5769ade03d8a941d2875212c517b364b99fcd50548dba6c
+- path: references/notes/lazic2018.md
+  sha256: d3cd26a38c5570abdd38a8c8fdbbeb814192c501c884dc361d621009b720ce81
+- path: references/notes/midani2021amiga.md
+  sha256: a9970a6ed0357221c20143f153b57a554a750cebd98bdc0ad71d811189fa737c
+- path: references/notes/nosek2018.md
+  sha256: 6b7162db49aef39e07b4025650b57f591dd9640089975136f3b6084d18e034d7
+- path: references/notes/novak2007.md
+  sha256: 90a8296b8671b0f5be40247a36774d3edb6884693e71151309c5cb7c89ca6582
+- path: references/notes/pachitariu2022cellpose2.md
+  sha256: 3f457e41c420d4da9e9882422960ffc2a4062e192714c454b2bd4d1bb3f7d2c7
+- path: references/notes/painting1990.md
+  sha256: 7f695cbb3cb30012308abd4b1487ee6815184029b7b0d8703b5206164f7c9aed
+- path: references/notes/ruizgomez2004.md
+  sha256: 8d6712cc389321260daafda5ad0e3736c3109a54d72cfe6b5bc27a824355347a
+- path: references/notes/schmidtglenewinkel2014.md
+  sha256: 4d43de84b8e3dcf3e01ebb9260ceca189482b1ebcc5a3fd442d544725ae477cb
+- path: references/notes/sladicekova2021.md
+  sha256: c7a4054e49beadb3224b2a0278bd6d449c405514d28a04238c8eb71381d3ee81
+- path: references/notes/stringer2021cellpose.md
+  sha256: f7388448390a602a30f27bb59d7c5698e21526786b62da7ae537acc83d45641f
+- path: references/notes/stringer2025cellpose3.md
+  sha256: fb2abafb16fd8b8afedcad1fbf38b615f420c441980ee5fb79b98772430da368
+- path: references/notes/student1907.md
+  sha256: 65b2fe1262e17c8d6170a9c04448ad24d566dbb2c66bd4acf301d64486ebdc17
+- path: references/notes/zhao2025yeastsam.md
+  sha256: cf0651163f940c925941f45eeecc8934c2f701a5df295cd3cddd090285ff1851
+- path: knowledge/files/lazic2018/paper.txt
+  sha256: d8eb2e58e8870124ffb6c3f0e8144ecc23a35738b5cb0b913333e46f09c0ebd8
+- path: knowledge/files/holman2015/paper.txt
+  sha256: b94c60f086084d739a16c3056500a026875fcacd23ff0d98f4786caf9737b545
+- path: knowledge/sources.yaml
+  sha256: 899d886a5dd3bd43f9fc6ba8a478d71ea767da42154296ea3eaa100f16eab540
+outputs:
+- path: knowledge/_parts/p5-notes-pseudorep.yaml
+  sha256: d6dbdf9d97225dfa45a4ebdba7cdbd176d5bdbb10b5d4c2e61a2578d7a0b6586
+counts:
+  sources: 0
+  findings: 58
+notes: 'Part p5-notes-pseudorep: 58 findings from references/README.md, 25 reading
+  notes, and the stored full texts of lazic2018 and holman2015. Quotes in notes files
+  are the study''s own sentences about sources; stored-text quotes added for lazic2018
+  and holman2015 only. Self-check with the corner checker: 0 errors.'
