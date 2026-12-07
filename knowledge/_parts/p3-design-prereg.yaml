@@ -45,10 +45,10 @@
   assumptions_ru:
   - Проект OSF osf.io/vxkum существует, отметка времени регистрации равна 2026-04-04.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -86,10 +86,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -131,10 +131,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -164,6 +164,10 @@
     locator: OSF_PREREGISTRATION.md:87
     quote: '| **Cell count per field / Счёт клеток на кадр** |'
     relation: supports
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:89
+    quote: Ordinal density rating by blind Claude Opus 4.8 (1–5 scale)
+    relation: supports
   - source: own-study-guide
     locator: guide/DESIGN.md:152
     quote: '| **Fermentation activity (rate)** | Observable gas production and turbidity changes over time |'
@@ -184,10 +188,10 @@
   assumptions_ru:
   - Оба документа заявляют, что описывают одну регистрацию OSF.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -227,10 +231,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -268,10 +272,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -309,10 +313,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -365,10 +369,10 @@
   assumptions_ru:
   - Содержимое кадров (подписи, ёмкости, почерк) не раскрывает канал оценщику.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -413,10 +417,10 @@
   assumptions_ru:
   - Рукописный журнал точен и полон.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -463,10 +467,10 @@
   assumptions_ru:
   - Счёт клеток и индекс почкования по одиночным конечным снимкам отражают скорость деления.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -488,10 +492,6 @@
     locator: OSF_PREREGISTRATION.md:128
     quote: '| **CH21** | Decelerated cell division — cell count below control'
     relation: supports
-  - source: own-study-guide
-    locator: guide/DESIGN.md:108
-    quote: '| **CH21** | Delayed fermentation phases | Lagged behind control |'
-    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -508,10 +508,10 @@
   assumptions_ru:
   - Счёт ниже контроля означает замедление деления, а не потерю клеток.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -552,10 +552,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -608,10 +608,10 @@
   assumptions_ru:
   - Предварительные данные не были известны до фиксации уточнения.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -657,10 +657,10 @@
   assumptions_ru:
   - Семантика каналов плазмы (CH19 быстро, CH21 медленно) применима к дрожжам при тех же настройках эмиттера.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -704,10 +704,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -743,10 +743,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -787,10 +787,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -834,10 +834,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -877,10 +877,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -929,10 +929,10 @@
   assumptions_ru:
   - Папка scripts репозитория перечисляет все выполненные анализы.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -972,10 +972,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1016,10 +1016,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1059,10 +1059,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1111,10 +1111,10 @@
   assumptions_ru:
   - Подтверждение исследователя верно.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1159,10 +1159,10 @@
   assumptions_ru:
   - Репозиторий - полная запись того, что измерено.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1201,10 +1201,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1244,10 +1244,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1287,10 +1287,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1329,10 +1329,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1384,10 +1384,10 @@
   assumptions_ru:
   - Кадры одного цикла происходят из одной чашки на условие.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1429,10 +1429,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1469,10 +1469,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1514,10 +1514,10 @@
   assumptions_ru:
   - Три метода достаточно независимы, чтобы их согласие было информативным.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1558,10 +1558,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1598,10 +1598,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1645,10 +1645,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1692,10 +1692,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1732,10 +1732,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1774,10 +1774,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1813,10 +1813,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1824,11 +1824,10 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0103
 - id: f-p3-design-prereg-planned-stack-not-run
-  claim_en: The planned analysis stack (Cellpose3 restore, YeastSAM, ImageJ colony counting, CIELAB turbidity, AMiGA growth
-    curves, napari QC) is not in scripts/ and was not run; the repository holds cyto2 segmentation, an occupancy score and
-    a blind LLM scoring script.
-  claim_ru: Запланированный стек анализа (Cellpose3, YeastSAM, ImageJ, турбидиметрия CIELAB, AMiGA, napari) не лежит в scripts/
-    и не запускался; в репозитории есть сегментация cyto2, оценка занятости и скрипт слепого LLM-скоринга.
+  claim_en: The study states that YeastSAM, AMiGA, the CIELAB turbidity regression and napari are planned, not run, and are
+    not in scripts/; the repository holds cyto2 segmentation, an occupancy score and a blind LLM scoring script.
+  claim_ru: Исследование сообщает, что YeastSAM, AMiGA, регрессия турбидиметрии CIELAB и napari запланированы, но не запускались
+    и не лежат в scripts/; в репозитории есть сегментация cyto2, оценка занятости и скрипт слепого LLM-скоринга.
   type: observation
   polarity: negative
   scope_en: null
@@ -1854,10 +1853,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1892,10 +1891,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1937,10 +1936,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1990,10 +1989,10 @@
   assumptions_ru:
   - Разбавление и фокус были одинаковы для каналов.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2039,10 +2038,10 @@
   assumptions_ru:
   - Общая литература по размеру клеток дрожжей применима к сухим дрожжам Dr. Oetker.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2078,10 +2077,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2109,6 +2108,10 @@
     locator: OSF_PREREGISTRATION.md:110
     quote: '| **Emitter Power / Мощность Излучателя** | 60W avg / 144W peak (6 nodes, clean sine wave)'
     relation: supports
+  - source: own-osf-preregistration-file
+    locator: OSF_PREREGISTRATION.md:116
+    quote: Complete darkness; monitored by photoresistors
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -2121,10 +2124,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2168,10 +2171,10 @@
   assumptions_ru:
   - Все каналы в каждом цикле облучались в одном месте.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2192,6 +2195,22 @@
   design: n/a
   evidence:
   - source: own-experiment-protocol
+    locator: reports/experiment_protocol_en.md:47
+    quote: '| Before irradiation (t=0) | Photograph + microscopy |'
+    relation: supports
+  - source: own-experiment-protocol
+    locator: reports/experiment_protocol_en.md:48
+    quote: '| Immediately after (~80 min) | Photograph + microscopy |'
+    relation: supports
+  - source: own-experiment-protocol
+    locator: reports/experiment_protocol_en.md:49
+    quote: '| 3h post-exposure | Photograph |'
+    relation: supports
+  - source: own-experiment-protocol
+    locator: reports/experiment_protocol_en.md:50
+    quote: '| 6h post-exposure | Photograph |'
+    relation: supports
+  - source: own-experiment-protocol
     locator: reports/experiment_protocol_en.md:52
     quote: '| 24h post-exposure | Photograph + microscopy + staining |'
     relation: supports
@@ -2211,10 +2230,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2254,10 +2273,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'

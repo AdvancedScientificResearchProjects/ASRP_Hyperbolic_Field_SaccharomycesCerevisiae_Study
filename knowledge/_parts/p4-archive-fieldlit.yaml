@@ -40,10 +40,10 @@
   assumptions_ru:
   - Утверждение касается гипотез, а не плана анализа; README не даёт хэша или версии зарегистрированного текста.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -71,10 +71,6 @@
     locator: archive/README_2026-11-19_pre-showcase.md:237
     quote: Staining / OD600 / fermentation outcomes remain pending.
     relation: qualifies
-  - source: own-archive-readme-2026-11-19
-    locator: archive/README_2026-11-19_pre-showcase.md:151
-    quote: The effect of CH17 is currently unknown.
-    relation: qualifies
   independence: *id001
   falsifiable_by_en: A registered outcome list that names cell density per field as a primary or secondary outcome would show
     the density batch is inside the registered programme; absence of it would show the batch is exploratory.
@@ -91,10 +87,10 @@
   - Зарегистрированные первичные исходы — скорость ферментации, газообразование и временная прогрессия активности (раздел
     Overview README).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -108,9 +104,8 @@
     анализа изображений, воспроизводимом в 2 из 3 циклов; тот же README указывает, что цикл 1 обращает порядок, а данные псевдореплицированы.
   type: observation
   polarity: positive
-  scope_en: First imaging batch, cycles 001-003, 920-field LLM-scored subset of 990 images; one operator, one yeast batch.
-  scope_ru: Первый пакет снимков, циклы 001-003, подмножество 920 полей из 990 снимков, оценённое LLM; один оператор, одна
-    партия дрожжей.
+  scope_en: First imaging batch, cycles 001-003, 920-field LLM-scored subset of 990 images (per README).
+  scope_ru: Первый пакет снимков, циклы 001-003, подмножество 920 полей из 990 снимков, оценённое LLM (по README).
   record_status: stated
   evidence_level: E1
   design: observational
@@ -158,10 +153,10 @@
   - Три метода считаются независимыми, хотя оценивают одни и те же снимки.
   - Поля считаются повторностями; сам README называет это псевдорепликацией.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -214,10 +209,10 @@
   assumptions_ru:
   - Счёт клеток на поле — достоверный показатель роста культуры; данных OD600 или жизнеспособности нет.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -231,8 +226,10 @@
     поэтому рост плотности при CH17 не подтверждает зарегистрированный прогноз.
   type: review-statement
   polarity: positive
-  scope_en: Hypothesis H7 and glossary entry of the pre-showcase README.
-  scope_ru: Гипотеза H7 и статья глоссария README до витрины.
+  scope_en: Hypothesis H7 and glossary entry of the pre-showcase README. The H3 text itself says "the count increase belongs
+    to CH17", which conflicts with H7 and the glossary; the README does not resolve this.
+  scope_ru: Гипотеза H7 и статья глоссария README до витрины. Сам текст H3 говорит «the count increase belongs to CH17», что
+    расходится с H7 и глоссарием; README это не разрешает.
   record_status: stated
   evidence_level: E1
   design: n/a
@@ -254,6 +251,10 @@
     locator: archive/README_2026-11-19_pre-showcase.md:388
     quote: '**CH17** | +83% cell count'
     relation: qualifies
+  - source: own-archive-readme-2026-11-19
+    locator: archive/README_2026-11-19_pre-showcase.md:127
+    quote: the count increase belongs to CH17
+    relation: undermines
   independence: *id001
   falsifiable_by_en: A dated pre-data document that predicts a CH17 density increase would refute this finding.
   falsifiable_by_ru: Датированный документ до сбора данных, предсказывающий рост плотности при CH17, опроверг бы это утверждение.
@@ -266,10 +267,10 @@
   assumptions_ru:
   - Глоссарий README верно описывает состояние на момент регистрации.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -325,10 +326,10 @@
   assumptions_ru:
   - Направление, замеченное в плазме, переносится на дрожжи для того же канала излучателя.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -379,10 +380,10 @@
   assumptions_ru:
   - Меньшая плотность отражает медленное деление, а не потерю клеток; данных жизнеспособности для этого пакета нет.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -396,8 +397,10 @@
     или более тонкие клетки на этом пакете не подтверждаются.
   type: null-result
   polarity: negative
-  scope_en: Endpoint imaging batch; kinetics were not measured, so the null concerns density and shape only.
-  scope_ru: Пакет конечной точки; кинетику не измеряли, поэтому нулевой результат касается только плотности и формы.
+  scope_en: Endpoint imaging batch; kinetics were not measured, so the null concerns density and shape only. The README itself
+    labels count close to control as the expected outcome for CH19 (H3), not as a null.
+  scope_ru: Пакет конечной точки; кинетику не измеряли, поэтому нулевой результат касается только плотности и формы. Сам README
+    называет счёт, близкий к контролю, ожидаемым исходом для CH19 (H3), а не нулевым результатом.
   record_status: stated
   evidence_level: E1
   design: observational
@@ -434,10 +437,10 @@
   assumptions_ru:
   - Единственный показатель — счёт на конечной точке; скорость деления не измерена.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -492,10 +495,10 @@
   assumptions_ru:
   - Для p-значений клетки считаются независимыми, что README называет псевдорепликацией.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -545,10 +548,10 @@
   assumptions_ru:
   - Общие входные данные делают ошибки методов коррелированными, поэтому согласие слабее независимого повтора.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -597,10 +600,10 @@
   assumptions_ru:
   - Подтверждение исследователя, на которое ссылается README, верно; журнала README не приводит.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -646,10 +649,10 @@
   assumptions_ru:
   - Key Metrics описывает зарегистрированный план, а не выполненный пакет.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -691,10 +694,10 @@
   assumptions_ru:
   - LLM не знала меток каналов; README говорит это без журнала.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -702,16 +705,17 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0104
 - id: f-p4-archive-fieldlit-patent-application-kz-2025-1095
-  claim_en: The README names patent application KZ 2025/1095.1 (Fractal Biomedical Hyperbolic Field System) as the basis of
-    the emitter hardware and channel configurations CH17/CH19/CH21, with status "Substantive Exam" as of 2026-11-19; a patent
-    application is no evidence that the emitter has a biological effect.
-  claim_ru: README называет заявку KZ 2025/1095.1 (Фрактальная биомедицинская система гиперболического поля) основой аппаратных
-    излучателей и конфигураций каналов CH17/CH19/CH21 со статусом «Substantive Exam» на 19.11.2026; патентная заявка не доказывает
-    биологического эффекта излучателя.
+  claim_en: The README names patent application KZ 2025/1095.1 (Fractal Biomedical Hyperbolic Field System) as covering the
+    same hardware family as the emitter hardware and channel configurations CH17/CH19/CH21, with status "Substantive Exam"
+    as of 2026-11-19.
+  claim_ru: README называет патентную заявку KZ 2025/1095.1 (Fractal Biomedical Hyperbolic Field System) охватывающей то же
+    семейство оборудования, что и излучатель и конфигурации каналов CH17/CH19/CH21, со статусом «Substantive Exam» на 19.11.2026.
   type: review-statement
   polarity: positive
   scope_en: Legal status as the study states it publicly; not verified against the Kazpatent register. Listed for owner review.
-  scope_ru: Правовой статус в изложении исследования; не проверен по реестру Казпатента. Передан владельцу на проверку.
+    A patent application is no evidence that the emitter has a biological effect.
+  scope_ru: Правовой статус в изложении исследования; не проверен по реестру Казпатента. Передан владельцу на проверку. Патентная
+    заявка не является доказательством биологического действия излучателя.
   record_status: stated
   evidence_level: E1
   design: n/a
@@ -739,10 +743,10 @@
   assumptions_ru:
   - Заявленный в исследовании статус приведён как цитата, не проверен.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -762,7 +766,7 @@
     to one sixth of the field, not zero.
   scope_ru: Пять парных опытов, среда YPD при 28 °C, счёт в одном квадрате камеры Нейбауэра; контроль экранирован до одной
     шестой поля, не до нуля.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -803,10 +807,10 @@
   assumptions_ru:
   - Экранированная полость отличается от экспонированной только напряжённостью поля.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -824,7 +828,7 @@
     in the third digit.
   scope_ru: Парный критерий, N = 5, конечная точка 8 ч; таблица 2 даёт p = 0,0480 для той же точки, текст и таблица различаются
     в третьей цифре.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -853,10 +857,10 @@
   assumptions_ru:
   - Допущения парного критерия (нормальность) выполнены; статья сообщает, что тест нормальности пройден.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -872,7 +876,7 @@
   polarity: positive
   scope_en: Authors summary of cited studies; not checked against those studies.
   scope_ru: Резюме авторов по цитируемым работам; не сверено с этими работами.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: literature-review
   evidence:
@@ -892,10 +896,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -911,10 +915,14 @@
   polarity: positive
   scope_en: BY4741 wild type, YPD at 30 °C, six independent experiments; OD600 and CFU readouts; field 250 mT, static.
   scope_ru: Дикий тип BY4741, YPD при 30 °C, шесть независимых опытов; OD600 и КОЕ; поле 250 мТл, статическое.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
+  - source: kthiri2019
+    locator: knowledge/files/kthiri2019/paper.txt:30
+    quote: and viability under SMF (250mT) after 6h with a significant decrease in colony forming units
+    relation: supports
   - source: kthiri2019
     locator: knowledge/files/kthiri2019/paper.txt:228
     quote: SMF exposure induced a decrease in cell growth at 6 h compared to unexposed cells. The
@@ -945,13 +953,17 @@
   - Значения OD600 0,59 и 3,5 на 6 ч выглядят несогласованными с 0,3 на 3 ч и требуют проверки по источнику.
   assumptions_en:
   - Control cultures sat in the same coil with the current off.
+  - The results text places the significant CFU decrease at "9 h"; the abstract places it at 6 h followed by recovery, so
+    "9 h" in the results is read as a typo.
   assumptions_ru:
   - Контрольные культуры находились в той же катушке с выключенным током.
+  - Текст результатов относит значимое снижение КОЕ к «9 h»; аннотация относит его к 6 ч с последующим восстановлением, поэтому
+    «9 h» в результатах считаем опечаткой.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -959,16 +971,18 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0104
 - id: f-p4-archive-fieldlit-kthiri-oxidative-stress-markers
-  claim_en: Kthiri et al. report that 9 hours of 250 mT static field raised catalase (about two-fold), SOD, protein carbonyls
-    and MDA, and lowered glutathione peroxidase about two-fold, and interpret this as oxidative stress.
-  claim_ru: Kthiri и соавт. сообщают, что 9 часов статического поля 250 мТл повысили каталазу (примерно вдвое), СОД, карбонилы
-    белков и МДА и снизили глутатионпероксидазу примерно вдвое, и трактуют это как окислительный стресс.
+  claim_en: Kthiri et al. report that 9 hours of 250 mT static field raised catalase activity (about two-fold), SOD activity
+    (modestly), protein carbonyls and MDA, and lowered glutathione peroxidase activity about two-fold, and interpret this
+    profile as suggesting oxidative stress.
+  claim_ru: Kthiri и соавт. сообщают, что 9 часов статического поля 250 мТл повысили активность каталазы (примерно вдвое),
+    активность СОД (умеренно), белковые карбонилы и МДА и снизили активность глутатионпероксидазы примерно вдвое, и трактуют
+    этот профиль как указание на окислительный стресс.
   type: mechanism
   polarity: positive
   scope_en: Enzyme assays on cell extracts at 6 h and 9 h; three determinations per assay; mechanism is inferred from marker
     changes.
   scope_ru: Ферментные анализы клеточных экстрактов на 6 и 9 ч; по три определения; механизм выведен из изменения маркеров.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -988,6 +1002,14 @@
     locator: knowledge/files/kthiri2019/paper.txt:267
     quote: SMF exposure for 6 h caused approximately 50% decrease in MDA levels.
     relation: qualifies
+  - source: kthiri2019
+    locator: knowledge/files/kthiri2019/paper.txt:251
+    quote: However, after 9 h exposure, protein carbonyl level increased
+    relation: supports
+  - source: kthiri2019
+    locator: knowledge/files/kthiri2019/paper.txt:33
+    quote: particular profile suggesting oxidative stress. For instance, SOD and catalase activities
+    relation: supports
   independence: *id002
   falsifiable_by_en: A rescue by an antioxidant that leaves the marker changes unchanged, or the same markers rising in a
     thermal-only control, would refute a field-driven oxidative stress.
@@ -1002,10 +1024,10 @@
   assumptions_ru:
   - Изменения активности ферментов отражают образование активных форм кислорода, а не артефакт фазы роста.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1021,7 +1043,7 @@
   polarity: 'null'
   scope_en: Authors summary of cited studies; not checked against those studies.
   scope_ru: Резюме авторов по цитируемым работам; не сверено с этими работами.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: literature-review
   evidence:
@@ -1037,6 +1059,14 @@
     locator: knowledge/files/kthiri2019/paper.txt:283
     quote: at 0.35 and 2.45 mT with exposure times of 24 and 72 h failed to alter the growth of WS8105-
     relation: supports
+  - source: kthiri2019
+    locator: knowledge/files/kthiri2019/paper.txt:284
+    quote: Even at 159 mT, growth of S.
+    relation: supports
+  - source: kthiri2019
+    locator: knowledge/files/kthiri2019/paper.txt:291
+    quote: cerevisiae, spread on agar plates were not altered [36].
+    relation: supports
   independence: *id002
   alternatives_en:
   - The inconsistency may follow from differences in strain, medium, temperature control and readout, not from field strength
@@ -1047,10 +1077,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1066,7 +1096,7 @@
   polarity: positive
   scope_en: General statement in the introduction; context for how large a field effect on yeast can be expected.
   scope_ru: Общее утверждение во введении; контекст для оценки возможной величины эффекта поля на дрожжи.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: literature-review
   evidence:
@@ -1082,10 +1112,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0204
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'

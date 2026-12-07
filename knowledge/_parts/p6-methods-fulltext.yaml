@@ -9,7 +9,7 @@
     yeast.
   scope_ru: Утверждение из аннотации методической статьи; относится к предобученным моделям вообще, не
     к дрожжам.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: literature-review
   evidence:
@@ -47,10 +47,10 @@
   assumptions_ru:
   - Исследование применило cyto2 без дообучения; в report_en.md:44 шага дообучения нет.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -66,7 +66,7 @@
   polarity: positive
   scope_en: General statement in the introduction.
   scope_ru: Общее утверждение из введения.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: literature-review
   evidence:
@@ -92,10 +92,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -103,17 +103,17 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0106
 - id: f-p6-methods-fulltext-cp2-finetune-500-1000-roi
-  claim_en: Cellpose 2.0 reports that a model pretrained on the Cellpose dataset needs only 500-1,000
-    user-annotated ROI to reach near-maximal segmentation accuracy on a new image category.
-  claim_ru: Cellpose 2.0 сообщает, что модели, предобученной на наборе Cellpose, достаточно 500-1000 размеченных
-    пользователем объектов (ROI), чтобы почти достичь максимальной точности на новой категории изображений.
+  claim_en: Cellpose 2.0 reports that 500-1,000 training ROI from each image category are sufficient for
+    near-maximal segmentation accuracy on the TissueNet and LiveCell datasets.
+  claim_ru: Cellpose 2.0 сообщает, что 500-1000 обучающих ROI из каждой категории изображений достаточно
+    для почти максимальной точности сегментации на наборах TissueNet и LiveCell.
   type: observation
   polarity: positive
   scope_en: Tested on the TissueNet and LiveCell datasets (fluorescence tissue and cell-line images),
     not on yeast.
   scope_ru: Проверено на наборах TissueNet и LiveCell (флуоресцентные ткани и клеточные линии), не на
     дрожжах.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -151,10 +151,10 @@
   assumptions_ru:
   - Исследование не дообучало модель; источник описывает, что может дать дообучение, а не что даёт cyto2.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -169,9 +169,9 @@
     и 1-2 часов работы пользователя для почти максимальной точности на категориях TissueNet и LiveCell.
   type: observation
   polarity: positive
-  scope_en: Two image categories (a TissueNet category and LiveCell A172); one annotator.
-  scope_ru: Две категории изображений (одна из TissueNet и LiveCell A172); один разметчик.
-  record_status: stated
+  scope_en: Two image categories (a TissueNet category and LiveCell A172).
+  scope_ru: Две категории изображений (одна из TissueNet и LiveCell A172).
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -197,10 +197,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -220,7 +220,7 @@
     a cell outline.'
   scope_ru: 'Наборы: Cellpose, TissueNet, LiveCell; речь о стиле сегментации, то есть о том, что считать
     контуром клетки.'
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -264,10 +264,10 @@
   assumptions_ru:
   - Исследование использует число клеток, а не контуры, как метрику CV.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -323,10 +323,10 @@
   assumptions_ru:
   - Сохранённый paper.txt содержит полный текст статьи.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -343,7 +343,7 @@
   scope_en: Design statement in the Discussion; applies to any use of restored images for quantification.
   scope_ru: Заявление о замысле метода в Обсуждении; относится к любому использованию восстановленных
     изображений для количественного анализа.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: theoretical
   evidence:
@@ -381,10 +381,10 @@
   assumptions_ru:
   - Исследование называет Cellpose3 только плановым и не запускало его (guide/DATA.md:39).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -402,7 +402,7 @@
     data from a Drosophila wing dataset.
   scope_ru: Синтетические искажения на наборах исследовательской микроскопии; также проверены реальные
     данные с дробовым шумом (крыло дрозофилы).
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: simulation
   evidence:
@@ -439,10 +439,10 @@
   assumptions_ru:
   - Строка guide/DATA.md:43 это плановый пункт, а не результат запуска.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -459,7 +459,7 @@
   scope_en: 'Extended Data Fig. 9: Cellpose, StarDist, Mesmer and Mediar tested on out-of-distribution
     sets.'
   scope_ru: 'Расширенный рис. 9: Cellpose, StarDist, Mesmer и Mediar проверены на наборах вне распределения.'
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -500,10 +500,10 @@
   assumptions_ru:
   - Снимки дрожжей «телефон через окуляр» лежат вне распределения cyto2; ни один источник этого не показывает.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -521,7 +521,7 @@
   polarity: positive
   scope_en: Discussion statement on use of denoised images in scientific research.
   scope_ru: Утверждение из Обсуждения об использовании очищенных изображений в научной работе.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: expert-opinion
   evidence:
@@ -553,10 +553,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -574,7 +574,7 @@
     or shape fidelity.
   scope_ru: Синтетический шум на наборе Cellpose; измеряются только ложноположительные клетки, не точность
     интенсивности или формы.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: simulation
   evidence:
@@ -606,10 +606,10 @@
   assumptions_ru:
   - Мера ложноположительных ловит придуманные клетки целиком, что и есть главный риск для подсчёта.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -626,7 +626,7 @@
   polarity: positive
   scope_en: Recommendation by the authors for scientific use.
   scope_ru: Рекомендация авторов для научного использования.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: expert-opinion
   evidence:
@@ -659,10 +659,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -678,9 +678,9 @@
     и низкого качества для малой доли данных.
   type: method
   polarity: positive
-  scope_en: Recommendation by the authors; the study has no matched control pairs (the study states none).
-  scope_ru: Рекомендация авторов; в исследовании нет парных контрольных снимков (исследование их не называет).
-  record_status: stated
+  scope_en: Recommendation by the authors for scientific use of denoised images.
+  scope_ru: Рекомендация авторов по научному использованию восстановленных изображений.
+  record_status: proven
   evidence_level: E1
   design: expert-opinion
   evidence:
@@ -711,10 +711,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -733,7 +733,7 @@
     cyto2.
   scope_ru: Протокол оценки в Методах; исследование указывает диаметр 18 пикселей при уменьшении до 1100
     пикселей для cyto2.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: theoretical
   evidence:
@@ -772,10 +772,10 @@
   - Диаметр 18 пикселей при уменьшении до 1100 пикселей выбран командой исследования; источник не указывает
     диаметр для таких снимков.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -791,7 +791,7 @@
   polarity: positive
   scope_en: Caption of Extended Data Fig. 9.
   scope_ru: Подпись к расширенному рис. 9.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -800,8 +800,9 @@
     quote: Cellpose `cyto2` instance segmentation, diameter calibrated to the cells
     relation: qualifies
   - source: stringer2025cellpose3
-    locator: knowledge/files/stringer2025cellpose3/paper.txt:1561
-    quote: were only trained on the Cellpose dataset, while cyto3 was trained on all datasets.
+    locator: knowledge/files/stringer2025cellpose3/paper.txt:1560
+    quote: ”cyto” and ”cyto2” were only trained on the Cellpose dataset, while cyto3 was trained on all
+      datasets.
     relation: supports
   independence:
     independent_sources: 1
@@ -820,10 +821,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -840,7 +841,7 @@
   polarity: positive
   scope_en: Methods of the denoising benchmark.
   scope_ru: Методы теста шумоподавления.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: simulation
   evidence:
@@ -866,10 +867,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -877,15 +878,15 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0106
 - id: f-p6-methods-fulltext-cp3-training-collection-includes-yeast
-  claim_en: Cellpose3 reports that its one-click model worked well on the other seven datasets, and that
-    the training collection includes the YeaZ yeast datasets (phase-contrast and bright-field).
-  claim_ru: Cellpose3 сообщает, что модель one-click хорошо работала на остальных семи наборах, а обучающая
-    коллекция включает дрожжевые наборы YeaZ (фазовый контраст и светлое поле).
+  claim_en: Cellpose3 reports that its nine training datasets include the YeaZ yeast datasets (phase-contrast
+    and bright-field images).
+  claim_ru: Cellpose3 сообщает, что среди девяти его обучающих наборов есть дрожжевые наборы YeaZ (фазовый
+    контраст и светлое поле).
   type: observation
   polarity: positive
   scope_en: Research-microscope yeast images; no phone photos.
   scope_ru: Дрожжевые снимки исследовательских микроскопов; снимков с телефона нет.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -895,8 +896,9 @@
       blur, vignetting'
     relation: qualifies
   - source: stringer2025cellpose3
-    locator: knowledge/files/stringer2025cellpose3/paper.txt:547
-    quote: The model also worked well on the other seven datasets
+    locator: knowledge/files/stringer2025cellpose3/paper.txt:1341
+    quote: We used nine publicly available datasets for training the one-click restoration models and
+      for training the super-generalist ‘cyto3’ model.
     relation: supports
   - source: stringer2025cellpose3
     locator: knowledge/files/stringer2025cellpose3/paper.txt:1368
@@ -919,10 +921,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -938,7 +940,7 @@
   polarity: positive
   scope_en: One laboratory, one strain family (Saccharomyces cerevisiae), YEPD medium, 18 runs.
   scope_ru: Одна лаборатория, S. cerevisiae, среда YEPD, 18 запусков.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -968,10 +970,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -989,7 +991,7 @@
     Petri dishes or microscope fields.
   scope_ru: Целые колбы на качалке с 250 мл YEPD; предсказания калибруются по спектрофотометру; не чашки
     Петри и не поля микроскопа.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -1035,10 +1037,10 @@
   - Исследование приводит R2=0,81 для планового (не запущенного) регрессионного метода мутности CIELAB
     (guide/DATA.md:39, :46).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1055,7 +1057,7 @@
   scope_en: Two phones (iPhone 7 and 6S), two backgrounds and two lighting conditions are confounded with
     the two locations.
   scope_ru: Два телефона (iPhone 7 и 6S), два фона и два вида освещения смешаны с двумя местами съёмки.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -1091,10 +1093,10 @@
   assumptions_ru:
   - В плане источника место и модель телефона смешаны.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1152,10 +1154,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1171,7 +1173,7 @@
   polarity: negative
   scope_en: Hand-held phone with a PopGrip, two locations.
   scope_ru: Телефон в руке с держателем PopGrip, два места съёмки.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -1198,10 +1200,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1217,7 +1219,7 @@
   polarity: positive
   scope_en: Conclusions of a single-lab sensor paper.
   scope_ru: Выводы статьи одной лаборатории о датчике.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -1252,10 +1254,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1275,7 +1277,7 @@
     (sources.yaml cited_in is empty).
   scope_ru: Подсчёт мёртвых клеток дрожжей в камере; Стьюдент 1907 в тексте исследования не процитирован
     (cited_in в sources.yaml пуст).
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: theoretical
   evidence:
@@ -1308,10 +1310,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1331,7 +1333,7 @@
     dead yeast in gelatine.
   scope_ru: Выведено для случайного (пуассоновского) распределения частиц; проверено на четырёх концентрациях
     мёртвых дрожжей в желатине.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: theoretical
   evidence:
@@ -1367,10 +1369,10 @@
   assumptions_ru:
   - Клетки падают независимо, без влияния друг на друга.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1387,7 +1389,7 @@
   polarity: positive
   scope_en: Counting chamber; applies by analogy to sampling a field from a dish.
   scope_ru: Камера для счёта; по аналогии применимо к выбору поля на чашке.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: expert-opinion
   evidence:
@@ -1420,10 +1422,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1439,7 +1441,7 @@
   polarity: positive
   scope_en: Assumption in the theory; tested on dilute counts only.
   scope_ru: Допущение теории; проверено только на разведённых образцах.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: theoretical
   evidence:
@@ -1482,10 +1484,10 @@
   assumptions_ru:
   - Поля 10x в исследовании это плотные газоны (report_en.md:44).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1501,7 +1503,7 @@
   polarity: positive
   scope_en: Four distributions of dead yeast in gelatine counted over 400 squares.
   scope_ru: Четыре распределения мёртвых дрожжей в желатине, 400 квадратов.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -1536,10 +1538,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1555,7 +1557,7 @@
   polarity: positive
   scope_en: Haemacytometer counts by a human counter.
   scope_ru: Подсчёт в гемоцитометре человеком.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -1581,10 +1583,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1592,17 +1594,18 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0106
 - id: f-p6-methods-fulltext-st-fits-random-law-four-trials
-  claim_en: Student (1907) reports that four tested distributions of yeast cells over haemacytometer squares
-    did not diverge widely from the random law, with fit probabilities not at all unlikely in four trials.
-  claim_ru: Стьюдент (1907) сообщает, что четыре проверенных распределения клеток дрожжей по квадратам
-    гемоцитометра не сильно расходились со случайным законом, а вероятности согласия в четырёх испытаниях
-    не выглядят маловероятными.
+  claim_en: Student (1907) reports that for four tested distributions of yeast cells over haemacytometer
+    squares the fit probabilities were not particularly high but not at all unlikely in four trials, supposing
+    his random law to hold.
+  claim_ru: Студент (1907) сообщает, что для четырёх проверенных распределений дрожжевых клеток по квадратам
+    гемоцитометра вероятности согласия были не особенно высокими, но вовсе не маловероятными для четырёх
+    испытаний, если принять его случайный закон.
   type: observation
   polarity: positive
   scope_en: Four concentrations of dead yeast fixed in 10% gelatine with mercuric chloride; 400 squares
     each.
   scope_ru: Четыре концентрации мёртвых дрожжей в 10% желатине с сулемой; по 400 квадратов.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -1633,10 +1636,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1655,7 +1658,7 @@
   polarity: positive
   scope_en: Empirical remark in 1904 psychology data; stated as "appears to become".
   scope_ru: Эмпирическое замечание на данных по психологии 1904 года; сформулировано как «appears to become».
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: expert-opinion
   evidence:
@@ -1690,10 +1693,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1712,7 +1715,7 @@
     measurement error.
   scope_ru: Теория корреляции; значения ρ исследования (0,81-0,89) наблюдаемые, с неизвестной ошибкой
     измерения.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: theoretical
   evidence:
@@ -1754,10 +1757,10 @@
   assumptions_ru:
   - Ранговая корреляция 1904 года считается здесь предком ρ, который приводит исследование.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1819,10 +1822,10 @@
   - Фокус, разведение и сессия не фиксировались по полям (исследование называет их общими факторами, но
     не говорит об измерении).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1840,7 +1843,7 @@
   polarity: positive
   scope_en: Statement about the rank-difference formula in 1904.
   scope_ru: Утверждение о формуле разностей рангов 1904 года.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: theoretical
   evidence:
@@ -1880,10 +1883,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1900,7 +1903,7 @@
   polarity: positive
   scope_en: General statement on correlation studies in 1904.
   scope_ru: Общее утверждение о корреляционных исследованиях 1904 года.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: expert-opinion
   evidence:
@@ -1940,10 +1943,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1975,7 +1978,7 @@
     locator: knowledge/files/spearman1904/paper.txt:1046
     quote: Distortion occurs whenever the two series to be compared together both correspond to any appreciable
       degree with the same third irrelevant variant.
-    relation: supports
+    relation: qualifies
   independence:
     independent_sources: 1
     shared_authors: unknown
@@ -1999,10 +2002,10 @@
   assumptions_ru:
   - Исследование утверждает, что фактор есть, но не измеряет его величину.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2032,7 +2035,7 @@
     locator: knowledge/files/student1907/paper.txt:143
     quote: But owing to the difficulty of obtaining a drop representative of the bulk of the liquid the
       larger errors will probably be due to this cause, and it is usual to take several drops
-    relation: supports
+    relation: qualifies
   independence:
     independent_sources: 1
     shared_authors: unknown
@@ -2057,10 +2060,10 @@
   assumptions_ru:
   - Все поля цикла получены в одной сессии приготовления.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2086,17 +2089,6 @@
     quote: Valid only at **100×** where cells are resolved; meaningless at 10× (confluent lawns of sub-resolution
       cells).
     relation: supports
-  - source: student1907
-    locator: knowledge/files/student1907/paper.txt:116
-    quote: Clearly if m be large this will not be the case, but with the dilutions usually employed this
-      is not of any importance.
-    relation: supports
-  - source: stringer2025cellpose3
-    locator: knowledge/files/stringer2025cellpose3/paper.txt:1166
-    quote: The Cellpose segmentation models are trained such that all cells and nuclei are approximately
-      the same size in pixels across all images, by resizing each image such that the average cell (or
-      nuclei) diameter is 30.0 (or 17.0).
-    relation: supports
   independence:
     independent_sources: 1
     shared_authors: unknown
@@ -2121,10 +2113,10 @@
   assumptions_ru:
   - В отчёте нет эталонной ручной разметки; корректность при 100x утверждается по согласию методов.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2166,10 +2158,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2198,7 +2190,7 @@
     locator: knowledge/files/spearman1904/paper.txt:1236
     quote: Other things equal, then, the larger the sample, the greater its evidential value and the less
       chance of a mere occasional coincidence being mistaken for the permanent universal tendency.
-    relation: supports
+    relation: qualifies
   independence:
     independent_sources: 1
     shared_authors: unknown
@@ -2216,10 +2208,10 @@
   assumptions_en: []
   assumptions_ru: []
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'

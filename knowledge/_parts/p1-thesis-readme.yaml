@@ -50,10 +50,10 @@
   - Подсчёт cyto2 при 100x измеряет плотность клеток без смещения, зависящего от канала.
   - Состояние излучателя (выключен для CH0) - единственное систематическое различие между условиями.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -107,10 +107,10 @@
   - Сопоставление по журналу верно.
   - Два подсчитанных цикла репрезентативны.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -118,11 +118,11 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0101
 - id: f-p1-thesis-readme-ch19-count-control
-  claim_en: The study reports that channel CH19 does not differ from the control by cell count in cycles
-    2 and 3 (about +5%, about 1.05 times control).
-  claim_ru: Исследование сообщает, что канал CH19 по числу клеток в циклах 2 и 3 не отличается от контроля
-    (около +5%, примерно 1,05 от контроля).
-  type: null-result
+  claim_en: The study reports that channel CH19 is about equal to the control by cell count in cycles
+    2 and 3 (about +5%, about 1.05 times control) and labels this expected, not a null result.
+  claim_ru: Исследование сообщает, что по числу клеток канал CH19 примерно равен контролю в циклах 2 и
+    3 (около +5%, около 1,05 от контроля) и называет это ожидаемым, а не нулевым результатом.
+  type: observation
   polarity: 'null'
   scope_en: Cycles 2 and 3 only (cycle 1 has no cell counts); 100x fields, cyto2 counts; one imaging batch,
     endpoint photographs
@@ -163,10 +163,10 @@
   assumptions_ru:
   - Подсчёт в один момент времени - допустимая конечная точка для эффекта скорости деления.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -223,10 +223,10 @@
   assumptions_ru:
   - Сопоставление цикла 1 с каналами верно.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -285,10 +285,10 @@
   assumptions_ru:
   - У LLM-оценщика не было доступа к метке канала (слепая оценка).
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -330,10 +330,10 @@
   - Площадь клеток различается из-за систематической разницы фокуса, освещения или приготовления препарата
     между полевыми и контрольными фото.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -358,6 +358,10 @@
     locator: README.md:197
     quote: −7.6% (p≈6e-5 = 0.00006)
     relation: supports
+  - source: own-density-report
+    locator: README.md:208
+    quote: but so are all field channels
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -375,10 +379,10 @@
   - Площадь клеток различается из-за систематической разницы фокуса, освещения или приготовления препарата
     между полевыми и контрольными фото.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -420,10 +424,10 @@
   - Площадь клеток различается из-за систематической разницы фокуса, освещения или приготовления препарата
     между полевыми и контрольными фото.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -458,10 +462,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -516,10 +520,10 @@
   - Вытянутость клеток и доля почкующихся в один момент отражали бы изменение скорости деления, если бы
     оно было.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -554,10 +558,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -600,10 +604,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -639,10 +643,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -690,10 +694,10 @@
   assumptions_ru:
   - Поля одного цикла происходят из одной чашки и одного приготовления.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -728,10 +732,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -766,10 +770,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -805,10 +809,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -857,10 +861,10 @@
   alternatives_ru:
   - Метаданные внутри файлов (время, устройство) могли бы назначить каналы независимо от журнала.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -895,10 +899,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -934,10 +938,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -945,10 +949,11 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0101
 - id: f-p1-thesis-readme-analysed-data-single-batch
-  claim_en: The only data analysed so far is a single batch of static microscopy photographs (3 cycles)
-    that yields cell density, not fermentation and not viability.
-  claim_ru: Единственные проанализированные данные - одна партия статичных микроскопических снимков (3
-    цикла), дающая плотность клеток, а не брожение и не жизнеспособность.
+  claim_en: The study states that the only data analysed so far is a single batch of static microscopy
+    photographs (3 cycles) that yields cell density, not fermentation and not viability.
+  claim_ru: Исследование заявляет, что единственные проанализированные к настоящему времени данные - одна
+    партия статических микроскопических снимков (3 цикла), дающая плотность клеток, а не ферментацию и
+    не жизнеспособность.
   type: observation
   polarity: positive
   scope_en: Whole study
@@ -976,10 +981,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -987,10 +992,11 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0101
 - id: f-p1-thesis-readme-registered-programme-fermentation
-  claim_en: The registered programme is fermentation kinetics (gas production, turbidity, time to onset,
-    summarised in three indices); the analysed density data is not that programme.
-  claim_ru: Зарегистрированная программа - кинетика брожения (газообразование, мутность, время начала,
-    сводка в трёх индексах); проанализированные данные по плотности - не эта программа.
+  claim_en: The study states that the registered programme is fermentation kinetics (gas production, turbidity,
+    time to onset, summarised in three indices) and that the analysed density data is not that programme.
+  claim_ru: Исследование заявляет, что зарегистрированная программа - кинетика ферментации (газообразование,
+    мутность, время начала, сводка в трёх индексах), а проанализированные данные о плотности этой программой
+    не являются.
   type: definition
   polarity: 'null'
   scope_en: Registered plan versus analysed data
@@ -1015,10 +1021,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1026,10 +1032,10 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0101
 - id: f-p1-thesis-readme-first-batch-no-viability-stain
-  claim_en: The first imaging batch used no viability stain; staining, OD600 calibration and fermentation
-    outcomes remain pending.
-  claim_ru: В первой партии снимков не использовали краситель жизнеспособности; окрашивание, калибровка
-    OD600 и результаты по брожению остаются в ожидании.
+  claim_en: The study states that the first imaging batch used no viability stain and that staining, OD600
+    calibration and fermentation outcomes remain pending.
+  claim_ru: Исследование заявляет, что в первой партии снимков краситель жизнеспособности не использовался,
+    а окрашивание, калибровка OD600 и результаты ферментации остаются в ожидании.
   type: observation
   polarity: negative
   scope_en: First batch
@@ -1054,10 +1060,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1102,10 +1108,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1141,10 +1147,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1183,10 +1189,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1194,12 +1200,12 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0101
 - id: f-p1-thesis-readme-timeline-plan-vs-record
-  claim_en: The plan placed irradiation experiments in the second quarter of 2026 and data collection
-    in the second half, but the repository holds experimental photographs only from 2026-04-19 to 2026-04-22
-    and no later experimental record.
-  claim_ru: План предусматривал облучение во втором квартале 2026 и сбор данных во второй половине, но
-    в репозитории есть экспериментальные фото лишь с 2026-04-19 по 2026-04-22 и нет более поздних экспериментальных
-    записей.
+  claim_en: The study states that the plan placed irradiation experiments in the second quarter of 2026
+    and data collection in the second half, while the repository holds experimental photographs only from
+    2026-04-19 to 2026-04-22 and no later experimental record.
+  claim_ru: Исследование заявляет, что план относил облучение ко второму кварталу 2026 года, а сбор данных
+    ко второй половине, тогда как в репозитории есть экспериментальные снимки только с 2026-04-19 по 2026-04-22
+    и нет более поздних экспериментальных записей.
   type: observation
   polarity: negative
   scope_en: Git history and file dates of the repository
@@ -1237,10 +1243,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1248,10 +1254,11 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0101
 - id: f-p1-thesis-readme-repo-dates-record
-  claim_en: 'The repository records: first commit 2026-03-28, photos from 2026-04-19, density report 2026-06-09,
-    preregistration file first committed 2026-06-10, last change 2026-07-18.'
-  claim_ru: 'Репозиторий фиксирует: первый коммит 2026-03-28, фото с 2026-04-19, отчёт по плотности 2026-06-09,
-    файл пререгистрации впервые закоммичен 2026-06-10, последнее изменение 2026-07-18.'
+  claim_en: 'The study states that the repository records: first commit 2026-03-28, photos from 2026-04-19,
+    density report 2026-06-09, preregistration file first committed 2026-06-10, last change 2026-07-18.'
+  claim_ru: 'Исследование заявляет, что репозиторий фиксирует: первый коммит 2026-03-28, снимки с 2026-04-19,
+    отчёт о плотности 2026-06-09, файл предрегистрации впервые закоммичен 2026-06-10, последнее изменение
+    2026-07-18.'
   type: observation
   polarity: positive
   scope_en: Dates checked against git history and files when the diagram was built
@@ -1281,10 +1288,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1292,12 +1299,12 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0101
 - id: f-p1-thesis-readme-prereg-file-after-data
-  claim_en: The in-repository preregistration file contains an already-obtained result and was first committed
-    on 2026-06-10, after the data (2026-04-19 to 2026-04-22) and the density report; the OSF page text
-    of April is not available to check.
-  claim_ru: Файл пререгистрации в репозитории содержит уже полученный результат и впервые закоммичен 2026-06-10,
-    после данных (2026-04-19 - 2026-04-22) и отчёта по плотности; апрельский текст страницы OSF для проверки
-    недоступен.
+  claim_en: The study states that the in-repository preregistration file contains an already-obtained
+    result and was first committed on 2026-06-10, after the data (2026-04-19 to 2026-04-22) and the density
+    report; the OSF page text of April is not available to check.
+  claim_ru: Исследование заявляет, что файл предрегистрации в репозитории содержит уже полученный результат
+    и впервые закоммичен 2026-06-10, после данных (2026-04-19 - 2026-04-22) и отчёта о плотности; апрельский
+    текст страницы OSF недоступен для проверки.
   type: observation
   polarity: negative
   scope_en: OSF_PREREGISTRATION.md versus git history
@@ -1344,10 +1351,10 @@
   - Даты коммитов git не переписаны.
   - Файл в репозитории - единственная доступная копия зарегистрированного текста.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1355,10 +1362,10 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0101
 - id: f-p1-thesis-readme-prereg-primary-outcomes-differ
-  claim_en: The earlier README of 2026-04-09 listed fermentation outcomes as primary, while the in-repository
-    preregistration file lists cell count, occupancy and LLM scoring.
-  claim_ru: Прежний README от 2026-04-09 называл основными исходами брожение, а файл пререгистрации в
-    репозитории называет число клеток, заполнение и оценку LLM.
+  claim_en: The study states that the earlier README of 2026-04-09 listed fermentation outcomes as primary,
+    while the in-repository preregistration file lists cell count, occupancy and LLM scoring.
+  claim_ru: Исследование заявляет, что более ранний README от 2026-04-09 называл первичными исходами ферментацию,
+    а файл предрегистрации в репозитории называет подсчёт клеток, заполнение и оценку LLM.
   type: observation
   polarity: negative
   scope_en: Earlier README versus OSF_PREREGISTRATION.md
@@ -1383,10 +1390,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1437,10 +1444,10 @@
   assumptions_ru:
   - Даты взяты из прежнего README, а не из OSF.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1448,10 +1455,10 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0101
 - id: f-p1-thesis-readme-readme-reproducible-vs-report
-  claim_en: The earlier README says the effect is "reproducible" while the density report says "not yet
-    a reproducible effect"; the study treats the report as the stricter source.
-  claim_ru: Прежний README говорит, что эффект "воспроизводим", а отчёт по плотности - "ещё не воспроизводимый
-    эффект"; исследование считает отчёт более строгим источником.
+  claim_en: The study states that the earlier README says the effect is "reproducible" while the density
+    report says "not yet a reproducible effect", and that the report is the stricter source.
+  claim_ru: Исследование заявляет, что более ранний README называет эффект «воспроизводимым», тогда как
+    отчёт о плотности говорит «ещё не воспроизводимый эффект», и что отчёт - более строгий источник.
   type: observation
   polarity: negative
   scope_en: Earlier README versus report conclusion
@@ -1475,10 +1482,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1486,10 +1493,10 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0101
 - id: f-p1-thesis-readme-stain-strength-inconsistent
-  claim_en: The study records that the methylene blue stain strength differs between the metrics table
+  claim_en: The study states that the methylene blue stain strength differs between the metrics table
     (0.1% MB + 0.01% sodium citrate) and the protocol (0.1 mg/mL in 2% sodium citrate dihydrate).
-  claim_ru: Исследование фиксирует, что концентрация красителя метиленового синего различается в таблице
-    метрик (0,1% MB + 0,01% цитрата натрия) и в протоколе (0,1 мг/мл в 2% дигидрате цитрата натрия).
+  claim_ru: Исследование заявляет, что концентрация красителя метиленовый синий различается между таблицей
+    метрик (0,1% MB + 0,01% цитрата натрия) и протоколом (0,1 мг/мл в 2% дигидрата цитрата натрия).
   type: observation
   polarity: negative
   scope_en: Stain recipe; no stain was used in the analysed batch
@@ -1514,10 +1521,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1525,10 +1532,10 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0101
 - id: f-p1-thesis-readme-channel-numbers-not-frequencies
-  claim_en: The README states that the channel numbers are control-software identifiers, not physical
-    frequencies, while the journal note speaks of "acceleration of the 19th frequency".
-  claim_ru: README заявляет, что номера каналов - идентификаторы управляющего ПО, а не физические частоты,
-    тогда как заметка к журналу говорит об "ускорении 19-й частоты".
+  claim_en: The study states that the README gives the channel numbers as control-software identifiers,
+    not physical frequencies, while the journal note speaks of "acceleration of the 19th frequency".
+  claim_ru: Исследование заявляет, что README трактует номера каналов как идентификаторы программы управления,
+    а не физические частоты, тогда как заметка в журнале говорит об «ускорении 19-й частоты».
   type: observation
   polarity: negative
   scope_en: Meaning of channel numbers CH17/CH19/CH21
@@ -1557,10 +1564,10 @@
   falsifiable_by_ru: Заявление ведущего инженера по оборудованию о том, что номера обозначают физические
     частоты, опровергнет утверждение README.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1568,12 +1575,12 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0101
 - id: f-p1-thesis-readme-combined-group-no-data
-  claim_en: The combined group CH17+CH19 is in the README design (H9 to H11, the design table) but not
-    in the OSF file conditions, the journal mapping or the data; N = 25-50 matches five groups while the
-    data has four.
-  claim_ru: Комбинированная группа CH17+CH19 есть в дизайне README (H9-H11, таблица дизайна), но её нет
-    в условиях файла OSF, в журнале сопоставления и в данных; N = 25-50 соответствует пяти группам, а
-    в данных их четыре.
+  claim_en: The study states that the combined group CH17+CH19 is in the README design (H9 to H11, the
+    design table) but not in the OSF file conditions, the journal mapping or the data, and that N = 25-50
+    matches five groups while the data has four.
+  claim_ru: Исследование заявляет, что объединённая группа CH17+CH19 есть в дизайне README (H9-H11, таблица
+    дизайна), но отсутствует в условиях файла OSF, в журнальной карте и в данных, а N = 25-50 соответствует
+    пяти группам, тогда как в данных четыре.
   type: observation
   polarity: negative
   scope_en: Registered design versus data
@@ -1598,10 +1605,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1609,10 +1616,10 @@
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0101
 - id: f-p1-thesis-readme-pilot-blind-runs-presumed-stain
-  claim_en: The two pilot blind runs (24 images, three "analysts") presume a methylene-blue-type stain,
-    while the researcher later confirmed there was no stain.
-  claim_ru: Два пилотных слепых прогона (24 снимка, три "аналитика") предполагают краситель типа метиленового
-    синего, тогда как исследователь позже подтвердил, что красителя не было.
+  claim_en: The study states that the two pilot blind runs (24 images, three "analysts") presume a methylene-blue-type
+    stain, while the researcher later confirmed there was no stain.
+  claim_ru: Исследование заявляет, что два пилотных слепых прогона (24 снимка, три «аналитика») предполагают
+    краситель типа метиленового синего, тогда как исследователь позже подтвердил, что красителя не было.
   type: observation
   polarity: negative
   scope_en: Pilot runs results/llm_blind (superseded by the final single-pass run)
@@ -1636,10 +1643,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1681,10 +1688,10 @@
   falsifiable_by_ru: Журнал рандомизации или запись о том, что экспериментаторы не знали условий при облучении
     и приготовлении, опровергнет утверждение.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1723,10 +1730,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1795,10 +1802,10 @@
   - Поле действует на метаболизм дрожжей механизмом, отличным от нагрева или электромагнитной связи.
   - Номера каналов обозначают различные конфигурации поля.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1851,10 +1858,10 @@
   - Стандартные показатели брожения (газообразование, турбидность) имеют достаточно низкий шум для обнаружения
     полевого эффекта.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1902,10 +1909,10 @@
   assumptions_ru:
   - Канал, ускоряющий свёртывание в плазме, должен ускорять деление у дрожжей.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1917,9 +1924,14 @@
   claim_ru: Исследование заявляет, что этот репозиторий не цитирует ни одной опубликованной статьи.
   type: null-result
   polarity: negative
-  scope_en: Files read for this part (README, guide); the corner sources list was built from other files
-  scope_ru: Прочитанные для этой части файлы (README, guide); список источников уголка построен по другим
-    файлам
+  scope_en: 'Files read for this part (README, guide); the corner sources list was built from other files;
+    the statement is the study''s own and covers README/guide text only: knowledge/sources.yaml lists
+    articles cited in reports/ (for example ditalia2007), so it must not be read as a statement about
+    the whole repository'
+  scope_ru: 'Прочитанные для этой части файлы (README, guide); список источников уголка построен по другим
+    файлам; это собственное утверждение исследования, относящееся только к тексту README/guide: в knowledge/sources.yaml
+    есть статьи, цитируемые в reports/ (например ditalia2007), поэтому его нельзя читать как утверждение
+    обо всём репозитории'
   record_status: stated
   evidence_level: E1
   design: n/a
@@ -1939,10 +1951,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
     notes: Check against knowledge/sources.yaml, which lists published works found in the report and references/.
@@ -1978,10 +1990,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2021,10 +2033,10 @@
   falsifiable_by_ru: Ссылка на проверяемую работу, сообщающую наблюдение на синих китах, снимет статус
     неподтверждённого.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2067,10 +2079,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
     notes: 'Patent item: listed for owner review.'
@@ -2108,10 +2120,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
     notes: 'Patent item: listed for owner review.'
@@ -2163,10 +2175,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'

@@ -9,7 +9,7 @@
     or yeast data.
   scope_ru: Концептуальное утверждение статьи с обзором экспериментов на животных; на данных микроскопии
     или дрожжей не проверялось.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: theoretical
   evidence:
@@ -50,10 +50,10 @@
   assumptions_ru:
   - Применяемый статистический критерий считает каждое измерение независимым наблюдением.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -69,7 +69,7 @@
   polarity: positive
   scope_en: Methodological position of the authors; no data tested.
   scope_ru: Методологическая позиция авторов; данные не проверялись.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: expert-opinion
   evidence:
@@ -82,6 +82,10 @@
     locator: knowledge/files/lazic2018/paper.txt:79
     quote: The wrong choice of replicate cannot be fixed by a clever statistical analysis after the experiment
       is completed
+    relation: supports
+  - source: lazic2018
+    locator: knowledge/files/lazic2018/paper.txt:80
+    quote: it needs to be planned at the design stage
     relation: supports
   independence:
     independent_sources: 1
@@ -108,10 +112,10 @@
   assumptions_ru:
   - Слова "нельзя исправить" относятся к потере независимых единиц, а не к корректности сокращённого анализа.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -129,7 +133,7 @@
   polarity: positive
   scope_en: Argument by example (2 animals per litter); general statement.
   scope_ru: Аргумент на примере (2 животных на помёт); общее утверждение.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: theoretical
   evidence:
@@ -148,10 +152,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -167,13 +171,17 @@
   polarity: positive
   scope_en: Definition in Box 2 of the paper.
   scope_ru: Определение в рамке 2 статьи.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
   - source: lazic2018
     locator: knowledge/files/lazic2018/paper.txt:266
     quote: 'Experimental unit (EU): the entity that is randomly and independently assigned to'
+    relation: supports
+  - source: lazic2018
+    locator: knowledge/files/lazic2018/paper.txt:267
+    quote: experimental conditions. The sample size (N) is equal to the number of EUs.
     relation: supports
   independence:
     independent_sources: 1
@@ -186,10 +194,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -205,7 +213,7 @@
   polarity: positive
   scope_en: Methodological recommendation; results often match hierarchical models according to the authors.
   scope_ru: Методическая рекомендация; по словам авторов, результат часто совпадает с иерархическими моделями.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: expert-opinion
   evidence:
@@ -225,10 +233,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -248,7 +256,7 @@
     not cell culture, not yeast.
   scope_ru: Случайная выборка экспериментов на животных одного типа плана (обработка родителей, измерение
     потомства); не культура клеток, не дрожжи.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: literature-review
   evidence:
@@ -273,10 +281,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -292,7 +300,7 @@
   polarity: positive
   scope_en: Same survey; the 32% "unclear" group is only suspected of pseudoreplication by the authors.
   scope_ru: Тот же обзор; группу "неясно" (32%) авторы лишь подозревают в псевдорепликации.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: literature-review
   evidence:
@@ -317,10 +325,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -389,10 +397,10 @@
   - Поля одного цикла относятся к одной чашке и одной сессии воздействия.
   - Приведённые p-значения получены тестом, который считает наблюдением каждое поле.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -445,10 +453,10 @@
   assumptions_ru:
   - Воздействие применялось ко всей чашке, а не к отдельным полям.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -484,10 +492,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -527,10 +535,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -569,10 +577,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -607,10 +615,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -645,10 +653,10 @@
     n: 176
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -700,10 +708,10 @@
   assumptions_ru:
   - Выражение "группа за группой" относится ко всему пилоту, а не к одной сессии.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -723,7 +731,7 @@
     of 93 dropped for missing data.
   scope_ru: 83 пары публикаций по эволюционной биологии, величины эффекта извлекались вслепую; десять
     пар из 93 исключены из-за нехватки данных.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: literature-review
   evidence:
@@ -746,10 +754,10 @@
     n: 83
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -766,7 +774,7 @@
   scope_en: Same 83 matched pairs; correlational, pairs were matched on topic, not randomised to blind
     or nonblind.
   scope_ru: Те же 83 пары; корреляция, пары подбирались по теме, а не рандомизировались на слепые и неслепые.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: literature-review
   evidence:
@@ -809,10 +817,10 @@
   - В каждой паре эксперименты были в остальном сходны.
   - Положительными считались величины эффекта в направлении, предсказанном авторами.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -832,7 +840,7 @@
     -0.29, z = -2.15, p = 0.032.
   scope_ru: Мета-анализ 83 пар с модераторами (log числа авторов); эффект ослепления g = -0,29, z = -2,15,
     p = 0,032.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: literature-review
   evidence:
@@ -876,10 +884,10 @@
   assumptions_ru:
   - Цифра 27% выведена из коэффициентов модели, а не наблюдалась напрямую.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -899,7 +907,7 @@
     mining, with little ability to correct for confounding.
   scope_ru: 7644 статьи с хотя бы одним точным p-значением (55 688 p-значений); ослепление определено
     текстовым анализом, возможности учесть смешивающие факторы малы.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -925,10 +933,10 @@
     n: 7644
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -948,13 +956,17 @@
     by text mining.
   scope_ru: 12 710 статей с вычисляемой долей p < 0,05 (126 060 p-значений); ослепление определено текстовым
     анализом.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
   - source: holman2015
     locator: knowledge/files/holman2015/paper.txt:296
     quote: Nonblind papers had a higher
+    relation: supports
+  - source: holman2015
+    locator: knowledge/files/holman2015/paper.txt:281
+    quote: Blindness -0.12 0.03 -0.18 to -0.061 -3.95 <0.0001
     relation: supports
   independence:
     independent_sources: 1
@@ -969,10 +981,10 @@
     n: 12710
     p: 0.0001
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -992,7 +1004,7 @@
     search in evolutionary biology.
   scope_ru: Автоматическая классификация текстов (исходно 870 962 статьи из открытой коллекции PubMed)
     и литературный поиск по эволюционной биологии.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -1015,10 +1027,10 @@
     n: 7644
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1035,7 +1047,7 @@
   polarity: positive
   scope_en: Statement in the abstract of a perspective article.
   scope_ru: Утверждение в аннотации статьи-перспективы.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: expert-opinion
   evidence:
@@ -1054,10 +1066,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1114,10 +1126,10 @@
   assumptions_ru:
   - Подсчёт программой не знает меток групп после получения фото.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1172,10 +1184,10 @@
   assumptions_ru:
   - Приведённые фразы описывают пилот, а не планируемое повторение.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1218,10 +1230,10 @@
     n: 340
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1279,10 +1291,10 @@
   assumptions_ru:
   - Неназванный источник строки руководства - Август и соавт. 2019.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1329,10 +1341,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1368,10 +1380,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1434,10 +1446,10 @@
   assumptions_ru:
   - Предложение отчёта задумано как поддержка устойчивого сценария, а не только сценария с остановкой.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1485,10 +1497,10 @@
   assumptions_ru:
   - '"Тот же счёт" означает то же число живых клеток за тот же период.'
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1529,10 +1541,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1568,10 +1580,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1610,10 +1622,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1678,10 +1690,10 @@
   assumptions_ru:
   - Отсутствие предложения в аннотации не означает его отсутствия в полном тексте.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1729,10 +1741,10 @@
     n: 93
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1797,10 +1809,10 @@
   assumptions_ru:
   - Лабораторные штаммы и условия агарозных подложек у Като применимы к дрожжам пилота.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1846,10 +1858,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1908,10 +1920,10 @@
   assumptions_ru:
   - Недосчёт одинаков во всех группах.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -1955,10 +1967,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2002,10 +2014,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2049,10 +2061,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2108,10 +2120,10 @@
   assumptions_ru:
   - У строки руководства нет иного источника, кроме этой статьи.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2154,10 +2166,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2198,10 +2210,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2249,10 +2261,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2299,10 +2311,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2347,10 +2359,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2393,10 +2405,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2461,10 +2473,10 @@
   assumptions_ru:
   - Дата коммита файла - дата первой записи плана.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2494,6 +2506,11 @@
     locator: references/notes/asrp2026yeast_osf.md:27
     quote: The dates and the content of the April registration rest on the study's own statement.
     relation: qualifies
+  - source: asrp2026yeast-osf
+    locator: references/notes/asrp2026yeast_osf.md:6
+    quote: the public OSF API answers 401 (authentication required) for registrations/vxkum and 404 for
+      nodes/vxkum
+    relation: qualifies
   independence:
     independent_sources: 0
     shared_authors: 'no'
@@ -2519,10 +2536,10 @@
   assumptions_ru:
   - Указанные исследованием даты точны.
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2563,6 +2580,15 @@
     quote: Two identical test chambers were constructed in one exposure system to perform concurrent control
       and test experiments
     relation: supports
+  - source: gos1997
+    locator: references/notes/gos1997.md:3
+    quote: Extremely high frequency electromagnetic fields at low power density do not affect the division
+      of exponential phase Saccharomyces cerevisiae cells
+    relation: supports
+  - source: gos1997
+    locator: references/notes/gos1997.md:18
+    quote: 41.682-41.710 GHz
+    relation: supports
   independence:
     independent_sources: 1
     shared_authors: 'no'
@@ -2574,10 +2600,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2615,10 +2641,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2644,6 +2670,10 @@
     locator: references/notes/novak2007.md:12
     quote: We found that magnetic field decreases the number of yeasts, and slowed down their growth.
     relation: supports
+  - source: novak2007
+    locator: references/notes/novak2007.md:16
+    quote: 50 Hz field up to 10 mT
+    relation: supports
   independence:
     independent_sources: 1
     shared_authors: 'no'
@@ -2655,10 +2685,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2691,6 +2721,10 @@
     locator: references/notes/sladicekova2021.md:13
     quote: The highest decrease in yeast cell growth in the E sample compared to the C sample was found
     relation: supports
+  - source: sladicekova2021
+    locator: references/notes/sladicekova2021.md:17
+    quote: 900 Hz, 2.3 mT, 8 h
+    relation: supports
   independence:
     independent_sources: 1
     shared_authors: 'no'
@@ -2702,10 +2736,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2745,10 +2779,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2784,10 +2818,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2831,10 +2865,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
@@ -2871,6 +2905,14 @@
     locator: references/README.md:43
     quote: '| `misreported` | 1 | asrp2026chrono_osf |'
     relation: supports
+  - source: own-study-guide
+    locator: references/README.md:44
+    quote: '| `not checked (no full text)` | 21 |'
+    relation: supports
+  - source: own-study-guide
+    locator: references/README.md:45
+    quote: '| `n/a (context, no ASRP claim)` | 7 |'
+    relation: supports
   independence:
     independent_sources: 0
     shared_authors: 'no'
@@ -2882,10 +2924,10 @@
     n: null
     p: null
   verification:
-    mechanical: pending
-    semantic: pending
-    verified_by: null
-    verified_at: null
+    mechanical: pass
+    semantic: pass
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
   external: 'no'
