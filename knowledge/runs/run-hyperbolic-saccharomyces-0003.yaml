@@ -1,0 +1,32 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-saccharomyces-0003
+date: '2026-12-07'
+corner: hyperbolic-saccharomyces
+step: argument
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-argument/1.0
+inputs:
+- path: knowledge/_parts/p1-thesis-readme.yaml
+  sha256: d767c09c5a5097de5b476f187fef920beba13faf1b0de32d812f72cb84d785a3
+- path: knowledge/_parts/p2-density-results.yaml
+  sha256: f078ebc722b3c9c95cf30d44bc1c625913dfd418abc383a8a073987b2bb8824e
+- path: knowledge/_parts/p3-design-prereg.yaml
+  sha256: d97d5758f1ad5e57b772e5b5e211bac1079caa272b2f5706e24d36636f260901
+- path: knowledge/_parts/p4-archive-fieldlit.yaml
+  sha256: ecfe026c9c8ade2fc6a7b31ce1e8f5a841f2b2170841b56e92e67ffca53a33e2
+- path: knowledge/_parts/p5-notes-pseudorep.yaml
+  sha256: 60f9ac80710b06c83e4cdfce8e2fc0f231b5543f1fbfe6e51dac57253efdd908
+- path: knowledge/_parts/p6-methods-fulltext.yaml
+  sha256: 04e1a89bc72b1323417bc06c59d5b54fd017296e092f1a79c39a8f25147f136a
+outputs:
+- path: knowledge/findings.yaml
+  sha256: aab9afdf20722d0e44ecd9276e3c7f071a4aa0fc8f6a6c78a153c1cd0049ea9e
+- path: knowledge/argument.yaml
+  sha256: 815ae33ceed59f50e777f365996442dbb59142866406e6e9b7f3f5abe6221536
+counts:
+  sources: 48
+  findings: 232
+notes: Merged 275 part findings into 232 (43 near-duplicates absorbed, evidence combined,
+  ids of keepers kept). Wrote argument with 9 premises (4 critical). Filled K8 fields
+  for findings under critical premises.
