@@ -1,0 +1,1479 @@
+standard: asrp-knowledge/1.0
+corner: hyperbolic-saccharomyces
+sources:
+- id: ditalia2007
+  kind: article
+  title: The effects of molecular noise and size control on variability in the budding yeast cell cycle
+  authors:
+  - Di Talia, Stefano
+  - Skotheim, Jan M.
+  - Bean, James M.
+  - Siggia, Eric D.
+  - Cross, Frederick R.
+  year: 2007
+  venue: Nature
+  ids:
+    doi: 10.1038/nature06072
+    pmid: '17713537'
+    pmcid: null
+    url: https://doi.org/10.1038/nature06072
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: closed
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - reports/2026-06-09_density-analysis/report_en.md:203
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: cited_explicitly; level in sources.json: L3; verdict in references/README.md:
+    not checked (no full text).'
+  notes_ru: 'Связь с исследованием: исследование называет работу прямо; уровень в sources.json: L3; вердикт
+    в references/README.md: not checked (no full text).'
+- id: jorgensen2004
+  kind: article
+  title: How Cells Coordinate Growth and Division
+  authors:
+  - Jorgensen, Paul
+  - Tyers, Mike
+  year: 2004
+  venue: Current Biology
+  ids:
+    doi: 10.1016/j.cub.2004.11.027
+    pmid: '15589139'
+    pmcid: null
+    url: https://doi.org/10.1016/j.cub.2004.11.027
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - reports/2026-06-09_density-analysis/report_en.md:203
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: cited_explicitly; level in sources.json: L3; verdict in references/README.md:
+    not checked (no full text).'
+  notes_ru: 'Связь с исследованием: исследование называет работу прямо; уровень в sources.json: L3; вердикт
+    в references/README.md: not checked (no full text).'
+- id: schmidtglenewinkel2014
+  kind: article
+  title: 'Loss of growth homeostasis by genetic decoupling of cell division from biomass growth: implication
+    for size control mechanisms'
+  authors:
+  - Schmidt-Glenewinkel, Hannah
+  - Barkai, Naama
+  year: 2014
+  venue: Molecular Systems Biology
+  ids:
+    doi: 10.15252/msb.20145513
+    pmid: '25538138'
+    pmcid: PMC4300492
+    url: https://doi.org/10.15252/msb.20145513
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: CC-BY-4.0
+  file: null
+  sha256: null
+  cited_in:
+  - reports/2026-06-09_density-analysis/report_en.md:203
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: cited_explicitly; level in sources.json: L3; verdict in references/README.md:
+    overstated.'
+  notes_ru: 'Связь с исследованием: исследование называет работу прямо; уровень в sources.json: L3; вердикт
+    в references/README.md: overstated.'
+- id: kato2021
+  kind: article
+  title: Single-Cell Time-Lapse Observation Reveals Cell Shrinkage upon Cell Death in Batch Culture of
+    Saccharomyces cerevisiae
+  authors:
+  - Kato, Setsu
+  - Suzuki, Kenta
+  - Kenjo, Taiki
+  - Kato, Junya
+  - Aoi, Yoshiteru
+  - Nakashimada, Yutaka
+  year: 2021
+  venue: mBio
+  ids:
+    doi: 10.1128/mbio.03094-21
+    pmid: '34933452'
+    pmcid: PMC8689514
+    url: https://doi.org/10.1128/mbio.03094-21
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: CC-BY-4.0
+  file: null
+  sha256: null
+  cited_in:
+  - reports/2026-06-09_density-analysis/report_en.md:203
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: cited_explicitly; level in sources.json: L3; verdict in references/README.md:
+    matches.'
+  notes_ru: 'Связь с исследованием: исследование называет работу прямо; уровень в sources.json: L3; вердикт
+    в references/README.md: matches.'
+- id: stringer2021cellpose
+  kind: article
+  title: 'Cellpose: a generalist algorithm for cellular segmentation'
+  authors:
+  - Stringer, Carsen
+  - Wang, Tim
+  - Michaelos, Michalis
+  - Pachitariu, Marius
+  year: 2021
+  venue: Nature Methods
+  ids:
+    doi: 10.1038/s41592-020-01018-x
+    pmid: '33318659'
+    pmcid: null
+    url: https://doi.org/10.1038/s41592-020-01018-x
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: CC-BY-NC-4.0
+  file: null
+  sha256: null
+  cited_in:
+  - reports/2026-06-09_density-analysis/report_en.md:10
+  - reports/2026-06-09_density-analysis/report_en.md:44
+  - reports/2026-06-09_density-analysis/report_en.md:66
+  - guide/DATA.md:83
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: tool_named; level in sources.json: L3; verdict in references/README.md:
+    not checked (no full text).'
+  notes_ru: 'Связь с исследованием: исследование называет программный инструмент, а не его статью; уровень
+    в sources.json: L3; вердикт в references/README.md: not checked (no full text).'
+- id: pachitariu2022cellpose2
+  kind: article
+  title: 'Cellpose 2.0: how to train your own model'
+  authors:
+  - Pachitariu, Marius
+  - Stringer, Carsen
+  year: 2022
+  venue: Nature Methods
+  ids:
+    doi: 10.1038/s41592-022-01663-4
+    pmid: '36344832'
+    pmcid: PMC9718665
+    url: https://doi.org/10.1038/s41592-022-01663-4
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: CC-BY-4.0
+  file: knowledge/files/pachitariu2022cellpose2/paper.txt
+  sha256: f94aa7adf6384599faaa2b6f08cc0e33ae0f46cfda95906821a0926521d040c3
+  cited_in:
+  - reports/2026-06-09_density-analysis/report_en.md:10
+  - reports/2026-06-09_density-analysis/report_en.md:44
+  - reports/2026-06-09_density-analysis/report_en.md:66
+  - guide/DATA.md:83
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: tool_named; level in sources.json: L3; verdict in references/README.md:
+    matches. Full text stored as extracted text only (the repository forbids committing PDFs); author
+    e-mail addresses were replaced by "[email removed]".'
+  notes_ru: 'Связь с исследованием: исследование называет программный инструмент, а не его статью; уровень
+    в sources.json: L3; вердикт в references/README.md: matches. Полный текст хранится только как извлечённый
+    текст (репозиторий запрещает коммитить PDF); адреса электронной почты авторов заменены на «[email
+    removed]».'
+- id: stringer2025cellpose3
+  kind: article
+  title: 'Cellpose3: one-click image restoration for improved cellular segmentation'
+  authors:
+  - Stringer, Carsen
+  - Pachitariu, Marius
+  year: 2025
+  venue: Nature Methods
+  ids:
+    doi: 10.1038/s41592-025-02595-5
+    pmid: '39939718'
+    pmcid: PMC11903308
+    url: https://doi.org/10.1038/s41592-025-02595-5
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: CC-BY-4.0
+  file: knowledge/files/stringer2025cellpose3/paper.txt
+  sha256: fce41c1e909779dd16ab97e953f6053c6a97dd7e4d8b3224487f816eaad1dd14
+  cited_in:
+  - guide/DATA.md:43
+  - guide/DATA.md:62
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: tool_named; level in sources.json: L3; verdict in references/README.md:
+    overstated. Full text stored as extracted text only (the repository forbids committing PDFs); author
+    e-mail addresses were replaced by "[email removed]".'
+  notes_ru: 'Связь с исследованием: исследование называет программный инструмент, а не его статью; уровень
+    в sources.json: L3; вердикт в references/README.md: overstated. Полный текст хранится только как извлечённый
+    текст (репозиторий запрещает коммитить PDF); адреса электронной почты авторов заменены на «[email
+    removed]».'
+- id: zhao2025yeastsam
+  kind: preprint
+  title: 'YeastSAM: A Deep Learning Model for Accurate Segmentation of Budding Yeast Cells'
+  authors:
+  - Zhao, Yonghao
+  - Zhu, Zhouyuan
+  - Yang, Sen
+  - Li, Weihan
+  year: 2025
+  venue: bioRxiv
+  ids:
+    doi: 10.1101/2025.09.17.676679
+    pmid: null
+    pmcid: null
+    url: https://doi.org/10.1101/2025.09.17.676679
+  peer_review: 'no'
+  publisher_affiliation: independent
+  retracted: unknown
+  access: open
+  license: CC-BY-NC-4.0
+  file: null
+  sha256: null
+  cited_in:
+  - guide/DATA.md:44
+  - guide/GLOSSARY.md:70
+  - OSF_PREREGISTRATION.md:87
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: tool_named; level in sources.json: L3; verdict in references/README.md:
+    not checked (no full text). License from the bioRxiv API (cc_by_nc); OpenAlex resolves this DOI to
+    the published MBoC version (zhao2026yeastsam).'
+  notes_ru: 'Связь с исследованием: исследование называет программный инструмент, а не его статью; уровень
+    в sources.json: L3; вердикт в references/README.md: not checked (no full text). Лицензия взята из
+    API bioRxiv (cc_by_nc); OpenAlex сводит этот DOI к опубликованной версии MBoC (zhao2026yeastsam).'
+- id: zhao2026yeastsam
+  kind: article
+  title: 'YeastSAM: A deep learning model for accurate segmentation of yeast cells'
+  authors:
+  - Zhao, Yonghao
+  - Zhu, Zhouyuan
+  - Yang, Sen
+  - Li, Weihan
+  year: 2026
+  venue: Molecular Biology of the Cell
+  ids:
+    doi: 10.1091/mbc.e25-09-0454
+    pmid: '42024490'
+    pmcid: null
+    url: https://doi.org/10.1091/mbc.e25-09-0454
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: CC-BY-NC-SA-4.0
+  file: null
+  sha256: null
+  cited_in:
+  - guide/DATA.md:44
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: tool_named; level in sources.json: L3; verdict in references/README.md:
+    not checked (no full text).'
+  notes_ru: 'Связь с исследованием: исследование называет программный инструмент, а не его статью; уровень
+    в sources.json: L3; вердикт в references/README.md: not checked (no full text).'
+- id: midani2021amiga
+  kind: article
+  title: 'AMiGA: Software for Automated Analysis of Microbial Growth Assays'
+  authors:
+  - Midani, Firas S.
+  - Collins, James
+  - Britton, Robert A.
+  year: 2021
+  venue: mSystems
+  ids:
+    doi: 10.1128/msystems.00508-21
+    pmid: '34254821'
+    pmcid: PMC8409736
+    url: https://doi.org/10.1128/msystems.00508-21
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: CC-BY-4.0
+  file: null
+  sha256: null
+  cited_in:
+  - guide/DATA.md:48
+  - guide/GLOSSARY.md:71
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: tool_named; level in sources.json: L3; verdict in references/README.md:
+    matches.'
+  notes_ru: 'Связь с исследованием: исследование называет программный инструмент, а не его статью; уровень
+    в sources.json: L3; вердикт в references/README.md: matches.'
+- id: otsu1979
+  kind: article
+  title: A Threshold Selection Method from Gray-Level Histograms
+  authors:
+  - Otsu, Nobuyuki
+  year: 1979
+  venue: IEEE Transactions on Systems, Man, and Cybernetics
+  ids:
+    doi: 10.1109/tsmc.1979.4310076
+    pmid: null
+    pmcid: null
+    url: https://doi.org/10.1109/tsmc.1979.4310076
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: closed
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - reports/2026-06-09_density-analysis/report_en.md:45
+  - reports/2026-06-09_density-analysis/report_en.md:67
+  - reports/2026-06-09_density-analysis/report_en.md:252
+  - guide/GLOSSARY.md:60
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: method_named; level in sources.json: L3; verdict in references/README.md:
+    not checked (no full text).'
+  notes_ru: 'Связь с исследованием: исследование называет метод, а не его статью; уровень в sources.json:
+    L3; вердикт в references/README.md: not checked (no full text).'
+- id: canny1986
+  kind: article
+  title: A Computational Approach to Edge Detection
+  authors:
+  - Canny, John
+  year: 1986
+  venue: IEEE Transactions on Pattern Analysis and Machine Intelligence
+  ids:
+    doi: 10.1109/tpami.1986.4767851
+    pmid: '21869365'
+    pmcid: null
+    url: https://doi.org/10.1109/tpami.1986.4767851
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: closed
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - reports/2026-06-09_density-analysis/report_en.md:67
+  - reports/2026-06-09_density-analysis/report_en.md:253
+  - guide/GLOSSARY.md:61
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: method_named; level in sources.json: L3; verdict in references/README.md:
+    not checked (no full text).'
+  notes_ru: 'Связь с исследованием: исследование называет метод, а не его статью; уровень в sources.json:
+    L3; вердикт в references/README.md: not checked (no full text).'
+- id: august2019
+  kind: article
+  title: Using Colour Images for Online Yeast Growth Estimation
+  authors:
+  - August, Elias
+  - Sabani, Besmira
+  - Memeti, Nurdzane
+  year: 2019
+  venue: Sensors
+  ids:
+    doi: 10.3390/s19040894
+    pmid: '30795509'
+    pmcid: PMC6412256
+    url: https://doi.org/10.3390/s19040894
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: CC-BY-4.0
+  file: knowledge/files/august2019/paper.txt
+  sha256: 59a8b990ae4d268df81220ec5f14f7b957226278e37a64365f8ee05f4eacff46
+  cited_in:
+  - guide/DATA.md:46
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: implied; level in sources.json: L3; verdict in references/README.md:
+    overstated. Full text stored as extracted text only (the repository forbids committing PDFs); author
+    e-mail addresses were replaced by "[email removed]".'
+  notes_ru: 'Связь с исследованием: исследование опирается на идею, не называя источник; уровень в sources.json:
+    L3; вердикт в references/README.md: overstated. Полный текст хранится только как извлечённый текст
+    (репозиторий запрещает коммитить PDF); адреса электронной почты авторов заменены на «[email removed]».'
+- id: kruskal1952
+  kind: article
+  title: Use of Ranks in One-Criterion Variance Analysis
+  authors:
+  - Kruskal, William H.
+  - Wallis, W. Allen
+  year: 1952
+  venue: Journal of the American Statistical Association
+  ids:
+    doi: 10.1080/01621459.1952.10483441
+    pmid: null
+    pmcid: null
+    url: https://doi.org/10.1080/01621459.1952.10483441
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: closed
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - reports/2026-06-09_density-analysis/report_en.md:185
+  - reports/2026-06-09_density-analysis/report_en.md:246
+  - guide/DESIGN.md:182
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: method_named; level in sources.json: L3; verdict in references/README.md:
+    not checked (no full text).'
+  notes_ru: 'Связь с исследованием: исследование называет метод, а не его статью; уровень в sources.json:
+    L3; вердикт в references/README.md: not checked (no full text).'
+- id: spearman1904
+  kind: article
+  title: The Proof and Measurement of Association between Two Things
+  authors:
+  - Spearman, C.
+  year: 1904
+  venue: The American Journal of Psychology
+  ids:
+    doi: 10.2307/1412159
+    pmid: null
+    pmcid: null
+    url: https://doi.org/10.2307/1412159
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: public-domain
+  file: knowledge/files/spearman1904/paper.txt
+  sha256: d1aa5e1e2c54c34ce7aa4a31ed53fc61b37dcb2503972df6e9335db558baa0b8
+  cited_in:
+  - reports/2026-06-09_density-analysis/report_en.md:134
+  - reports/2026-06-09_density-analysis/report_en.md:244
+  - guide/RESULTS.md:68
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: method_named; level in sources.json: L3; verdict in references/README.md:
+    not checked (no full text). Full text stored as extracted text only (the repository forbids committing
+    PDFs); author e-mail addresses were replaced by "[email removed]".'
+  notes_ru: 'Связь с исследованием: исследование называет метод, а не его статью; уровень в sources.json:
+    L3; вердикт в references/README.md: not checked (no full text). Полный текст хранится только как извлечённый
+    текст (репозиторий запрещает коммитить PDF); адреса электронной почты авторов заменены на «[email
+    removed]».'
+- id: tukey1949
+  kind: article
+  title: Comparing Individual Means in the Analysis of Variance
+  authors:
+  - Tukey, John W.
+  year: 1949
+  venue: Biometrics
+  ids:
+    doi: 10.2307/3001913
+    pmid: '18151955'
+    pmcid: null
+    url: https://doi.org/10.2307/3001913
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: closed
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/DESIGN.md:181
+  - guide/DATA.md:49
+  - OSF_PREREGISTRATION.md:38
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: method_named; level in sources.json: L3; verdict in references/README.md:
+    not checked (no full text).'
+  notes_ru: 'Связь с исследованием: исследование называет метод, а не его статью; уровень в sources.json:
+    L3; вердикт в references/README.md: not checked (no full text).'
+- id: hurlbert1984
+  kind: article
+  title: Pseudoreplication and the Design of Ecological Field Experiments
+  authors:
+  - Hurlbert, Stuart H.
+  year: 1984
+  venue: Ecological Monographs
+  ids:
+    doi: 10.2307/1942661
+    pmid: null
+    pmcid: null
+    url: https://doi.org/10.2307/1942661
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: closed
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - reports/2026-06-09_density-analysis/report_en.md:40
+  - reports/2026-06-09_density-analysis/report_en.md:185
+  - guide/GLOSSARY.md:37
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: method_named; level in sources.json: L3; verdict in references/README.md:
+    not checked (no full text).'
+  notes_ru: 'Связь с исследованием: исследование называет метод, а не его статью; уровень в sources.json:
+    L3; вердикт в references/README.md: not checked (no full text).'
+- id: lazic2018
+  kind: article
+  title: What exactly is ‘N’ in cell culture and animal experiments?
+  authors:
+  - Lazic, Stanley E.
+  - Clarke-Williams, Charlie J.
+  - Munafò, Marcus R.
+  year: 2018
+  venue: PLOS Biology
+  ids:
+    doi: 10.1371/journal.pbio.2005282
+    pmid: '29617358'
+    pmcid: PMC5902037
+    url: https://doi.org/10.1371/journal.pbio.2005282
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: CC-BY-4.0
+  file: knowledge/files/lazic2018/paper.txt
+  sha256: d8eb2e58e8870124ffb6c3f0e8144ecc23a35738b5cb0b913333e46f09c0ebd8
+  cited_in:
+  - reports/2026-06-09_density-analysis/report_en.md:40
+  - reports/2026-06-09_density-analysis/report_en.md:185
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: implied; level in sources.json: L3; verdict in references/README.md:
+    matches. Also cited in the crowdfunding repository (outside this corner). Full text stored as extracted
+    text only (the repository forbids committing PDFs); author e-mail addresses were replaced by "[email
+    removed]".'
+  notes_ru: 'Связь с исследованием: исследование опирается на идею, не называя источник; уровень в sources.json:
+    L3; вердикт в references/README.md: matches. Работа также цитируется в репозитории краудфандинга (вне
+    этого уголка). Полный текст хранится только как извлечённый текст (репозиторий запрещает коммитить
+    PDF); адреса электронной почты авторов заменены на «[email removed]».'
+- id: lazic2010
+  kind: article
+  title: 'The problem of pseudoreplication in neuroscientific studies: is it affecting your analysis?'
+  authors:
+  - Lazic, Stanley E
+  year: 2010
+  venue: BMC Neuroscience
+  ids:
+    doi: 10.1186/1471-2202-11-5
+    pmid: '20074371'
+    pmcid: PMC2817684
+    url: https://doi.org/10.1186/1471-2202-11-5
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: CC-BY-4.0
+  file: null
+  sha256: null
+  cited_in:
+  - reports/2026-06-09_density-analysis/report_en.md:40
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: implied; level in sources.json: L3; verdict in references/README.md:
+    matches.'
+  notes_ru: 'Связь с исследованием: исследование опирается на идею, не называя источник; уровень в sources.json:
+    L3; вердикт в references/README.md: matches.'
+- id: schuirmann1987
+  kind: article
+  title: A comparison of the Two One-Sided Tests Procedure and the Power Approach for assessing the equivalence
+    of average bioavailability
+  authors:
+  - Schuirmann, Donald J.
+  year: 1987
+  venue: Journal of Pharmacokinetics and Biopharmaceutics
+  ids:
+    doi: 10.1007/bf01068419
+    pmid: '3450848'
+    pmcid: null
+    url: https://doi.org/10.1007/bf01068419
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: public-domain
+  file: null
+  sha256: null
+  cited_in: []
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: implied; level in sources.json: L3; verdict in references/README.md:
+    not checked (no full text). Also cited in the crowdfunding repository (outside this corner).'
+  notes_ru: 'Связь с исследованием: исследование опирается на идею, не называя источник; уровень в sources.json:
+    L3; вердикт в references/README.md: not checked (no full text). Работа также цитируется в репозитории
+    краудфандинга (вне этого уголка).'
+- id: lakens2017
+  kind: article
+  title: 'Equivalence Tests: A Practical Primer for t Tests, Correlations, and Meta-Analyses'
+  authors:
+  - Lakens, Daniël
+  year: 2017
+  venue: Social Psychological and Personality Science
+  ids:
+    doi: 10.1177/1948550617697177
+    pmid: '28736600'
+    pmcid: PMC5502906
+    url: https://doi.org/10.1177/1948550617697177
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: CC-BY-4.0
+  file: null
+  sha256: null
+  cited_in: []
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: implied; level in sources.json: L3; verdict in references/README.md:
+    matches. Also cited in the crowdfunding repository (outside this corner).'
+  notes_ru: 'Связь с исследованием: исследование опирается на идею, не называя источник; уровень в sources.json:
+    L3; вердикт в references/README.md: matches. Работа также цитируется в репозитории краудфандинга (вне
+    этого уголка).'
+- id: painting1990
+  kind: article
+  title: A quick method for estimating the percentage of viable cells in a yeast population, using methylene
+    blue staining
+  authors:
+  - Painting, K.
+  - Kirsop, B.
+  year: 1990
+  venue: World Journal of Microbiology & Biotechnology
+  ids:
+    doi: 10.1007/bf01201311
+    pmid: '24430080'
+    pmcid: null
+    url: https://doi.org/10.1007/bf01201311
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: closed
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - reports/experiment_protocol_en.md:70
+  - guide/DESIGN.md:135
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: implied; level in sources.json: L3; verdict in references/README.md:
+    not checked (no full text).'
+  notes_ru: 'Связь с исследованием: исследование опирается на идею, не называя источник; уровень в sources.json:
+    L3; вердикт в references/README.md: not checked (no full text).'
+- id: kwolekmirek2014
+  kind: article
+  title: Comparison of methods used for assessing the viability and vitality of yeast cells
+  authors:
+  - Kwolek-Mirek, Magdalena
+  - Zadrag-Tecza, Renata
+  year: 2014
+  venue: FEMS Yeast Research
+  ids:
+    doi: 10.1111/1567-1364.12202
+    pmid: '25154541'
+    pmcid: null
+    url: https://doi.org/10.1111/1567-1364.12202
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: closed
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - reports/experiment_protocol_en.md:70
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: implied; level in sources.json: L3; verdict in references/README.md:
+    not checked (no full text).'
+  notes_ru: 'Связь с исследованием: исследование опирается на идею, не называя источник; уровень в sources.json:
+    L3; вердикт в references/README.md: not checked (no full text).'
+- id: student1907
+  kind: article
+  title: On the Error of Counting with a Haemacytometer
+  authors:
+  - Student
+  year: 1907
+  venue: Biometrika
+  ids:
+    doi: 10.2307/2331633
+    pmid: null
+    pmcid: null
+    url: https://doi.org/10.2307/2331633
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: public-domain
+  file: knowledge/files/student1907/paper.txt
+  sha256: 0e4cfd20d45e494a0b9a003817b8b05af5634ffbdb3313a725d997543c982979
+  cited_in: []
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: implied; level in sources.json: L3; verdict in references/README.md:
+    not checked (no full text). Also cited in the crowdfunding repository (outside this corner). Full
+    text stored as extracted text only (the repository forbids committing PDFs); author e-mail addresses
+    were replaced by "[email removed]".'
+  notes_ru: 'Связь с исследованием: исследование опирается на идею, не называя источник; уровень в sources.json:
+    L3; вердикт в references/README.md: not checked (no full text). Работа также цитируется в репозитории
+    краудфандинга (вне этого уголка). Полный текст хранится только как извлечённый текст (репозиторий
+    запрещает коммитить PDF); адреса электронной почты авторов заменены на «[email removed]».'
+- id: holman2015
+  kind: article
+  title: 'Evidence of Experimental Bias in the Life Sciences: Why We Need Blind Data Recording'
+  authors:
+  - Holman, Luke
+  - Head, Megan L.
+  - Lanfear, Robert
+  - Jennions, Michael D.
+  year: 2015
+  venue: PLOS Biology
+  ids:
+    doi: 10.1371/journal.pbio.1002190
+    pmid: '26154287'
+    pmcid: PMC4496034
+    url: https://doi.org/10.1371/journal.pbio.1002190
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: CC-BY-4.0
+  file: knowledge/files/holman2015/paper.txt
+  sha256: b94c60f086084d739a16c3056500a026875fcacd23ff0d98f4786caf9737b545
+  cited_in:
+  - guide/EVIDENCE.md:32
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: implied; level in sources.json: L3; verdict in references/README.md:
+    matches. Also cited in the crowdfunding repository (outside this corner). Full text stored as extracted
+    text only (the repository forbids committing PDFs); author e-mail addresses were replaced by "[email
+    removed]".'
+  notes_ru: 'Связь с исследованием: исследование опирается на идею, не называя источник; уровень в sources.json:
+    L3; вердикт в references/README.md: matches. Работа также цитируется в репозитории краудфандинга (вне
+    этого уголка). Полный текст хранится только как извлечённый текст (репозиторий запрещает коммитить
+    PDF); адреса электронной почты авторов заменены на «[email removed]».'
+- id: nosek2018
+  kind: article
+  title: The preregistration revolution
+  authors:
+  - Nosek, Brian A.
+  - Ebersole, Charles R.
+  - DeHaven, Alexander C.
+  - Mellor, David T.
+  year: 2018
+  venue: Proceedings of the National Academy of Sciences
+  ids:
+    doi: 10.1073/pnas.1708274114
+    pmid: '29531091'
+    pmcid: PMC5856500
+    url: https://doi.org/10.1073/pnas.1708274114
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/EVIDENCE.md:31
+  - OSF_PREREGISTRATION.md:13
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: implied; level in sources.json: L3; verdict in references/README.md:
+    matches. Also cited in the crowdfunding repository (outside this corner).'
+  notes_ru: 'Связь с исследованием: исследование опирается на идею, не называя источник; уровень в sources.json:
+    L3; вердикт в references/README.md: matches. Работа также цитируется в репозитории краудфандинга (вне
+    этого уголка).'
+- id: simmons2011
+  kind: article
+  title: 'False-Positive Psychology: Undisclosed Flexibility in Data Collection and Analysis Allows Presenting
+    Anything as Significant'
+  authors:
+  - Simmons, Joseph P.
+  - Nelson, Leif D.
+  - Simonsohn, Uri
+  year: 2011
+  venue: Psychological Science
+  ids:
+    doi: 10.1177/0956797611417632
+    pmid: '22006061'
+    pmcid: null
+    url: https://doi.org/10.1177/0956797611417632
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: closed
+  license: unknown
+  file: null
+  sha256: null
+  cited_in: []
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: implied; level in sources.json: L3; verdict in references/README.md:
+    not checked (no full text). Also cited in the crowdfunding repository (outside this corner).'
+  notes_ru: 'Связь с исследованием: исследование опирается на идею, не называя источник; уровень в sources.json:
+    L3; вердикт в references/README.md: not checked (no full text). Работа также цитируется в репозитории
+    краудфандинга (вне этого уголка).'
+- id: maccoun2015
+  kind: article
+  title: 'Blind analysis: Hide results to seek the truth'
+  authors:
+  - MacCoun, Robert
+  - Perlmutter, Saul
+  year: 2015
+  venue: Nature
+  ids:
+    doi: 10.1038/526187a
+    pmid: '26450040'
+    pmcid: null
+    url: https://doi.org/10.1038/526187a
+  peer_review: unknown
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: closed
+  license: unknown
+  file: null
+  sha256: null
+  cited_in: []
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: implied; level in sources.json: L3; verdict in references/README.md:
+    not checked (no full text). Also cited in the crowdfunding repository (outside this corner).'
+  notes_ru: 'Связь с исследованием: исследование опирается на идею, не называя источник; уровень в sources.json:
+    L3; вердикт в references/README.md: not checked (no full text). Работа также цитируется в репозитории
+    краудфандинга (вне этого уголка).'
+- id: grundler1983
+  kind: article
+  title: Sharp Resonances in Yeast Growth Prove Nonthermal Sensitivity to Microwaves
+  authors:
+  - Grundler, W.
+  - Keilmann, F.
+  year: 1983
+  venue: Physical Review Letters
+  ids:
+    doi: 10.1103/physrevlett.51.1214
+    pmid: null
+    pmcid: null
+    url: https://doi.org/10.1103/physrevlett.51.1214
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: closed
+  license: unknown
+  file: null
+  sha256: null
+  cited_in: []
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: context_not_cited; level in sources.json: L2; verdict in references/README.md:
+    n/a (context, no ASRP claim).'
+  notes_ru: 'Связь с исследованием: фон по полям и дрожжам, исследование его не цитирует; уровень в sources.json:
+    L2; вердикт в references/README.md: n/a (context, no ASRP claim).'
+- id: gos1997
+  kind: article
+  title: Extremely high frequency electromagnetic fields at low power density do not affect the division
+    of exponential phase Saccharomyces cerevisiae cells
+  authors:
+  - Gos, Pascal
+  - Eicher, Bernhard
+  - Kohli, Jürg
+  - Heyer, Wolf-Dietrich
+  year: 1997
+  venue: Bioelectromagnetics
+  ids:
+    doi: 10.1002/(sici)1521-186x(1997)18:2<142::aid-bem7>3.0.co;2-2
+    pmid: '9084865'
+    pmcid: null
+    url: https://doi.org/10.1002/(sici)1521-186x(1997)18:2<142::aid-bem7>3.0.co;2-2
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: closed
+  license: unknown
+  file: null
+  sha256: null
+  cited_in: []
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: context_not_cited; level in sources.json: L3; verdict in references/README.md:
+    n/a (context, no ASRP claim).'
+  notes_ru: 'Связь с исследованием: фон по полям и дрожжам, исследование его не цитирует; уровень в sources.json:
+    L3; вердикт в references/README.md: n/a (context, no ASRP claim).'
+- id: mehedintu1997
+  kind: article
+  title: Proliferation response of yeast Saccharomyces cerevisiae on electromagnetic field parameters
+  authors:
+  - Mehedintu, Mihaela
+  - Berg, Hermann
+  year: 1997
+  venue: Bioelectrochemistry and Bioenergetics
+  ids:
+    doi: 10.1016/s0302-4598(96)05184-7
+    pmid: null
+    pmcid: null
+    url: https://doi.org/10.1016/s0302-4598(96)05184-7
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: closed
+  license: unknown
+  file: null
+  sha256: null
+  cited_in: []
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: context_not_cited; level in sources.json: L2; verdict in references/README.md:
+    n/a (context, no ASRP claim).'
+  notes_ru: 'Связь с исследованием: фон по полям и дрожжам, исследование его не цитирует; уровень в sources.json:
+    L2; вердикт в references/README.md: n/a (context, no ASRP claim).'
+- id: ruizgomez2004
+  kind: article
+  title: Static and 50 Hz magnetic fields of 0.35 and 2.45 mT have no effect on the growth of Saccharomyces
+    cerevisiae
+  authors:
+  - Ruiz-Gómez, M.J
+  - Prieto-Barcia, M.I
+  - Ristori-Bogajo, E
+  - Martı́nez-Morillo, M
+  year: 2004
+  venue: Bioelectrochemistry
+  ids:
+    doi: 10.1016/j.bioelechem.2004.04.003
+    pmid: '15296788'
+    pmcid: null
+    url: https://doi.org/10.1016/j.bioelechem.2004.04.003
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: closed
+  license: unknown
+  file: null
+  sha256: null
+  cited_in: []
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: context_not_cited; level in sources.json: L3; verdict in references/README.md:
+    n/a (context, no ASRP claim).'
+  notes_ru: 'Связь с исследованием: фон по полям и дрожжам, исследование его не цитирует; уровень в sources.json:
+    L3; вердикт в references/README.md: n/a (context, no ASRP claim).'
+- id: novak2007
+  kind: article
+  title: Effects of low-frequency magnetic fields on the viability of yeast Saccharomyces cerevisiae
+  authors:
+  - Novák, Jan
+  - Strašák, Ludĕk
+  - Fojt, Lukáš
+  - Slaninová, Iva
+  - Vetterl, Vladimír
+  year: 2007
+  venue: Bioelectrochemistry
+  ids:
+    doi: 10.1016/j.bioelechem.2006.03.029
+    pmid: '16713383'
+    pmcid: null
+    url: https://doi.org/10.1016/j.bioelechem.2006.03.029
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: closed
+  license: unknown
+  file: null
+  sha256: null
+  cited_in: []
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: context_not_cited; level in sources.json: L2; verdict in references/README.md:
+    n/a (context, no ASRP claim).'
+  notes_ru: 'Связь с исследованием: фон по полям и дрожжам, исследование его не цитирует; уровень в sources.json:
+    L2; вердикт в references/README.md: n/a (context, no ASRP claim).'
+- id: sladicekova2021
+  kind: article
+  title: Biological Effects of a Low-Frequency Electromagnetic Field on Yeast Cells of the Genus Saccharomyces
+    cerevisiae
+  authors:
+  - Sladicekova, K
+  - Bereta, M
+  - Misek, J
+  - Parizek, D
+  - Jakus, J
+  year: 2021
+  venue: Acta Medica Martiniana
+  ids:
+    doi: 10.2478/acm-2021-0006
+    pmid: null
+    pmcid: null
+    url: https://doi.org/10.2478/acm-2021-0006
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: CC-BY-NC-ND-4.0
+  file: knowledge/files/sladicekova2021/paper.txt
+  sha256: 1eb2356607c8820e66981117ccb7f6715e477f142835c5f2c08894f109d3776b
+  cited_in: []
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: context_not_cited; level in sources.json: L2; verdict in references/README.md:
+    n/a (context, no ASRP claim). Full text stored as extracted text only (the repository forbids committing
+    PDFs); author e-mail addresses were replaced by "[email removed]".'
+  notes_ru: 'Связь с исследованием: фон по полям и дрожжам, исследование его не цитирует; уровень в sources.json:
+    L2; вердикт в references/README.md: n/a (context, no ASRP claim). Полный текст хранится только как
+    извлечённый текст (репозиторий запрещает коммитить PDF); адреса электронной почты авторов заменены
+    на «[email removed]».'
+- id: kthiri2019
+  kind: article
+  title: 'Biochemical and biomolecular effects induced by a static magnetic field in Saccharomyces cerevisiae:
+    Evidence for oxidative stress'
+  authors:
+  - Kthiri, Ameni
+  - Hidouri, Slah
+  - Wiem, Tahri
+  - Jeridi, Roua
+  - Sheehan, David
+  - Landouls, Ahmed
+  year: 2019
+  venue: PLOS ONE
+  ids:
+    doi: 10.1371/journal.pone.0209843
+    pmid: '30608963'
+    pmcid: PMC6319737
+    url: https://doi.org/10.1371/journal.pone.0209843
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: CC-BY-4.0
+  file: knowledge/files/kthiri2019/paper.txt
+  sha256: d8a94f189e5488ebe3aec7ce405caeb84f41fcb62a88835621ee162e6ae42b37
+  cited_in: []
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: context_not_cited; level in sources.json: L2; verdict in references/README.md:
+    n/a (context, no ASRP claim). Full text stored as extracted text only (the repository forbids committing
+    PDFs); author e-mail addresses were replaced by "[email removed]".'
+  notes_ru: 'Связь с исследованием: фон по полям и дрожжам, исследование его не цитирует; уровень в sources.json:
+    L2; вердикт в references/README.md: n/a (context, no ASRP claim). Полный текст хранится только как
+    извлечённый текст (репозиторий запрещает коммитить PDF); адреса электронной почты авторов заменены
+    на «[email removed]».'
+- id: wernerwashburne1993
+  kind: article
+  title: Stationary phase in the yeast Saccharomyces cerevisiae
+  authors:
+  - Werner-Washburne, M
+  - Braun, E
+  - Johnston, G C
+  - Singer, R A
+  year: 1993
+  venue: Microbiological Reviews
+  ids:
+    doi: 10.1128/mr.57.2.383-401.1993
+    pmid: '8393130'
+    pmcid: PMC372915
+    url: https://doi.org/10.1128/mr.57.2.383-401.1993
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in: []
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: implied; level in sources.json: L3; verdict in references/README.md:
+    not checked (no full text). Also cited in the crowdfunding repository (outside this corner).'
+  notes_ru: 'Связь с исследованием: исследование опирается на идею, не называя источник; уровень в sources.json:
+    L3; вердикт в references/README.md: not checked (no full text). Работа также цитируется в репозитории
+    краудфандинга (вне этого уголка).'
+- id: gray2004
+  kind: article
+  title: '"Sleeping Beauty": Quiescence in Saccharomyces cerevisiae'
+  authors:
+  - Gray, Joseph V.
+  - Petsko, Gregory A.
+  - Johnston, Gerald C.
+  - Ringe, Dagmar
+  - Singer, Richard A.
+  - Werner-Washburne, Margaret
+  year: 2004
+  venue: Microbiology and Molecular Biology Reviews
+  ids:
+    doi: 10.1128/mmbr.68.2.187-206.2004
+    pmid: '15187181'
+    pmcid: PMC419917
+    url: https://doi.org/10.1128/mmbr.68.2.187-206.2004
+  peer_review: 'yes'
+  publisher_affiliation: independent
+  retracted: 'no'
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in: []
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: implied; level in sources.json: L3; verdict in references/README.md:
+    not checked (no full text). Also cited in the crowdfunding repository (outside this corner).'
+  notes_ru: 'Связь с исследованием: исследование опирается на идею, не называя источник; уровень в sources.json:
+    L3; вердикт в references/README.md: not checked (no full text). Работа также цитируется в репозитории
+    краудфандинга (вне этого уголка).'
+- id: asrp2026chrono-osf
+  kind: own-publication
+  title: 'Chrono-Regulatory and Biochronal Therapeutics: A Framework for Temporal Regulation in Human
+    Physiology'
+  authors:
+  - ASRP (7 creators listed in the DataCite record; not copied here)
+  year: 2026
+  venue: OSF Registries (OSF Preregistration), registered 2026-01-25; project osf.io/8q42f
+  ids:
+    doi: 10.17605/OSF.IO/GWA9E
+    pmid: null
+    pmcid: null
+    url: https://doi.org/10.17605/OSF.IO/GWA9E
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: open
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - reports/2026-06-09_density-analysis/report_en.md:19
+  - guide/DESIGN.md:46
+  - reports/experiment_protocol_en.md:24
+  - README.md:245
+  - OSF_PREREGISTRATION.md:142
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: cited_explicitly; level in sources.json: L1; verdict in references/README.md:
+    misreported.'
+  notes_ru: 'Связь с исследованием: исследование называет работу прямо; уровень в sources.json: L1; вердикт
+    в references/README.md: misreported.'
+- id: asrp2026yeast-osf
+  kind: own-publication
+  title: 'ASRP Hyperbolic Field Saccharomyces cerevisiae Study: OSF registration osf.io/vxkum'
+  authors:
+  - ASRP
+  year: 2026
+  venue: 'OSF (stated in the study README: registered 2026-04-04, accepted 2026-04-07)'
+  ids:
+    doi: null
+    pmid: null
+    pmcid: null
+    url: https://osf.io/vxkum
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - OSF_PREREGISTRATION.md:13
+  - guide/EVIDENCE.md:38
+  - reports/experiment_protocol_en.md:112
+  - guide/DESIGN.md:18
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: cited_explicitly; level in sources.json: L1; verdict in references/README.md:
+    not checked (no full text). The registration is not publicly readable from outside (references/sources.json);
+    the study repository carries its text in OSF_PREREGISTRATION.md.'
+  notes_ru: 'Связь с исследованием: исследование называет работу прямо; уровень в sources.json: L1; вердикт
+    в references/README.md: not checked (no full text). Регистрация недоступна для чтения снаружи (references/sources.json);
+    текст регистрации лежит в репозитории исследования, файл OSF_PREREGISTRATION.md.'
+- id: asrp2025kzpatent
+  kind: patent-application
+  title: Fractal Biomedical Hyperbolic Field System (patent application KZ 2025/1095.1, as named by the
+    study)
+  authors:
+  - NOT FOUND (applicants are not named in the study repository)
+  year: 2025
+  venue: 'Kazakhstan patent application; status as written in the study: substantive examination'
+  ids:
+    doi: null
+    pmid: null
+    pmcid: null
+    url: null
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: unknown
+  access: unknown
+  license: unknown
+  file: null
+  sha256: null
+  cited_in:
+  - guide/ECOSYSTEM.md:54
+  - guide/EVIDENCE.md:37
+  - reports/2026-06-09_density-analysis/report_en.md:283
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Relation to the study: cited_explicitly; level in sources.json: L1; verdict in references/README.md:
+    not checked (no full text). Patent application: an IP claim, not validation of the field effect (README.md).
+    Listed for owner review.'
+  notes_ru: 'Связь с исследованием: исследование называет работу прямо; уровень в sources.json: L1; вердикт
+    в references/README.md: not checked (no full text). Патентная заявка — это заявка на IP, а не подтверждение
+    эффекта поля (README.md). Включено в список для владельца.'
+- id: own-density-report
+  kind: own-publication
+  title: 'Yeast Cell-Density Response to Hyperbolic-Field Exposure: Triangulated Image Analysis (report
+    v2, 2026-06-09)'
+  authors: []
+  year: 2026
+  venue: null
+  ids:
+    doi: null
+    url: reports/2026-06-09_density-analysis/report_en.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: CC-BY-NC-ND-4.0
+  file: null
+  sha256: null
+  cited_in:
+  - README.md:45
+  - guide/RESULTS.md
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'The study''s own analysis report: CV cell count, occupancy and blind LLM scoring on 990 microscopy
+    fields, 3 cycles. Source of the headline density signal. Russian twin: report_ru.md.'
+  notes_ru: 'Собственный аналитический отчёт исследования: подсчёт клеток (CV), заполненность и слепая
+    оценка LLM на 990 полях микроскопии, 3 цикла. Источник главного сигнала по плотности. Русская версия:
+    report_ru.md.'
+- id: own-experiment-protocol
+  kind: own-publication
+  title: Experiment protocol (English/Russian), as kept in the study repository
+  authors: []
+  year: 2026
+  venue: null
+  ids:
+    doi: null
+    url: reports/experiment_protocol_en.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: CC-BY-NC-ND-4.0
+  file: null
+  sha256: null
+  cited_in:
+  - guide/EVIDENCE.md:34
+  - guide/EVIDENCE.md:35
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'Protocol of the cycles: media, replicates, failed sample, staining plan. Russian twin: experiment_protocol_ru.md.'
+  notes_ru: 'Протокол циклов: среды, повторы, неудавшийся образец, план окрашивания. Русская версия: experiment_protocol_ru.md.'
+- id: own-osf-preregistration-file
+  kind: own-publication
+  title: 'OSF_PREREGISTRATION.md: preregistration text kept in the repository (first committed 2026-06-10,
+    per guide/EVIDENCE.md)'
+  authors: []
+  year: 2026
+  venue: null
+  ids:
+    doi: null
+    url: OSF_PREREGISTRATION.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: CC-BY-NC-ND-4.0
+  file: null
+  sha256: null
+  cited_in:
+  - guide/EVIDENCE.md:31
+  - guide/EVIDENCE.md:38
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: 'In-repository copy of the registration text: 11 hypotheses, design, analysis plan. The study
+    itself notes it was committed after the data, so it is not a pre-data registration by itself (guide/EVIDENCE.md).
+    Related record: asrp2026yeast-osf.'
+  notes_ru: 'Копия текста регистрации в репозитории: 11 гипотез, дизайн, план анализа. Исследование само
+    отмечает, что файл добавлен после получения данных, поэтому сам по себе он не является регистрацией
+    до данных (guide/EVIDENCE.md). Связанная запись: asrp2026yeast-osf.'
+- id: own-study-guide
+  kind: own-publication
+  title: Study guide pages (guide/*.md) and README of the repository, status preliminary
+  authors: []
+  year: 2026
+  venue: null
+  ids:
+    doi: null
+    url: guide/README.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: CC-BY-NC-ND-4.0
+  file: null
+  sha256: null
+  cited_in:
+  - README.md
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: Guide pages STUDY, DESIGN, DATA, RESULTS, EVIDENCE, OPEN, ECOSYSTEM, ETHICS, GLOSSARY, FIGURES,
+    NAVIGATION and the two READMEs. They state the thesis and the claimed-versus-shown ledger.
+  notes_ru: Страницы руководства STUDY, DESIGN, DATA, RESULTS, EVIDENCE, OPEN, ECOSYSTEM, ETHICS, GLOSSARY,
+    FIGURES, NAVIGATION и два README. Они излагают тезис и реестр заявленного и показанного.
+- id: own-archive-readme-2026-11-19
+  kind: own-publication
+  title: Archived earlier README (pre-showcase), 2026-11-19
+  authors: []
+  year: 2026
+  venue: null
+  ids:
+    doi: null
+    url: archive/README_2026-11-19_pre-showcase.md
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: CC-BY-NC-ND-4.0
+  file: null
+  sha256: null
+  cited_in:
+  - guide/EVIDENCE.md:23
+  - guide/EVIDENCE.md:37
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: Earlier README with the registered programme, patent application number and claims of "reproducible
+    directional effect" that the study later corrected.
+  notes_ru: Прежний README с зарегистрированной программой, номером патентной заявки и утверждением о
+    «воспроизводимом направленном эффекте», которое исследование позднее скорректировало.
+- id: own-microscopy-batch-2026-04
+  kind: internal-experiment
+  title: 'Microscopy batch: 990 yeast fields, 3 experiment cycles, control CH0 and channels CH17/CH19/CH21
+    (photos dated 2026-04-19 to 2026-04-22)'
+  authors: []
+  year: 2026
+  venue: null
+  ids:
+    doi: null
+    url: data/photos
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: CC-BY-NC-ND-4.0
+  file: null
+  sha256: null
+  cited_in:
+  - guide/DATA.md
+  - README.md:44
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: The raw image set (972 HEIC, 18 PNG) and the journal mapping that links each photo to channel,
+    medium, replicate and magnification. Binary data are not read by this run; the claims about it come
+    from the study's own text.
+  notes_ru: Исходный набор изображений (972 HEIC, 18 PNG) и таблица соответствия журнала, связывающая
+    каждое фото с каналом, средой, повтором и увеличением. Этот прогон не читает бинарные данные; утверждения
+    о них берутся из текста самого исследования.
+- id: own-cv-analysis-results
+  kind: internal-experiment
+  title: 'CV analysis outputs: Cellpose cyto2 counts at 100x and texture-occupancy for all fields'
+  authors: []
+  year: 2026
+  venue: null
+  ids:
+    doi: null
+    url: results/cv_analysis
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: CC-BY-NC-ND-4.0
+  file: null
+  sha256: null
+  cited_in:
+  - README.md:162
+  - guide/DATA.md
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: CSV/JSON tables (white_counts*, occupancy_full*) produced with scripts/cv_analysis.
+  notes_ru: Таблицы CSV/JSON (white_counts*, occupancy_full*), полученные скриптами scripts/cv_analysis.
+- id: own-llm-blind-scoring-results
+  kind: internal-experiment
+  title: Blind LLM vision scoring outputs (920 fields) with the blinding key
+  authors: []
+  year: 2026
+  venue: null
+  ids:
+    doi: null
+    url: results/llm_blind
+  peer_review: 'no'
+  publisher_affiliation: asrp-affiliated
+  retracted: 'no'
+  access: open
+  license: CC-BY-NC-ND-4.0
+  file: null
+  sha256: null
+  cited_in:
+  - README.md:184
+  - guide/EVIDENCE.md:29
+  as_of: '2026-12-07'
+  checked: '2026-12-07'
+  origin: agent:2026-12-07:run-hyperbolic-saccharomyces-0001
+  notes_en: Per-field density estimates from a single-image blind pass (results/llm_blind, results/llm_full),
+    made with scripts/llm_analysis. Blinding applies at scoring only; the channel comes from a handwritten
+    journal (guide/EVIDENCE.md).
+  notes_ru: Оценки плотности по полям из слепого прохода по одному изображению (results/llm_blind, results/llm_full),
+    сделанные скриптами scripts/llm_analysis. Ослепление действует только при оценке; канал берётся из
+    рукописного журнала (guide/EVIDENCE.md).
