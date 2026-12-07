@@ -51,11 +51,11 @@ outputs:
 counts:
   findings: 31
 notes: 'Adversarial pass on 31 contested findings (12 p1-thesis-readme, 19 p2-density-results). Result:
-  31 semantic pass after edits, 0 fail. Reworded 9 claims (numbers-reproduce-report, first-batch-no-viability-stain,
+  31 semantic pass after edits, 0 fail. Reworded 8 claims (numbers-reproduce-report, first-batch-no-viability-stain,
   cycle1-robust, cycle1-protocol, llm-order, methods-not-independent, order-all-methods, ch19-kinetic-untestable;
-  scope of journal-mapping-coverage). Added 7 evidence items (OSF primary outcome = density; archived
+  scope of journal-mapping-coverage). Added 6 evidence items (OSF primary outcome = density; archived
   README line 402; report lines 89, 165, 184, 205). Rewrote generic or off-target falsifiable_by/alternatives
-  on 11 findings. Fixed type on 2 (fermentation-viability-untested null-result->observation; confirmation-needs-5
+  on 13 findings. Fixed type on 2 (fermentation-viability-untested null-result->observation; confirmation-needs-5
   prediction->method) and record_status open->stated on 1. Recomputed from repo data: facts.py counts
   and ranks; cycle-1 P(CH21>CH0) 0.812/0.832/0.819; area reductions per cycle; per-cycle LLM medians show
   the cycle-1 reversal also in the LLM score. No record_status raised; evidence_level unchanged (count-order
