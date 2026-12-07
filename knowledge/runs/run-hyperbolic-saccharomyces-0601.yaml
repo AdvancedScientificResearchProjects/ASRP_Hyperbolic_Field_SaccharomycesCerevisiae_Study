@@ -1,0 +1,54 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-saccharomyces-0601
+date: '2026-12-07'
+corner: hyperbolic-saccharomyces
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.0-strict
+inputs:
+- path: knowledge/findings.yaml
+  sha256: 552d1f6e84da5e58b2de56ed43655faa2ee9d3968f70ff02f12986d07a7c4b46
+- path: knowledge/argument.yaml
+  sha256: 815ae33ceed59f50e777f365996442dbb59142866406e6e9b7f3f5abe6221536
+outputs:
+- path: knowledge/findings.yaml
+  sha256: 896e8db04c4175620664b625d0a1100486aac086cee191f4e4fe3582515dfd1e
+counts:
+  findings_total: 232
+  checked: 55
+  core: 46
+  core_fail: 2
+  sample: 9
+  sample_fail: 2
+  checker_errors: 0
+  k8_rewritten: 4
+  locators_fixed: 0
+  source_ids_fixed: 6
+  record_status_proven_set: 12
+  sample_error_rate: 0.222
+  core_error_rate: 0.043
+  noncore_population: 186
+notes: 'Strict default-reject re-verification. CORE = 46 findings (all rest under premises with critical:
+  true; no finding is E2+ by evidence_level except 3 E2 count findings that are also critical, none has
+  external != no). SAMPLE = every 20th of the 186 remaining ids in sorted order (9 findings). The sample
+  error rate of 2/9 (22 %, very wide interval at n = 9) estimates the error rate of the other 186 non-core
+  findings; treat the non-core pool as not yet trustworthy. Quotes were matched in context at the locator
+  for every evidence item; two items found their quote only via notes files written by agents (references/notes/*.md)
+  and stay record_status stated. record_status proven set only where every quote sits in the source own
+  stored text. No p. N locators exist in this corner. Six findings cited README.md under source own-density-report;
+  changed to own-study-guide. One evidence relation (OSF file on the registered programme) changed from
+  qualifies to undermines. K8 fields rewritten for the 4 core findings that shared generic alternatives
+  or assumptions. FAILED (semantic: fail, record_status open, evidence_level at most E1, external no):
+  f-p2-density-results-order-all-methods [core]: scope_en says cycle 1 reverses the order on the LLM score;
+  the report documents the cycle-1 reversal on occupancy only (report_en.md:113) and gives no per-cycle
+  LLM table, so the scope asserts something no quote shows | f-p5-notes-pseudorep-study-pilot-not-blind
+  [core]: evidence is an agent-written reference note (references/notes/holman2015.md) that quotes a different
+  repository (crowdfunding); the quoted sentence is not in the cited source text and the claim cannot
+  be checked in this corner | f-p3-design-prereg-prereg-ch19-prediction [sample]: claim calls the CH19
+  prediction preregistered; the corner own guide says the OSF file was first committed after the data
+  and the registration DOI is TBD (guide/EVIDENCE.md:31 disputed), so the quote shows a prediction written
+  in a file, not a preregistration made before the data | f-p4-archive-fieldlit-ch17-no-a-priori-prediction
+  [sample]: claim says no CH17 prediction was made, but the same README (line 127) says "the count increase
+  belongs to CH17"; the finding own undermines-evidence and scope admit the conflict, so the quotes do
+  not clearly support the claim as worded'

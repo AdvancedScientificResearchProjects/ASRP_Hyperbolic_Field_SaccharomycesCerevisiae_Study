@@ -197,10 +197,12 @@ findings:
     p: null
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Quote read in context; it supports the claim as worded.'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -265,11 +267,13 @@ findings:
     p: null
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Quotes support the claim. Old falsifiable_by tested the effect, not this
       statement; rewritten to target the statement.'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -339,11 +343,13 @@ findings:
   - Метаданные внутри файлов (время, устройство) могли бы назначить каналы независимо от журнала.
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Quote read in context; it supports the claim as worded. 81 mapping rows
       confirmed (82 lines incl. header).'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -396,12 +402,14 @@ findings:
     p: null
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Narrowed ''page numbers'' to the numbers the sentence covers. Adversary
       re-ran python3 -I tools/facts.py: n 82/112/110/94 and means 112/205/118/88 match report_en.md section
       4.1. Evidence 1 source corrected to own-study-guide (README text).'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -458,11 +466,13 @@ findings:
     p: null
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Supported. Evidence source corrected to own-study-guide (guide/STUDY.md
       text). mapping/white_counts recomputation confirms only cycles 1-3 of one batch.'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -503,7 +513,7 @@ findings:
   - source: own-osf-preregistration-file
     locator: OSF_PREREGISTRATION.md:63
     quote: '| **Primary Outcomes / Основные Исходы** | Cell density (count per field, occupancy) at 100×'
-    relation: qualifies
+    relation: undermines
   independence:
     independent_sources: 0
     shared_authors: 'yes'
@@ -516,11 +526,13 @@ findings:
     p: null
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Supported as a statement of the study. Added qualifying evidence: OSF_PREREGISTRATION.md:63
       names cell density as the primary outcome, which conflicts with the guide''s description.'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -587,11 +599,13 @@ findings:
     p: null
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): ''OD600 calibration'' is not in the source; reworded to ''OD600 measurements''
       (reports/experiment_protocol_en.md:81).'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -649,11 +663,13 @@ findings:
     p: null
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Supported. Retyped null-result -> observation: the items were not tested,
       so there is no null result.'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -702,10 +718,12 @@ findings:
     p: null
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Quote read in context; it supports the claim as worded.'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -760,10 +778,12 @@ findings:
     p: null
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Quote read in context; it supports the claim as worded.'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -1123,12 +1143,14 @@ findings:
     p: null
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Supported. Added the archived README line itself (402) that the study
       cites. Note: report_en.md:165 also calls the signal ''real, reproducible directional'', so the inconsistency
       exists inside the report too.'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -1192,7 +1214,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0201
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1391,11 +1413,13 @@ findings:
     и приготовлении, опровергнет утверждение.
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Supported. Context: OSF_PREREGISTRATION.md lists ''Neutral filenames at
       capture'' as blinding; that is still scorer-side, not experimenter blinding.'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -1941,7 +1965,7 @@ findings:
     locator: reports/2026-06-09_density-analysis/report_en.md:78
     quote: '| CH0 (control) | 82 | 112 | 107 | — |'
     relation: supports
-  - source: own-density-report
+  - source: own-study-guide
     locator: README.md:206
     quote: +83% cell count, ≈1.6–1.8× control, densest in every method (cycles 2–3, 100×)
     relation: supports
@@ -1955,26 +1979,33 @@ findings:
     ci: null
     n: 112 vs 82 fields
     p: null
-  falsifiable_by_en: A repeat with a single imaging protocol, a scale bar and at least 5 cycles in which
-    CH17 fields do not exceed control by count would refute it.
-  falsifiable_by_ru: Повтор с единым протоколом съёмки, масштабной линейкой и не менее 5 циклами, где
-    поля CH17 не превышают контроль по счёту, опроверг бы вывод.
+  falsifiable_by_en: A recount of the same 100x fields of cycles 2 and 3 with a second segmentation model
+    (not cyto2), or by hand on a random subsample of CH17 and control fields, that gives a CH17 mean not
+    above the control mean of 112 would refute the +83 % figure.
+  falsifiable_by_ru: Пересчёт тех же полей 100x циклов 2 и 3 другой моделью сегментации (не cyto2) или
+    вручную на случайной подвыборке полей CH17 и контроля, при котором среднее CH17 не выше контрольных
+    112, опроверг бы цифру +83 %.
   alternatives_en:
-  - Per-channel imaging differences (focus, dilution, session) produce the count difference, not the field
-  - Different plating or inoculum density per channel
+  - CH17 fields were photographed with other focus, dilution or lighting than control, so cyto2 returns
+    more objects without more cells; the study does not exclude this shared imaging confound.
+  - CH17 samples started from a higher inoculum density than control in cycles 2 and 3; the journal records
+    channel and medium, not inoculum.
   alternatives_ru:
-  - Различия в съёмке по каналам (фокус, разведение, сессия) дают разницу в счёте, а не поле
-  - Разная плотность посева или инокулята по каналам
+  - Поля CH17 сняты с другим фокусом, разведением или освещением, чем контроль, поэтому cyto2 находит
+    больше объектов без большего числа клеток; исследование не исключает этот общий конфаунд съёмки.
+  - Образцы CH17 в циклах 2 и 3 стартовали с более высокой плотности инокулята, чем контроль; журнал фиксирует
+    канал и среду, а не инокулят.
   assumptions_en:
-  - The journal mapping assigns photos to channels correctly (99.5 % coverage)
-  - cyto2 undercount is the same in every channel
+  - The journal mapping puts each 100x photo into the correct channel and cycle (99.5 % coverage).
+  - The cyto2 undercount (about 40 % in dense fields) is systematic and does not reverse the CH17-versus-control
+    order.
   assumptions_ru:
-  - Журнал-карта верно сопоставляет фото каналам (покрытие 99,5 %)
-  - Недосчёт cyto2 одинаков во всех каналах
+  - Журнал-карта относит каждое фото 100x к верным каналу и циклу (покрытие 99,5 %).
+  - Недосчёт cyto2 (около 40 % в плотных полях) систематичен и не меняет порядок CH17 и контроля.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0202
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2012,7 +2043,7 @@ findings:
     locator: reports/2026-06-09_density-analysis/report_en.md:78
     quote: '| CH0 (control) | 82 | 112 | 107 | — |'
     relation: supports
-  - source: own-density-report
+  - source: own-study-guide
     locator: README.md:207
     quote: −21% cell count, below control, sparsest in every method
     relation: supports
@@ -2026,26 +2057,34 @@ findings:
     ci: null
     n: 94 vs 82 fields
     p: null
-  falsifiable_by_en: A repeat with at least 5 cycles under one imaging protocol in which CH21 fields are
-    not below control by count would refute it.
-  falsifiable_by_ru: Повтор не менее чем с 5 циклами при едином протоколе съёмки, где поля CH21 не ниже
-    контроля по счёту, опроверг бы вывод.
+  falsifiable_by_en: A recount of the CH21 and control 100x fields of cycles 2 and 3, by hand or with
+    a second segmentation model, that gives a CH21 mean at or above the control mean of 112 would refute
+    the -21 % figure; so would a further cycle under the same protocol in which CH21 is not below control.
+  falsifiable_by_ru: Пересчёт полей 100x CH21 и контроля в циклах 2 и 3 вручную или другой моделью сегментации,
+    при котором среднее CH21 не ниже контрольных 112, опроверг бы цифру -21 %; так же и ещё один цикл
+    по тому же протоколу, где CH21 не ниже контроля.
   alternatives_en:
-  - Per-channel imaging differences (focus, dilution, session) produce the count difference, not the field
-  - Different plating or inoculum density per channel
+  - CH21 fields are sparser because of the imaging (a thinner part of the smear, focus drift), not because
+    fewer cells grew; the study cannot exclude this.
+  - Fewer cells per CH21 field come from a smaller or more diluted drop on the slide, not from slower
+    division.
   alternatives_ru:
-  - Различия в съёмке по каналам (фокус, разведение, сессия) дают разницу в счёте, а не поле
-  - Разная плотность посева или инокулята по каналам
+  - Поля CH21 реже из-за съёмки (более тонкий участок мазка, уход фокуса), а не потому, что выросло меньше
+    клеток; исследование этого не исключает.
+  - Меньше клеток в поле CH21 из-за меньшей или более разведённой капли на стекле, а не из-за более медленного
+    деления.
   assumptions_en:
-  - The journal mapping is correct
-  - The count is valid in dense and sparse fields alike
+  - The 94 CH21 fields are assigned to CH21 correctly by the journal mapping.
+  - cyto2 loses cells mostly in dense fields (about 40 %), so the lower CH21 count is not produced by
+    that loss alone.
   assumptions_ru:
-  - Журнал-карта верна
-  - Счёт одинаково валиден в плотных и редких полях
+  - Журнал-карта верно относит 94 поля к CH21.
+  - cyto2 теряет клетки в основном в плотных полях (около 40 %), поэтому меньший счёт CH21 не создаётся
+    одной этой потерей.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0202
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2083,11 +2122,11 @@ findings:
     locator: reports/2026-06-09_density-analysis/report_en.md:78
     quote: '| CH0 (control) | 82 | 112 | 107 | — |'
     relation: supports
-  - source: own-density-report
+  - source: own-study-guide
     locator: README.md:208
     quote: ≈ control by count (EXPECTED, not a null)
     relation: supports
-  - source: own-density-report
+  - source: own-study-guide
     locator: README.md:184
     quote: CH19 matches control by count.
     relation: supports
@@ -2118,7 +2157,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0202
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2140,7 +2179,7 @@ findings:
     are pseudoreplicates within a cycle
   scope_ru: Число клеток в поле 100x (cyto2), только циклы 2 и 3; около 400 полей; масштабной линейки
     нет; поля внутри цикла - псевдореплики
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -2173,12 +2212,14 @@ findings:
   - Порядок сохраняется при недосчёте около 40% в плотных полях.
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Supported. Adversary re-ran python3 -I tools/facts.py: means 112/205/118/88;
       CH17 first and CH21 last in cycle 2 (226 vs 95, 64) and cycle 3 (191 vs 128, 109). E2 kept for the
       arithmetic only; imaging confounds not excluded.'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -2249,7 +2290,7 @@ findings:
   polarity: positive
   scope_en: Two cycles only; the cycle is the replicate unit
   scope_ru: Только два цикла; цикл - единица репликации
-  record_status: stated
+  record_status: proven
   evidence_level: E2
   design: observational
   evidence:
@@ -2270,24 +2311,34 @@ findings:
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: A third cycle with 100x counts under the same protocol that breaks the rank order
-    would show it does not hold.
-  falsifiable_by_ru: Третий цикл со счётом при 100x по тому же протоколу, нарушающий порядок рангов, показал
-    бы, что он не держится.
+  falsifiable_by_en: A fourth cycle with 100x counts for all four channels in which CH17 is not first
+    or CH21 not last, or a recount of cycles 2 and 3 that changes either rank, would refute the stated
+    per-cycle ranking as a stable pattern.
+  falsifiable_by_ru: Четвёртый цикл со счётом 100x по всем четырём каналам, где CH17 не первый или CH21
+    не последний, либо пересчёт циклов 2 и 3, меняющий любое из мест, опроверг бы заявленное поциклово
+    ранжирование как устойчивую картину.
   alternatives_en:
-  - With 2 cycles and 4 channels, the same ranking by chance is not unlikely
-  - Per-channel imaging differences (focus, dilution, session) produce the count difference, not the field
+  - Under random order, first place for CH17 and last for CH21 in both cycles has probability about 1/144,
+    but the two cycles share one operator and imaging routine, so they are not independent draws and a
+    shared imaging pattern could explain the match.
+  - In cycle 2 control (95) and CH19 (94) are almost equal, so only the extremes (226 and 64) carry information;
+    slide preparation in those two channels alone could produce them.
   alternatives_ru:
-  - При 2 циклах и 4 каналах такое же ранжирование случайно не маловероятно
-  - Различия в съёмке по каналам (фокус, разведение, сессия) дают разницу в счёте, а не поле
+  - При случайном порядке первое место CH17 и последнее CH21 в обоих циклах имеют вероятность около 1/144,
+    но циклы делит один оператор и один порядок съёмки, они не независимые выборки, и общая картина съёмки
+    может объяснить совпадение.
+  - В цикле 2 контроль (95) и CH19 (94) почти равны, значит информативны только крайние значения (226
+    и 64); их могла дать одна лишь подготовка стёкол в этих двух каналах.
   assumptions_en:
-  - Cycle is the replicate unit
+  - The cycle, not the field, is the replicate unit, so two rank orders are two observations.
+  - The cycle labels 2 and 3 in the journal mapping are correct for every counted field.
   assumptions_ru:
-  - Цикл - единица репликации
+  - Единица репликации - цикл, а не поле, поэтому два порядка рангов - это два наблюдения.
+  - Метки циклов 2 и 3 в журнале-карте верны для каждого посчитанного поля.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0202
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2348,12 +2399,14 @@ findings:
   - Цикл 1 нельзя использовать для подсчётов.
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Supported. Adversary join of white_counts.csv to the mapping: 177 fields
       cycle 2, 221 cycle 3, 0 cycle 1; set-1 mapping rows have no zone (no magnification). Falsifiable_by
       rewritten to target this statement.'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -2379,11 +2432,11 @@ findings:
     locator: guide/RESULTS.md:49
     quote: This is a sign flip in the data, not an outlier.
     relation: supports
-  - source: own-density-report
+  - source: own-study-guide
     locator: README.md:187
     quote: 'Right: cycle 1 occupancy, control 0.141, CH17 0.189, CH19 0.134, CH21 0.246, the reverse order'
     relation: supports
-  - source: own-density-report
+  - source: own-study-guide
     locator: README.md:184
     quote: cycle 1 reverses the order, the cell counts rest on two cycles, and the p-values are descriptive.
     relation: supports
@@ -2415,7 +2468,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0202
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2432,7 +2485,7 @@ findings:
   polarity: negative
   scope_en: Within cycle 1; CV metrics share the same pixels
   scope_ru: Внутри цикла 1; CV-метрики используют одни и те же пиксели
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -2462,12 +2515,14 @@ findings:
   - Вероятности по полям считают поля независимыми, а это не так
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Supported. Adversary recomputed from occupancy_full.csv + mapping (24
       CH0 vs 48 CH21 fields): P = 0.812 texture_occupancy, 0.832 texture_energy, 0.819 edge_density. Script
       not in repo, so E1 kept. The blind LLM also ranks CH21 highest in cycle 1 (median 100 vs 62).'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -2483,7 +2538,7 @@ findings:
   polarity: negative
   scope_en: null
   scope_ru: null
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: n/a
   evidence:
@@ -2519,12 +2574,14 @@ findings:
   - В цикле 1 всего 24 поля контроля.
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): ''Different protocol'' is the report''s inference, not a protocol record;
       reworded as the report''s statement. Confirmed in data: set-1 mapping rows carry no zone, and 24
       CH0 fields in cycle 1.'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -2538,7 +2595,7 @@ findings:
   polarity: negative
   scope_en: Three cycles, one imaging protocol change
   scope_ru: Три цикла, смена протокола съёмки
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -2555,24 +2612,36 @@ findings:
     shared_authors: 'yes'
     asrp_affiliated: 'yes'
     circular: 'no'
-  falsifiable_by_en: A pre-agreed single-protocol repeat of at least 5 cycles giving a consistent order
-    would settle which pattern holds.
-  falsifiable_by_ru: Повтор не менее чем из 5 циклов по единому заранее согласованному протоколу с единым
-    порядком показал бы, какая картина верна.
+  falsifiable_by_en: 'A repeat of at least 5 cycles under one imaging protocol with the analysis fixed
+    beforehand: CH17 above and CH21 below control in all cycles would show cycle 1 was a protocol artefact;
+    a reversal again in some cycles would show the 2-of-3 pattern was chance.'
+  falsifiable_by_ru: 'Повтор не менее чем в 5 циклах по одному протоколу съёмки с заранее зафиксированным
+    анализом: CH17 выше, а CH21 ниже контроля во всех циклах покажет, что цикл 1 был артефактом протокола;
+    повторный разворот в части циклов покажет, что картина 2 из 3 была случайной.'
   alternatives_en:
-  - The effect is real and cycle 1 is a protocol artefact
-  - The effect is not real and cycles 2-3 agree by chance
+  - Cycle 1 reverses the order only because of its different imaging protocol (no magnification split,
+    24 control fields, absolute occupancy about 0.14 against about 0.45), and the CH17 and CH21 effects
+    are real.
+  - The channels have no stable effect on density; cycles 2 and 3 agree by chance and cycle 1 shows the
+    true scatter.
   alternatives_ru:
-  - Эффект реален, а цикл 1 - артефакт протокола
-  - Эффекта нет, а циклы 2-3 совпали случайно
+  - Цикл 1 обращает порядок лишь из-за иного протокола съёмки (нет разделения по увеличению, 24 контрольных
+    поля, абсолютная занятость около 0,14 против около 0,45), а эффекты CH17 и CH21 реальны.
+  - У каналов нет устойчивого эффекта на плотность; циклы 2 и 3 совпали случайно, а цикл 1 показывает
+    истинный разброс.
   assumptions_en:
-  - Cycle is the replicate unit
+  - The direction of the channel order on occupancy, the only metric present in all three cycles, is a
+    fair basis for counting a cycle as agreeing or contradicting.
+  - The three cycles are separate irradiation events with freshly prepared samples, so each is one observation
+    of direction.
   assumptions_ru:
-  - Цикл - единица репликации
+  - Направление порядка каналов по занятости, единственной метрике во всех трёх циклах, - честная основа,
+    чтобы считать цикл согласным или противоречащим.
+  - Три цикла - отдельные события облучения со свежими образцами, поэтому каждый - одно наблюдение направления.
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0202
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2655,7 +2724,7 @@ findings:
   - Нейтральные имена файлов скрыли условие от LLM
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): ''Independently of the CV pipeline'' was too strong (same photographs);
@@ -2663,6 +2732,8 @@ findings:
       per cycle, LLM medians put CH17 first and CH21 last in cycles 2 and 3, but CH21 first in cycle 1
       (100 vs control 62), so the LLM repeats the cycle-1 reversal. README/guide quotes re-attributed
       to own-study-guide.'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -2676,7 +2747,7 @@ findings:
   polarity: positive
   scope_en: Per-field, 100x; fields are pseudoreplicates
   scope_ru: По полям, 100x; поля - псевдоповторы
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -2720,11 +2791,13 @@ findings:
   - ρ Спирмена по пулу полей читается как согласие методов, а не как репликация
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Supported by the report table. Rho is pooled over channels and fields,
       so it shows method agreement, not a channel effect.'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -2738,7 +2811,7 @@ findings:
   polarity: positive
   scope_en: 10x fields
   scope_ru: По полям, 10x; поля - псевдоповторы
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -2781,11 +2854,13 @@ findings:
   - n = 370 достаточно для оценки rho.
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Supported. The old alternative repeated the study''s own explanation;
       replaced with two specific alternatives.'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -2860,11 +2935,13 @@ findings:
   - Согласие методов не добавляет повторов.
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Supported; widened to ''all three read the same photographs'' with report_en.md:205.
       Alternative and falsifiable_by made specific.'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -2884,7 +2961,7 @@ findings:
     order on occupancy and on the LLM score
   scope_ru: Сводные таблицы по методам в разделе 7 отчёта; в цикле 1 (без метки увеличения) порядок обращён
     по занятости и по оценке LLM
-  record_status: stated
+  record_status: open
   evidence_level: E1
   design: observational
   evidence:
@@ -2930,13 +3007,15 @@ findings:
   - Согласие метрик информативно относительно плотности.
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: fail
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): As first worded the claim implied cross-cycle consistency; the tables
       are pooled. Reworded. Adversary per-cycle LLM medians: cycle 2 CH17 1100 > CH19 400 > CH0 362 >
       CH21 255; cycle 3 CH17 750 > CH0 700 > CH19 575 > CH21 350; cycle 1 CH21 100 > CH0 62 > CH17 58
       > CH19 47.5. Template alternatives replaced.'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -3060,12 +3139,14 @@ findings:
   - Экспериментальная единица - чашка в цикле.
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Supported. Old falsifiable_by (a cycle-level p < 0.05) would not refute
       inflation of per-field p-values; rewritten. Note: the mapping has 2 media x 2 replicate dishes per
       channel per cycle, so the dish is a possible intermediate unit.'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -3113,7 +3194,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0202
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -3210,10 +3291,12 @@ findings:
   - Заявлены лишь относительные плотности.
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Quote read in context; it supports the claim as worded.'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -3262,10 +3345,12 @@ findings:
   - Фото - одномоментные снимки.
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Quote read in context; it supports the claim as worded.'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -3312,12 +3397,14 @@ findings:
   - Параметры съёмки по каналам не рандомизировали.
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Supported. Context: median focus_var in white_counts.csv differs by channel
       (cycle 2: CH17 119.5, CH0 79.0); consistent with, not proof of, an imaging confound (dense fields
       also raise focus_var).'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -3366,11 +3453,13 @@ findings:
   - Расчёта мощности в репозитории нет.
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Supported as a statement of the study. record_status open -> stated (the
       record shows the study says it); type prediction -> method (a requirement, not a prediction).'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -3435,12 +3524,14 @@ findings:
   - Цикл 1 считается противоречием.
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Supported. Added qualifying evidence: section 6 of the same report (line
       165) calls the signal ''real, reproducible'', which conflicts with the ''not yet a reproducible
       effect'' verdict at line 205.'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -3656,7 +3747,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0202
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -3685,11 +3776,11 @@ findings:
     locator: guide/RESULTS.md:26
     quote: −7.6% (p≈6e-5 = 0.00006)
     relation: supports
-  - source: own-density-report
+  - source: own-study-guide
     locator: README.md:197
     quote: −7.6% (p≈6e-5 = 0.00006)
     relation: supports
-  - source: own-density-report
+  - source: own-study-guide
     locator: README.md:208
     quote: but so are all field channels
     relation: supports
@@ -3720,7 +3811,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0202
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -3783,12 +3874,14 @@ findings:
   - Площадь клеток по сегментации сопоставима между каналами.
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Supported. Adversary recomputed mean of area_mean_px: pooled -12.7/-7.6/-6.1
       %; cycle 2 -17.7/-11.6/-6.0 %; cycle 3 -8.4/-3.9/-6.2 % (CH17/CH19/CH21). Holds in both cycles.
       Script not in repo, so E1 kept.'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -3804,7 +3897,7 @@ findings:
   polarity: negative
   scope_en: 100x, 110 vs 82 fields, endpoint
   scope_ru: 100x, 110 против 82 полей, конечная точка
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -3841,7 +3934,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0202
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -3858,7 +3951,7 @@ findings:
   polarity: 'null'
   scope_en: Single endpoint snapshot
   scope_ru: Одна конечная точка
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -3891,7 +3984,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0202
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -3921,7 +4014,7 @@ findings:
     quote: 'Not supported on this endpoint batch: cell area −7.6% but all field channels are smaller,
       cells not more elongated, budding flat'
     relation: supports
-  - source: own-density-report
+  - source: own-study-guide
     locator: README.md:208
     quote: The thinner or faster-division hypothesis is NOT supported on this endpoint batch; it needs
       time-lapse and per-cell morphometry
@@ -3948,7 +4041,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0202
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -4008,12 +4101,14 @@ findings:
   - Оценка почкования - лишь косвенный показатель.
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): As first worded (a general fact) it was too strong: an endpoint count
       with known inoculum and time gives net growth rate. Reworded to the study''s statement about its
       own images; specific falsifiable_by and alternatives added.'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -4028,7 +4123,7 @@ findings:
   polarity: positive
   scope_en: Cited background, full texts not stored
   scope_ru: Цитируемый фон, полные тексты не хранятся
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: literature-review
   evidence:
@@ -4051,7 +4146,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0202
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -4156,7 +4251,7 @@ findings:
   polarity: negative
   scope_en: null
   scope_ru: null
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: theoretical
   evidence:
@@ -4191,10 +4286,12 @@ findings:
   - Измерение площади допустимо.
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Quotes read in context (report_en.md:203); they support the claim as worded.'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -4393,12 +4490,14 @@ findings:
   - Перепись точна
   verification:
     mechanical: pass
-    semantic: pending
+    semantic: pass
     signed_by: []
     spot_checked: 'no'
     notes: 'Adversarial (Opus): Supported. Coverage checked: tools/facts.py gives mapping_images 967 of
       972 HEIC (99.5 %); confidence high 72, med 6, low 3. Old falsifiable_by tested accuracy, not coverage;
       rewritten. README quote re-attributed to own-study-guide.'
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
+    verified_at: '2026-12-07'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -4444,7 +4543,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0202
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -5060,7 +5159,7 @@ findings:
   polarity: positive
   scope_en: Registered prediction, a hypothesis not a result; 100x fields, media N and P.
   scope_ru: Зарегистрированное предсказание, гипотеза, а не результат; поля 100x, среды N и P.
-  record_status: stated
+  record_status: open
   evidence_level: E0
   design: n/a
   evidence:
@@ -5092,8 +5191,8 @@ findings:
   - Счёт клеток и индекс почкования по одиночным конечным снимкам отражают скорость деления.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0203
+    semantic: fail
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6572,7 +6671,7 @@ findings:
   scope_en: First imaging batch, cycles 001-003, 920-field LLM-scored subset of 990 images (per README).
   scope_ru: Первый пакет снимков, циклы 001-003, подмножество 920 полей из 990 снимков, оценённое LLM
     (по README).
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: observational
   evidence:
@@ -6625,7 +6724,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0204
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6704,7 +6803,7 @@ findings:
     this.
   scope_ru: Гипотеза H7 и статья глоссария README до витрины. Сам текст H3 говорит «the count increase
     belongs to CH17», что расходится с H7 и глоссарием; README это не разрешает.
-  record_status: stated
+  record_status: open
   evidence_level: E1
   design: n/a
   evidence:
@@ -6747,8 +6846,8 @@ findings:
   - Глоссарий README верно описывает состояние на момент регистрации.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0204
+    semantic: fail
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -8143,7 +8242,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -8796,7 +8895,7 @@ findings:
     and in guide/EVIDENCE.md, outside this read.
   scope_ru: Процедура пилота, как её описывает исследование; исходный текст находится в репозитории краудфандинга
     и в guide/EVIDENCE.md, вне этого чтения.
-  record_status: stated
+  record_status: open
   evidence_level: E1
   design: observational
   evidence:
@@ -8834,8 +8933,8 @@ findings:
   - Приведённые фразы описывают пилот, а не планируемое повторение.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    semantic: fail
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9192,7 +9291,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9509,7 +9608,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0205
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10686,7 +10785,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11946,7 +12045,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0206
+    verified_by: agent:sonnet:run-hyperbolic-saccharomyces-0601
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
