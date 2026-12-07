@@ -1,0 +1,34 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-saccharomyces-0001
+date: '2026-12-07'
+corner: hyperbolic-saccharomyces
+step: sources
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-sources/1.0
+inputs:
+- path: README.md
+  sha256: 02209f684755f06a4f25978a8d5953fc1e1da05f72203e31d0bbe30bf0243835
+- path: README.ru.md
+  sha256: baceb9f51190be14c9473fcc4f3ad53af0afc033309f7f681dc94e756e46844e
+- path: references/sources.json
+  sha256: 57760ab3aa50ab239c3412a3e627f0aa5902d8680f96bb9f3597a71bb4100b79
+- path: references/README.md
+  sha256: f74e8b2569998aa99932307c32a452beddfcb567ac2e8feb34f37f2b2e9326bf
+- path: guide/STUDY.md
+  sha256: e3f15ddf2c0e56edca7c09f731945f24cf89b96d18e88aea437c566fb1233149
+- path: guide/EVIDENCE.md
+  sha256: 07c475d68a2a15cfe1c6bc5d9f5bbb8a7a479df11fd7c81822154402ab88a656
+- path: reports/2026-06-09_density-analysis/report_en.md
+  sha256: 85ffe31727c02a96b370f26d673bfb5aadeb11dd62bab97ab8b8ce6d177240f9
+outputs:
+- path: knowledge/sources.yaml
+  sha256: 899d886a5dd3bd43f9fc6ba8a478d71ea767da42154296ea3eaa100f16eab540
+counts:
+  sources: 48
+  findings: 0
+notes: '48 sources: 40 from references/sources.json plus 8 own records (4 own-publication
+  reports/pages, 1 archived README, 3 internal-experiment). 9 open-licence full texts
+  stored as paper.txt (PDFs not committed: references/README.md forbids it). OpenAlex
+  used for access/licence/retraction; bioRxiv API for zhao2025yeastsam licence. LFS
+  push check passed.'

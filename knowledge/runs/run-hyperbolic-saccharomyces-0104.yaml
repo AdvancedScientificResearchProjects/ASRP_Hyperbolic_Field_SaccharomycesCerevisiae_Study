@@ -1,0 +1,23 @@
+run_id: run-hyperbolic-saccharomyces-0104
+date: '2026-12-07'
+corner: hyperbolic-saccharomyces
+step: extract
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-extract/1.0
+inputs:
+- path: archive/README_2026-11-19_pre-showcase.md
+  sha256: 5edb6b5f87c8d43caafc64d4f12f293f01ad5f2073e84ef33c71b0c8f4922416
+- path: knowledge/files/kthiri2019/paper.txt
+  sha256: d8a94f189e5488ebe3aec7ce405caeb84f41fcb62a88835621ee162e6ae42b37
+- path: knowledge/files/sladicekova2021/paper.txt
+  sha256: 1eb2356607c8820e66981117ccb7f6715e477f142835c5f2c08894f109d3776b
+outputs:
+- path: knowledge/_parts/p4-archive-fieldlit.yaml
+  sha256: 7ecfceece39431069dc262594289030b749b02e3cb6c3b4fa870aef1c029fa6d
+counts:
+  sources: 0
+  findings: 21
+notes: 'Part p4-archive-fieldlit: 14 findings from the archived README (corrections,
+  qualifications, patent status), 7 from the two uncited field-effect-on-yeast papers
+  (context). All quotes self-checked; semantic check pending.'

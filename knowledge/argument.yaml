@@ -1,0 +1,408 @@
+standard: asrp-knowledge/1.0
+corner: hyperbolic-saccharomyces
+thesis:
+  id: t-main
+  claim_en: Exposure to the ASRP hyperbolic field emitter (channels CH17, CH19, CH21 against control CH0)
+    may change how S. cerevisiae divides and ferments; on the one analysed batch of static photographs,
+    CH17 shows more and CH21 fewer cells than control in two of three cycles, which the study itself calls
+    a preliminary directional signal and not a reproducible effect, and the CH19 division-rate hypothesis
+    is not supported.
+  claim_ru: Воздействие гиперболического поля излучателя ASRP (каналы CH17, CH19, CH21 против контроля
+    CH0) может менять деление и брожение Saccharomyces cerevisiae; на единственной проанализированной
+    партии статических снимков в двух циклах из трёх при CH17 клеток больше, а при CH21 меньше, чем в
+    контроле; само исследование называет это предварительным направленным сигналом, а не воспроизводимым
+    эффектом, а гипотеза о скорости деления при CH19 не подтверждена.
+  source_locator: README.md:92
+  context:
+    for:
+    - title: Strong static magnetic field effects on yeast proliferation and distribution
+      doi: 10.1016/j.bioelechem.2004.04.002
+      year: 2004
+      relation: supports
+      note_en: 'S. cerevisiae in 9-14 T gradient fields: proliferation rate fell after 16 h versus control.
+        Strong static field, not the ASRP emitter.'
+      note_ru: 'S. cerevisiae в градиентных полях 9-14 Тл: скорость пролиферации снижалась после 16 ч относительно
+        контроля. Сильное статическое поле, не излучатель ASRP.'
+    - title: Effects of low-frequency magnetic fields on the viability of yeast Saccharomyces cerevisiae
+      doi: 10.1016/j.bioelechem.2006.03.029
+      year: 2007
+      relation: supports
+      note_en: 50 Hz field up to 10 mT for up to 24 min lowered yeast numbers and slowed growth (abstract).
+      note_ru: Поле 50 Гц до 10 мТл до 24 мин снижало число дрожжей и замедляло рост (реферат).
+    - title: Hypomagnetic Field and Its Effect on the Growth and Survival of Microorganisms
+      doi: 10.3390/microorganisms13061362
+      year: 2025
+      relation: supports
+      note_en: 'Hypomagnetic chamber, 24 h to 7 days: S. cerevisiae growth inhibited by 23 %, reversible on
+        return to normal field (abstract).'
+      note_ru: 'Гипомагнитная камера, от 24 ч до 7 суток: рост S. cerevisiae подавлялся на 23 %, обратимо при
+        возврате к нормальному полю (реферат).'
+    - title: Complex impact of hypomagnetic fields on yeast growth, volatile components emissions, and cell
+        surface morphology
+      doi: 10.1128/spectrum.02677-26
+      year: 2026
+      relation: supports
+      note_en: 'Hypomagnetic exposure inhibited S. cerevisiae growth by up to 42 % in 10 mL cultures and not
+        in 250 mL cultures (abstract): culture volume modifies the response.'
+      note_ru: 'Гипомагнитное воздействие подавляло рост S. cerevisiae до 42 % в культурах 10 мл и не влияло
+        в 250 мл (реферат): объём культуры меняет отклик.'
+    against:
+    - title: Search for influence of 1.5 Tesla magnetic field on growth of yeast cells
+      doi: 10.1002/bem.2250150602
+      year: 1994
+      relation: fails-to-replicate
+      note_en: 'Hemocytometer cell densities over about seven divisions inside and outside an MRI field: no
+        convincing statistical evidence of an effect (abstract). Different exposure from the ASRP emitter.'
+      note_ru: 'Плотность клеток по гемоцитометру за около семи делений внутри и вне поля МРТ: убедительных
+        статистических признаков эффекта нет (реферат). Воздействие иное, чем у излучателя ASRP.'
+    - title: Assessment of 0.5 T static field exposure effect on yeast and HEK cells using electrorotation
+      doi: 10.1016/j.bpj.2013.01.063
+      year: 2013
+      relation: fails-to-replicate
+      note_en: After 48 h in a 0.5 T static field, electrorotation spectra of yeast did not differ from unexposed;
+        the abstract notes this extends earlier reports of no static-field effect on yeast. The endpoint is
+        electrical properties, not growth.
+      note_ru: После 48 ч в статическом поле 0,5 Тл спектры электровращения дрожжей не отличались от необлучённых;
+        в реферате отмечено, что это продолжает прежние сообщения об отсутствии эффекта статического поля на
+        дрожжи. Исход - электрические свойства, а не рост.
+    - title: High-frequency, high-intensity electromagnetic field effects on Saccharomyces cerevisiae conversion
+        yields and growth rates in a reverberant environment
+      doi: 10.1016/j.biortech.2018.03.130
+      year: 2018
+      relation: fails-to-replicate
+      note_en: In a characterised bioreactor, 900 and 2400 MHz exposure (about 6 and 3 V/m) did not significantly
+        change S. cerevisiae growth rate or ethanol yield (abstract).
+      note_ru: В охарактеризованном биореакторе воздействие 900 и 2400 МГц (около 6 и 3 В/м) не изменило значимо
+        скорость роста и выход этанола S. cerevisiae (реферат).
+    summary_en: 'No independent work on the ASRP hyperbolic field emitter or on its channels was found, so no
+      outside study tests the thesis directly, and no review or meta-analysis of field effects on yeast growth
+      was found. Related work on other fields is mixed: strong static, 50 Hz and hypomagnetic exposures report
+      changes in yeast growth or viability, while 1.5 T static, 0.5 T static and 900-2400 MHz
+      exposures report none. This literature neither supports nor refutes the thesis for this emitter, and the
+      studies differ in field type, dose and endpoint.'
+    summary_ru: 'Независимых работ по излучателю гиперболического поля ASRP и его каналам не найдено, поэтому
+      ни одно внешнее исследование не проверяет тезис напрямую; обзоров и метаанализов о влиянии полей на рост
+      дрожжей тоже не найдено. Работы по другим полям неоднозначны: сильные статические, 50 Гц и гипомагнитные
+      воздействия дают изменения роста, жизнеспособности или выхода этанола у дрожжей, а статические 1,5 Тл
+      и 0,5 Тл и 900-2400 МГц их не дают. Эта литература не подтверждает и не опровергает тезис для данного
+      излучателя, а работы различаются типом поля, дозой и исходом.'
+    checked_by: agent:sonnet:run-hyperbolic-saccharomyces-0801
+    checked_at: '2026-12-07'
+premises:
+- id: p-density-order
+  claim_en: In the two cycles that have cell counts (cycles 2 and 3), CH17 shows more yeast cells per
+    100x field than control (+83%) and CH21 fewer (-21%), and this order is the same in every analysis
+    method.
+  claim_ru: В двух циклах с подсчётом клеток (циклы 2 и 3) при канале CH17 в поле 100x больше клеток дрожжей,
+    чем в контроле (+83%), а при CH21 меньше (-21%); порядок одинаков во всех методах анализа.
+  role: premise
+  critical: true
+  rests_on:
+  - finding: f-p2-density-results-count-ch17-plus83
+    relation: supports
+  - finding: f-p2-density-results-count-ch21-minus21
+    relation: supports
+  - finding: f-p2-density-results-count-order
+    relation: supports
+  - finding: f-p2-density-results-percycle-rank
+    relation: supports
+  - finding: f-p2-density-results-order-all-methods
+    relation: supports
+  - finding: f-p2-density-results-llm-order
+    relation: supports
+  - finding: f-p2-density-results-agreement-100x
+    relation: supports
+  - finding: f-p2-density-results-count-ch19-equals-control
+    relation: qualifies
+  - finding: f-p2-density-results-agreement-10x
+    relation: qualifies
+  - finding: f-p2-density-results-count-undercount
+    relation: qualifies
+  - finding: f-p2-density-results-cycle1-reversal
+    relation: undermines
+  - finding: f-p2-density-results-cycle1-robust
+    relation: undermines
+  - finding: f-p2-density-results-two-of-three
+    relation: undermines
+  falsifiable_by_en: A recount of the same 100x fields by an independent observer or a different segmentation
+    model that gives CH17 no more cells than control, or CH21 no fewer, would refute the claimed order
+    in cycles 2 and 3.
+  falsifiable_by_ru: Пересчёт тех же полей 100x независимым наблюдателем или другой моделью сегментации,
+    при котором в CH17 клеток не больше, чем в контроле, а в CH21 не меньше, опроверг бы заявленный порядок
+    в циклах 2 и 3.
+  assumptions_en:
+  - The journal mapping assigns each photograph to the correct channel and cycle.
+  - Cell counts at 100x measure density without a channel-dependent bias (cyto2 undercounts dense fields
+    by about 40%, assumed systematic).
+  - Cycle 1, which reverses the order, differs in imaging protocol and is not a valid contradiction (this
+    is untested).
+  assumptions_ru:
+  - Журнал сопоставления относит каждое фото к верному каналу и циклу.
+  - Подсчёт клеток при 100x измеряет плотность без смещения, зависящего от канала (cyto2 недосчитывает
+    около 40% в плотных полях; считается систематическим).
+  - Цикл 1, где порядок обратный, отличается протоколом съёмки и не является настоящим противоречием (не
+    проверено).
+- id: p-order-reflects-channel
+  claim_en: The density difference between channels is caused by the emitter channel and not by cycle,
+    dish, imaging session or analysis artefact.
+  claim_ru: Разница плотности между каналами вызвана каналом излучателя, а не циклом, чашкой, сессией
+    съёмки или артефактом анализа.
+  role: premise
+  critical: true
+  rests_on:
+  - finding: f-p1-thesis-readme-numbers-reproduce-report
+    relation: supports
+  - finding: f-p2-density-results-journal-mapping-coverage
+    relation: supports
+  - finding: f-p2-density-results-no-scale-bar
+    relation: qualifies
+  - finding: f-p2-density-results-cycle1-protocol
+    relation: qualifies
+  - finding: f-p2-density-results-pseudoreplication
+    relation: undermines
+  - finding: f-p2-density-results-count-n2-cycles
+    relation: undermines
+  - finding: f-p2-density-results-confound-not-excluded
+    relation: undermines
+  - finding: f-p2-density-results-methods-not-independent
+    relation: undermines
+  - finding: f-p1-thesis-readme-p-values-descriptive
+    relation: undermines
+  - finding: f-p1-thesis-readme-channel-label-from-journal
+    relation: undermines
+  - finding: f-p1-thesis-readme-blinding-at-scoring-only
+    relation: undermines
+  - finding: f-p5-notes-pseudorep-study-pilot-not-blind
+    relation: undermines
+  - finding: f-p1-thesis-readme-caveat-two-of-three-cycles
+    relation: undermines
+  falsifiable_by_en: A fourth and fifth cycle run under one imaging protocol, with the dish as the unit
+    of analysis, in which CH17 and CH21 do not separate from control in the stated directions, would refute
+    a channel cause.
+  falsifiable_by_ru: Четвёртый и пятый цикл при едином протоколе съёмки с чашкой как единицей анализа,
+    где CH17 и CH21 не отделяются от контроля в заявленных направлениях, опровергли бы причину в канале.
+  assumptions_en:
+  - Cycle and dish effects are small against the channel effect.
+  - Photographs of one dish represent that dish without bias.
+  - Blind scoring by a model protects against observer bias even though journal-based labels were known
+    at photographing.
+  assumptions_ru:
+  - Эффекты цикла и чашки малы по сравнению с эффектом канала.
+  - Фото одной чашки без смещения представляют эту чашку.
+  - Слепая оценка моделью защищает от смещения наблюдателя, хотя метки по журналу были известны при съёмке.
+- id: p-ch19-division-not-supported
+  claim_en: The CH19 hypothesis (faster division, thinner and more elongated cells) is not supported on
+    this endpoint batch.
+  claim_ru: Гипотеза для CH19 (более быстрое деление, более тонкие и вытянутые клетки) на этой партии
+    одномоментных снимков не подтверждается.
+  role: premise
+  critical: true
+  rests_on:
+  - finding: f-p2-density-results-ch19-verdict-unsupported
+    relation: supports
+  - finding: f-p2-density-results-count-ch19-equals-control
+    relation: supports
+  - finding: f-p2-density-results-ch19-budding-flat
+    relation: supports
+  - finding: f-p2-density-results-ch19-not-elongated
+    relation: supports
+  - finding: f-p2-density-results-area-all-channels-smaller
+    relation: supports
+  - finding: f-p2-density-results-area-not-diagnostic
+    relation: supports
+  - finding: f-p2-density-results-ch19-kinetic-untestable
+    relation: qualifies
+  - finding: f-p2-density-results-ch19-area
+    relation: qualifies
+  - finding: f-p2-density-results-ch19-count-expected
+    relation: qualifies
+  falsifiable_by_en: An OD600 doubling-time measurement or time-lapse imaging that shows CH19 cultures
+    dividing faster than control would refute the claim that the hypothesis is unsupported.
+  falsifiable_by_ru: Измерение времени удвоения по OD600 или покадровая съёмка, показывающие, что культуры
+    CH19 делятся быстрее контроля, опровергли бы утверждение, что гипотеза не подтверждена.
+  assumptions_en:
+  - Cell count, area, elongation and budding score at one time point are informative about division rate
+    (the study itself says only weakly).
+  - The CH19 count equals control because there is no effect, not because the endpoint is outside the
+    window where a rate difference shows.
+  assumptions_ru:
+  - Число клеток, площадь, вытянутость и оценка почкования в один момент информативны о скорости деления
+    (само исследование признаёт, что лишь слабо).
+  - Равенство CH19 контролю по числу клеток означает отсутствие эффекта, а не то, что момент съёмки лежит
+    вне окна, где виден эффект скорости.
+- id: p-status-preliminary
+  claim_en: The result is a preliminary directional signal, not a reproducible effect; fermentation kinetics
+    and viability are untested, and the registered programme has not yet produced data.
+  claim_ru: Результат - предварительный направленный сигнал, а не воспроизводимый эффект; кинетика ферментации
+    и жизнеспособность не проверены, зарегистрированная программа данных пока не дала.
+  role: premise
+  critical: true
+  rests_on:
+  - finding: f-p2-density-results-combined-evidence-verdict
+    relation: supports
+  - finding: f-p2-density-results-confirmation-needs-5
+    relation: supports
+  - finding: f-p1-thesis-readme-results-do-not-establish-effect
+    relation: supports
+  - finding: f-p1-thesis-readme-only-density-signal-shown
+    relation: supports
+  - finding: f-p1-thesis-readme-fermentation-viability-untested
+    relation: supports
+  - finding: f-p2-density-results-no-fermentation-data
+    relation: supports
+  - finding: f-p2-density-results-no-viability
+    relation: supports
+  - finding: f-p1-thesis-readme-analysed-data-single-batch
+    relation: supports
+  - finding: f-p1-thesis-readme-registered-programme-fermentation
+    relation: qualifies
+  - finding: f-p1-thesis-readme-first-batch-no-viability-stain
+    relation: qualifies
+  - finding: f-p4-archive-fieldlit-reproducible-directional-effect
+    relation: undermines
+  - finding: f-p1-thesis-readme-readme-reproducible-vs-report
+    relation: undermines
+  falsifiable_by_en: A replication of at least five cycles under one protocol that shows the CH17/CH21
+    order in every cycle would refute the label "not reproducible"; a viability or fermentation dataset
+    would change the "untested" status.
+  falsifiable_by_ru: Репликация не менее чем в пяти циклах при едином протоколе, где порядок CH17/CH21
+    виден в каждом цикле, опровергла бы метку «не воспроизводимо»; данные по жизнеспособности или ферментации
+    изменили бы статус «не проверено».
+  assumptions_en:
+  - The study states its own limits fully and honestly.
+  - The repository holds no fermentation or viability data other than the files listed.
+  assumptions_ru:
+  - Исследование полно и честно описывает собственные ограничения.
+  - В репозитории нет данных по ферментации или жизнеспособности, кроме перечисленных файлов.
+- id: p-hypothesis-origin
+  claim_en: The channel directions (CH19 faster, CH21 slower, CH17 unknown) come from the companion blood
+    plasma study and not from yeast evidence; the repository cites no published article on this field
+    effect.
+  claim_ru: Направления каналов (CH19 быстрее, CH21 медленнее, CH17 неизвестно) взяты из соседнего исследования
+    плазмы крови, а не из данных по дрожжам; репозиторий не цитирует опубликованных статей об этом эффекте
+    поля.
+  role: context
+  critical: false
+  rests_on:
+  - finding: f-p3-design-prereg-h3-directional-from-plasma
+    relation: hypothesis_source
+  - finding: f-p3-design-prereg-plasma-channel-precedents
+    relation: hypothesis_source
+  - finding: f-p1-thesis-readme-plasma-study-hypothesis-source-only
+    relation: hypothesis_source
+  - finding: f-p4-archive-fieldlit-plasma-precedent-for-channel-predictions
+    relation: hypothesis_source
+  - finding: f-p2-density-results-predictions-origin
+    relation: hypothesis_source
+  - finding: f-p1-thesis-readme-channels-19-21-depend-on-plasma
+    relation: hypothesis_source
+  - finding: f-p1-thesis-readme-no-published-article-cited
+    relation: qualifies
+  - finding: f-p3-design-prereg-prereg-ch17-unknown
+    relation: qualifies
+  - finding: f-p4-archive-fieldlit-ch17-no-a-priori-prediction
+    relation: qualifies
+  - finding: f-p2-density-results-ch21-matches-prediction
+    relation: qualifies
+  - finding: f-p1-thesis-readme-ch17-blue-whale-precedent-unsourced
+    relation: undermines
+  - finding: f-p5-notes-pseudorep-study-literature-poor
+    relation: undermines
+  - finding: f-p5-notes-pseudorep-study-no-field-effect-literature
+    relation: undermines
+- id: p-literature-context
+  claim_en: 'Outside literature on magnetic and electromagnetic fields acting on S. cerevisiae is mixed:
+    some papers report growth inhibition, others report no effect; none of it is evidence for the hyperbolic
+    emitter.'
+  claim_ru: 'Внешняя литература о действии магнитных и электромагнитных полей на S. cerevisiae неоднозначна:
+    часть работ сообщает об угнетении роста, часть - об отсутствии эффекта; ничто из этого не доказывает
+    действие гиперболического излучателя.'
+  role: context
+  critical: false
+  rests_on:
+  - finding: f-p4-archive-fieldlit-sladicekova-lf-emf-inhibits-growth
+    relation: qualifies
+  - finding: f-p4-archive-fieldlit-kthiri-smf-250mt-growth-decrease-recovery
+    relation: qualifies
+  - finding: f-p4-archive-fieldlit-kthiri-literature-contradictory-and-null
+    relation: qualifies
+  - finding: f-p5-notes-pseudorep-novak2007-inhibition
+    relation: qualifies
+  - finding: f-p5-notes-pseudorep-gos1997-null
+    relation: undermines
+  - finding: f-p5-notes-pseudorep-ruizgomez2004-null
+    relation: undermines
+- id: p-prereg-status
+  claim_en: The channel hypotheses were preregistered on OSF before data collection.
+  claim_ru: Гипотезы по каналам были предварительно зарегистрированы на OSF до сбора данных.
+  role: support
+  critical: false
+  rests_on:
+  - finding: f-p1-thesis-readme-osf-registration-status
+    relation: supports
+  - finding: f-p3-design-prereg-osf-registered-2026-04-04
+    relation: supports
+  - finding: f-p1-thesis-readme-registered-design-rct
+    relation: supports
+  - finding: f-p1-thesis-readme-prereg-file-after-data
+    relation: undermines
+  - finding: f-p2-density-results-prereg-timing-unsettled
+    relation: undermines
+  - finding: f-p2-density-results-osf-registration-readme-only
+    relation: undermines
+  - finding: f-p2-density-results-design-claims-unsupported
+    relation: undermines
+  - finding: f-p1-thesis-readme-prereg-primary-outcomes-differ
+    relation: undermines
+  - finding: f-p3-design-prereg-registration-doi-pending
+    relation: undermines
+  - finding: f-p4-archive-fieldlit-all-hypotheses-prereg
+    relation: qualifies
+  - finding: f-p1-thesis-readme-timeline-plan-vs-record
+    relation: qualifies
+- id: p-patent-not-validation
+  claim_en: The linked patent application is an intellectual-property claim and is not validation of the
+    field effect.
+  claim_ru: Связанная патентная заявка - это притязание на интеллектуальную собственность, а не подтверждение
+    эффекта поля.
+  role: context
+  critical: false
+  rests_on:
+  - finding: f-p1-thesis-readme-patent-application-not-validation
+    relation: supports
+  - finding: f-p4-archive-fieldlit-patent-application-kz-2025-1095
+    relation: qualifies
+  - finding: f-p1-thesis-readme-patent-same-hardware-family
+    relation: qualifies
+- id: p-measurement-validity
+  claim_en: Cell counting and density scoring methods are adequate for relative comparison of channels,
+    though not validated for this yeast imaging set.
+  claim_ru: Методы подсчёта клеток и оценки плотности пригодны для относительного сравнения каналов, хотя
+    на данном наборе снимков дрожжей не валидированы.
+  role: support
+  critical: false
+  rests_on:
+  - finding: f-p2-density-results-count-relative-valid
+    relation: supports
+  - finding: f-p2-density-results-occupancy-robust
+    relation: supports
+  - finding: f-p5-notes-pseudorep-stringer2021cellpose-generalist
+    relation: supports
+  - finding: f-p6-methods-fulltext-cp3-training-collection-includes-yeast
+    relation: supports
+  - finding: f-p2-density-results-count-100x-only
+    relation: qualifies
+  - finding: f-p6-methods-fulltext-cp2-suboptimal-out-of-training
+    relation: qualifies
+  - finding: f-p6-methods-fulltext-cp3-cyto2-trained-on-cellpose-dataset-only
+    relation: qualifies
+  - finding: f-p6-methods-fulltext-cp3-ood-generalisation-limited
+    relation: qualifies
+  - finding: f-p3-design-prereg-segmentation-deviation-cyto2
+    relation: qualifies
+  - finding: f-p5-notes-pseudorep-august2019-study-overstated
+    relation: qualifies
+  - finding: f-p6-methods-fulltext-cp2-no-yeast-no-cyto2-validation
+    relation: undermines
+  - finding: f-p2-density-results-count-undercount
+    relation: undermines

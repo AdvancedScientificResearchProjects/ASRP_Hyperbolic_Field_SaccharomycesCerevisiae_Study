@@ -1,0 +1,19 @@
+standard: asrp-knowledge/1.1
+run_id: run-hyperbolic-saccharomyces-0901
+date: '2026-12-07'
+corner: hyperbolic-saccharomyces
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic-strict/1.1
+inputs:
+- path: knowledge/argument.yaml
+- path: knowledge/findings.yaml
+outputs:
+- path: knowledge/findings.yaml
+  sha256: 3444caad4cf759108e01618f0226a1a97e6799f562e8a2e4b402af2b407a242f
+counts:
+  checked: 46
+  passed: 44
+  failed: 2
+notes: Priority set = non-core findings not verified in runs 0601/0802 that are under a premise rests_on or a member of a hub claim (90 + 36 ids, 46 after filters). Default-reject read of quotes in context. Failed records set to semantic fail, record_status open, external no. Passed records keep record_status stated unless already proven by quotes from stored source text. Failed ids - f-p2-density-results-ch21-matches-prediction (type causal, claim is not causal); f-p4-archive-fieldlit-ch19-not-different-from-control (the +5 % figure is in no cited quote).

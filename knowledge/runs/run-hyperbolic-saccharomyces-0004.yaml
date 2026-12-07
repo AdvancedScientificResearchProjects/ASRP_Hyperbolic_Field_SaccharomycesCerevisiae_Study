@@ -1,0 +1,62 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-saccharomyces-0004
+date: '2026-12-07'
+corner: hyperbolic-saccharomyces
+step: adversarial
+models:
+  main: claude-opus-5-5
+prompt_version: knowledge-adversarial/1.0
+inputs:
+- path: knowledge/findings.yaml
+  sha256: aab9afdf20722d0e44ecd9276e3c7f071a4aa0fc8f6a6c78a153c1cd0049ea9e
+- path: README.md
+  sha256: 02209f684755f06a4f25978a8d5953fc1e1da05f72203e31d0bbe30bf0243835
+- path: guide/STUDY.md
+  sha256: e3f15ddf2c0e56edca7c09f731945f24cf89b96d18e88aea437c566fb1233149
+- path: guide/RESULTS.md
+  sha256: 28d0dd3d0965fb28fe52ed1e5526a87633cf4228a58e5b2facedc65142028e1a
+- path: guide/EVIDENCE.md
+  sha256: 07c475d68a2a15cfe1c6bc5d9f5bbb8a7a479df11fd7c81822154402ab88a656
+- path: guide/OPEN.md
+  sha256: a0933bd18c298aaa680a19e30e6275e1f77a3ce3e8f55198baa3c497d89d860d
+- path: guide/DATA.md
+  sha256: 7554806f8fa2df504033e5580c529ddfb55bfec48595000375f0aa642345eb1f
+- path: guide/DESIGN.md
+  sha256: e42402f2e3ce5e1a23d4be9b71e944274017a2174a2699ef324f60ce699df77e
+- path: guide/GLOSSARY.md
+  sha256: e11de7af472060041e8019b370d8003d553c128ed727d44cfd6dbe497b2aea0e
+- path: guide/ETHICS.md
+  sha256: 2330196e2369e58156cc4357ef1b390c3db1c3879b26adbb15c9d6be78761f92
+- path: OSF_PREREGISTRATION.md
+  sha256: 6dab0f198ffba73e1290422f86260306cccdc9e89601afae4c6ec5cb8b530ae8
+- path: reports/2026-06-09_density-analysis/report_en.md
+  sha256: 85ffe31727c02a96b370f26d673bfb5aadeb11dd62bab97ab8b8ce6d177240f9
+- path: reports/experiment_protocol_en.md
+  sha256: e88b431ca7dc95ccba5b67bf2d280533d3aded2f92b1172a6e56a3e1e712df16
+- path: archive/README_2026-11-19_pre-showcase.md
+  sha256: 5edb6b5f87c8d43caafc64d4f12f293f01ad5f2073e84ef33c71b0c8f4922416
+- path: data/photos/journal-mapping.csv
+  sha256: a8d55815920bd6816be278cdfcc8eb825d822dc682faeaaebf42d82777d1e306
+- path: results/cv_analysis/white_counts.csv
+  sha256: 9a80c73e3d3431567709bf990d58e2315ca7ede57d9688a9b2586d606f77dd2d
+- path: results/cv_analysis/occupancy_full.csv
+  sha256: cf4af8542c0c95f51a376cdab527478e6e9e7969ced3fb5957da03b1b4ca10c9
+- path: results/llm_full/llm_full.json
+  sha256: 4cf36a3602fcd88b64f662d7360ae4aac448575f3df42070771e99008f3f09a5
+- path: tools/facts.py
+  sha256: d20f1e706bc7e107cfc447795364f0a072cddf579159c5975e4755f0061cc88b
+outputs:
+- path: knowledge/findings.yaml
+  sha256: 23a5b07039fcfa7ad505c882a36159b7fdaeed085c18a864993c9d7dadcbb86c
+counts:
+  findings: 31
+notes: 'Adversarial pass on 31 contested findings (12 p1-thesis-readme, 19 p2-density-results). Result:
+  31 semantic pass after edits, 0 fail. Reworded 8 claims (numbers-reproduce-report, first-batch-no-viability-stain,
+  cycle1-robust, cycle1-protocol, llm-order, methods-not-independent, order-all-methods, ch19-kinetic-untestable;
+  scope of journal-mapping-coverage). Added 6 evidence items (OSF primary outcome = density; archived
+  README line 402; report lines 89, 165, 184, 205). Rewrote generic or off-target falsifiable_by/alternatives
+  on 13 findings. Fixed type on 2 (fermentation-viability-untested null-result->observation; confirmation-needs-5
+  prediction->method) and record_status open->stated on 1. Recomputed from repo data: facts.py counts
+  and ranks; cycle-1 P(CH21>CH0) 0.812/0.832/0.819; area reductions per cycle; per-cycle LLM medians show
+  the cycle-1 reversal also in the LLM score. No record_status raised; evidence_level unchanged (count-order
+  stays E2, the rest E0/E1); no E3/E4, no external: ok.'
