@@ -11,7 +11,13 @@
 ## Claimed versus shown
 
 <div align="center">
-<a href="assets/diagrams/claimed-vs-shown.en.svg"><img src="assets/diagrams/claimed-vs-shown.en.svg" width="100%" alt="Seven rows: primary outcome (fermentation claimed, no such data, not done), density signal (CH17 up and CH21 down in cycles 2-3, cycle 1 reverses, preliminary), replication (README says reproducible, the report says not yet, preliminary), preregistration (file added after the data, disputed), CH19 division rate (not supported, not done), design (blinding at scoring only, partly), patent (application number only)"></a>
+<a href="assets/diagrams/claimed-vs-shown.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/claimed-vs-shown-mobile.en.svg"><img src="assets/diagrams/claimed-vs-shown.en.svg" width="100%" alt="Seven rows: primary outcome (fermentation claimed, no such data, not done), density signal (CH17 up and CH21 down in cycles 2-3, cycle 1 reverses, preliminary), replication (README says reproducible, the report says not yet, preliminary), preregistration (file added after the data, disputed), CH19 division rate (not supported, not done), design (blinding at scoring only, partly), patent (application number only)"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Seven rows: topic, what the README or protocol says, what the files show, and a state word. Fermentation kinetics claimed as primary; no such data (not done). Direction of the density effect: CH17 more cells, CH21 fewer; shown in two cycles, cycle 1 reverses (preliminary). Replication: README says reproducible; the report says not yet (preliminary). Preregistered before data: the in-repository file was added on 2026-06-10, after the data (disputed). CH19 faster division: not supported on this batch (not shown). Blinded randomised design: blinding at scoring only (partly). Patent: an application number only (application).
+
+</details>
 </div>
 
 A claim is marked **shown** only when a file in the repository carries it. The study asks whether a structured field changes yeast division; what the files support is one preliminary density signal. Everything else, including the registered fermentation programme, is a plan.

@@ -13,7 +13,13 @@
 **What was analysed.** The first imaging batch: <!--n:llm_fields-->920<!--/n--> fields scored by a blind LLM, <!--n:count_fields-->398<!--/n--> fields counted by cyto2 and <!--n:occupancy_fields-->972<!--/n--> fields scored for occupancy, from cycles 001–003 (<!--n:images_total-->990<!--/n--> images in all). The density of yeast cells differs by channel in the two cycles that have counts: **CH17 is the densest, CH21 falls below control, CH19 matches control by count.** The study's own verdict is *a directional signal in cycles 2–3, not yet a reproducible effect*: cycle 1 reverses the order, the cell counts rest on two cycles, and the p-values are descriptive.
 
 <div align="center">
-<a href="assets/diagrams/density-results.en.svg"><img src="assets/diagrams/density-results.en.svg" width="100%" alt="Left: mean cells per 100x field in cycles 2 and 3, control 112, CH17 205, CH19 118, CH21 88. Right: cycle 1 occupancy, control 0.141, CH17 0.189, CH19 0.134, CH21 0.246, the reverse order"></a>
+<a href="assets/diagrams/density-results.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/density-results-mobile.en.svg"><img src="assets/diagrams/density-results.en.svg" width="100%" alt="Left: mean cells per 100x field in cycles 2 and 3, control 112, CH17 205, CH19 118, CH21 88. Right: cycle 1 occupancy, control 0.141, CH17 0.189, CH19 0.134, CH21 0.246, the reverse order"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Left: mean cell count per 100x field, cycles 2 and 3 pooled, cyto2 segmentation: control 112 (n 82), CH17 205 (+83 percent, n 112), CH19 118 (+5 percent, n 110), CH21 88 (−21 percent, n 94). Right: cycle 1, occupancy only, the fraction of the image covered by cells: control 0.141, CH17 0.189, CH19 0.134, CH21 0.246; CH21 is the densest (+74 percent), the opposite of cycles 2 and 3. CH17 ranks first and CH21 last in both cycles that have counts.
+
+</details>
 </div>
 
 ### Comparative results

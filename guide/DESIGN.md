@@ -94,8 +94,14 @@ If CH19 is associated with increased activity and CH17 exhibits a similar or int
 ### Sample groups
 
 <div align="center">
-<a href="assets/diagrams/design-groups.en.svg"><img src="assets/diagrams/design-groups.en.svg" width="100%" alt="Earlier diagram: four treatment groups CH17, CH19, CH21 and CH17+CH19 and one control group, 5-10 samples each, flowing to measurements and results"></a><br>
+<a href="assets/diagrams/design-groups.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/design-groups-mobile.en.svg"><img src="assets/diagrams/design-groups.en.svg" width="100%" alt="Earlier diagram: four treatment groups CH17, CH19, CH21 and CH17+CH19 and one control group, 5-10 samples each, flowing to measurements and results"></picture></a><br>
 <sub>Original figure: <a href="../charts/mermaid/root_1.png"><code>charts/mermaid/root_1.png</code></a></sub>
+
+<details><summary>Figure description</summary>
+
+Redrawn from the earlier diagram charts/mermaid/root\_1.png. Four treatment groups, CH17, CH19, CH21 and CH17+CH19, and one control group, each stated as 5-10 samples, flow into measurements and then results.
+
+</details>
 </div>
 
 The data holds four of these five groups: the combined group CH17+CH19 is not in the journal mapping or in the photographs ([Evidence](EVIDENCE.md)).

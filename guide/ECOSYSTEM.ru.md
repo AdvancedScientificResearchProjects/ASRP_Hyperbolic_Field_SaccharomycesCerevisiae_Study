@@ -13,7 +13,13 @@
 **Часть экосистемы Advanced Scientific Research Projects (ASRP).** Это исследование зависит от сопутствующего исследования плазмы крови в смысле каналов 19 и 21 и от репозитория программ излучателей в части управления аппаратурой. Остальные репозитории только перечислены.
 
 <div align="center">
-<a href="assets/diagrams/ecosystem-flow.ru.svg"><img src="assets/diagrams/ecosystem-flow.ru.svg" width="100%" alt="Исследование дрожжей в центре; стрелки к нему от исследования плазмы крови (смысл каналов) и программ излучателей (аппаратура); патентная заявка KZ 2025/1095.1 как источник аппаратного семейства; смежные исследования только перечислены"></a>
+<a href="assets/diagrams/ecosystem-flow.ru.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/ecosystem-flow-mobile.ru.svg"><img src="assets/diagrams/ecosystem-flow.ru.svg" width="100%" alt="Исследование дрожжей в центре; стрелки к нему от исследования плазмы крови (смысл каналов) и программ излучателей (аппаратура); патентная заявка KZ 2025/1095.1 как источник аппаратного семейства; смежные исследования только перечислены"></picture></a>
+
+<details><summary>Описание рисунка</summary>
+
+В центре исследование дрожжей. Оно зависит от исследования плазмы крови в смысле каналов 19 и 21, от репозитория программ излучателей в части управления аппаратурой и от патентной заявки KZ 2025/1095.1 по аппаратному семейству. Смежные исследования того же поля, растения и кристаллы, только перечислены. В таблице портфеля прежнего README 6 патентных заявок; ни одна не названа выданной.
+
+</details>
 </div>
 
 ### Связанные исследовательские репозитории
@@ -56,8 +62,14 @@
 **Кто правообладатель.** Этот репозиторий не называет заявителей казахстанских подач. Заявка — это не выданный патент. Прежний README заявителя не называет; текста подачи в этом репозитории нет.
 
 <div align="center">
-<a href="assets/diagrams/patent-connection.ru.svg"><img src="assets/diagrams/patent-connection.ru.svg" width="100%" alt="Прежняя схема связи с патентом"></a><br>
+<a href="assets/diagrams/patent-connection.ru.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/patent-connection-mobile.ru.svg"><img src="assets/diagrams/patent-connection.ru.svg" width="100%" alt="Прежняя схема связи с патентом"></picture></a><br>
 <sub>Исходная схема: <a href="../charts/mermaid/retry_1.png"><code>charts/mermaid/retry_1.png</code></a></sub>
+
+<details><summary>Описание рисунка</summary>
+
+Перерисовано с прежней схемы charts/mermaid/retry\_1.png. Заявка KZ 2025/1095.1, Fractal Biomedical Hyperbolic Field System, статус Substantive Exam, ведёт к технологии излучателей гиперболического поля, а она к четырём исследованиям: это исследование (Saccharomyces cerevisiae), исследование плазмы, сельскохозяйственное и исследование кристаллов DAAT.
+
+</details>
 </div>
 
 ## Патентный портфель

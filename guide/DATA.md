@@ -27,7 +27,13 @@ The repository holds one observational image set. Counts below are computed from
 **Where the channel comes from.** A photograph does not carry its experimental condition. The channel, medium, replicate and magnification of each photo come from a handwritten lab journal of three pages, transcribed into `data/photos/journal-mapping.csv` (99.5 % coverage according to the report). Every comparison between channels therefore rests on that transcription; `data/photos/journal-note.txt` holds the note about the journal.
 
 <div align="center">
-<a href="assets/diagrams/analysis-flow.en.svg"><img src="assets/diagrams/analysis-flow.en.svg" width="100%" alt="Handwritten journal to mapping CSV to 990 photographs; three methods run without the channel label (cyto2 count on 398 fields, occupancy on 972 fields, blind LLM scoring of 920 fields); the channel is joined back at aggregation; one report"></a>
+<a href="assets/diagrams/analysis-flow.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/analysis-flow-mobile.en.svg"><img src="assets/diagrams/analysis-flow.en.svg" width="100%" alt="Handwritten journal to mapping CSV to 990 photographs; three methods run without the channel label (cyto2 count on 398 fields, occupancy on 972 fields, blind LLM scoring of 920 fields); the channel is joined back at aggregation; one report"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Left to right: the handwritten lab journal, transcribed into journal-mapping.csv (81 rows, 967 images, 3 cycles); the photo set (990 files, 972 HEIC and 18 PNG); then three methods run without the channel label: cyto2 cell count on 398 fields, texture occupancy on 972 fields and blind LLM scoring of 920 fields; the channel is joined back only at aggregation; the output is one report.
+
+</details>
 </div>
 
 **Unit of replication.** The replicate is the experiment cycle (set 001, 002, 003), not the photo. Many fields from one cycle are technical sub-samples; treating them as independent is pseudoreplication (see the [glossary](GLOSSARY.md)). The three methods are independent algorithms but not independent observations: the two computer-vision methods read the same pixels.
@@ -52,8 +58,14 @@ The earlier README describes this stack as the analysis pipeline. What the repos
 ### Pipeline architecture
 
 <div align="center">
-<a href="assets/diagrams/planned-pipeline.en.svg"><img src="assets/diagrams/planned-pipeline.en.svg" width="100%" alt="Earlier pipeline diagram of the planned analysis stack"></a><br>
+<a href="assets/diagrams/planned-pipeline.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/planned-pipeline-mobile.en.svg"><img src="assets/diagrams/planned-pipeline.en.svg" width="100%" alt="Earlier pipeline diagram of the planned analysis stack"></picture></a><br>
 <sub>Original figure: <a href="../charts/mermaid/root_2.png"><code>charts/mermaid/root_2.png</code></a></sub>
+
+<details><summary>Figure description</summary>
+
+Redrawn from the earlier diagram charts/mermaid/root\_2.png. A phone camera image is restored with Cellpose3, then an image-type decision splits it. Microscopy goes to YeastSAM cell segmentation and morphometry (size, budding index). A macro Petri dish goes to OpenCV turbidity and colony measurement, then CIELAB to OD600 and HSV viability. Both branches feed AMiGA growth curves, then LME and ANOVA statistics, then results.
+
+</details>
 </div>
 
 ### Dependencies

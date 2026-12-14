@@ -13,7 +13,13 @@
 **Part of the Advanced Scientific Research Projects (ASRP) ecosystem.** This study depends on its companion blood plasma study for the meaning of channels 19 and 21, and on the emitter programs repository for hardware control. The other repositories are only listed.
 
 <div align="center">
-<a href="assets/diagrams/ecosystem-flow.en.svg"><img src="assets/diagrams/ecosystem-flow.en.svg" width="100%" alt="The yeast study in the centre; arrows in from the blood plasma study (channel meaning) and the emitter programs (hardware); the patent application KZ 2025/1095.1 as the hardware family source; sibling studies listed only"></a>
+<a href="assets/diagrams/ecosystem-flow.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/ecosystem-flow-mobile.en.svg"><img src="assets/diagrams/ecosystem-flow.en.svg" width="100%" alt="The yeast study in the centre; arrows in from the blood plasma study (channel meaning) and the emitter programs (hardware); the patent application KZ 2025/1095.1 as the hardware family source; sibling studies listed only"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Centre: the yeast study. It depends on the blood plasma study for the meaning of channels 19 and 21, on the emitter programs repository for the hardware control, and on a patent application KZ 2025/1095.1 for the hardware family. Sibling studies of the same field, plants and crystals, are only listed. 6 patent applications appear in the portfolio table of the old README; none is stated as granted.
+
+</details>
 </div>
 
 ### Related research repositories
@@ -56,8 +62,14 @@ This study is grounded in the Fractal Biomedical Hyperbolic Field System patent 
 **Who holds it.** This repository does not name the applicants of the Kazakhstan filings. An application is not a granted patent. The earlier README does not name the applicant; this repository holds no filing text.
 
 <div align="center">
-<a href="assets/diagrams/patent-connection.en.svg"><img src="assets/diagrams/patent-connection.en.svg" width="100%" alt="Earlier diagram of the patent connection"></a><br>
+<a href="assets/diagrams/patent-connection.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/patent-connection-mobile.en.svg"><img src="assets/diagrams/patent-connection.en.svg" width="100%" alt="Earlier diagram of the patent connection"></picture></a><br>
 <sub>Original figure: <a href="../charts/mermaid/retry_1.png"><code>charts/mermaid/retry_1.png</code></a></sub>
+
+<details><summary>Figure description</summary>
+
+Redrawn from the earlier diagram charts/mermaid/retry\_1.png. The application KZ 2025/1095.1, Fractal Biomedical Hyperbolic Field System, status Substantive Exam, leads to the Hyperbolic Field emitter technology, which leads to four studies: this study (Saccharomyces cerevisiae), the blood plasma study, the agricultural study and the DAAT crystal study.
+
+</details>
 </div>
 
 ## Patent portfolio
