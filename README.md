@@ -14,9 +14,8 @@ Generated illustration, not a screenshot. Left: four bars, mean cells per 100x m
 
 **Chrono-Regulatory Effects of Hyperbolic Field Modulation on Saccharomyces cerevisiae Fermentation Dynamics**
 
-| Repository | Status |
-|---|---|
-| `Hyperbolic_Field_SaccharomycesCerevisiae_Study` | PRELIMINARY RESULTS |
+**Repository:** `Hyperbolic_Field_SaccharomycesCerevisiae_Study`<br>
+**Status:** PRELIMINARY RESULTS
 
 **Part of the Advanced Scientific Research Projects (ASRP) Ecosystem**
 
@@ -52,9 +51,14 @@ Generated illustration, not a screenshot. Left: four bars, mean cells per 100x m
 - **What is not shown.** Fermentation kinetics, viability, the CH19 division-rate hypothesis, the combined group CH17+CH19 ([Evidence](guide/EVIDENCE.md)).
 - **IP.** The linked filing KZ 2025/1095.1 is a patent application, not a granted patent ([Ecosystem](guide/ECOSYSTEM.md)).
 
-| Images | Cycles | Hypotheses | Mapping rows | Cell-count fields | LLM-scored fields |
-|:---:|:---:|:---:|:---:|:---:|:---:|
-| <!--n:images_total-->990<!--/n--> | <!--n:cycles-->3<!--/n--> | <!--n:hypotheses-->11<!--/n--> | <!--n:mapping_rows-->81<!--/n--> | <!--n:count_fields-->398<!--/n--> | <!--n:llm_fields-->920<!--/n--> |
+| What | How many |
+|---|---:|
+| Images | <!--n:images_total-->990<!--/n--> |
+| Cycles | <!--n:cycles-->3<!--/n--> |
+| Hypotheses | <!--n:hypotheses-->11<!--/n--> |
+| Mapping rows | <!--n:mapping_rows-->81<!--/n--> |
+| Cell-count fields | <!--n:count_fields-->398<!--/n--> |
+| LLM-scored fields | <!--n:llm_fields-->920<!--/n--> |
 
 ---
 
@@ -225,23 +229,23 @@ Left: mean cell count per 100x field, cycles 2 and 3 pooled, cyto2 segmentation:
 
 ### Comparative results
 
-| Parameter | Control (CH0) | CH17 | CH19 | CH21 |
-|---|:---:|:---:|:---:|:---:|
-| **Cell count 100×** | <!--n:mean_ch0-->112<!--/n--> | **<!--n:mean_ch17-->205<!--/n--> (<!--n:pct_ch17-->+83<!--/n-->%)** | <!--n:mean_ch19-->118<!--/n--> (<!--n:pct_ch19-->+5<!--/n-->%) | **<!--n:mean_ch21-->88<!--/n--> (<!--n:pct_ch21-->−21<!--/n-->%)** |
-| **vs control (×)** | 1.0× | **≈1.6–1.8×** | ≈1.05× | ≈0.79× |
-| **Occupancy rank (cycles 2–3)** | mid | **1st** | 2nd | **4th (lowest)** |
-| **Cell area 100×** | baseline | −12.7% (p≈6e-11 = 0.00000000006, the chance probability) | −7.6% (p≈6e-5 = 0.00006) | −6.1% (p≈4e-3 = 0.004) |
-| **Cell shape (elongation)** | baseline | n.s. (not significant) | rounder, not thinner | n.s. (not significant) |
+| Parameter | Control (CH0) · CH17 · CH19 · CH21 |
+|---|---|
+| **Cell count 100×** | *Control (CH0):* <!--n:mean_ch0-->112<!--/n--><br>*CH17:* **<!--n:mean_ch17-->205<!--/n--> (<!--n:pct_ch17-->+83<!--/n-->%)**<br>*CH19:* <!--n:mean_ch19-->118<!--/n--> (<!--n:pct_ch19-->+5<!--/n-->%)<br>*CH21:* **<!--n:mean_ch21-->88<!--/n--> (<!--n:pct_ch21-->−21<!--/n-->%)** |
+| **vs control (×)** | *Control (CH0):* 1.0×<br>*CH17:* **≈1.6–1.8×**<br>*CH19:* ≈1.05×<br>*CH21:* ≈0.79× |
+| **Occupancy rank (cycles 2–3)** | *Control (CH0):* mid<br>*CH17:* **1st**<br>*CH19:* 2nd<br>*CH21:* **4th (lowest)** |
+| **Cell area 100×** | *Control (CH0):* baseline<br>*CH17:* −12.7% (p≈6e-11 = 0.00000000006, the chance probability)<br>*CH19:* −7.6% (p≈6e-5 = 0.00006)<br>*CH21:* −6.1% (p≈4e-3 = 0.004) |
+| **Cell shape (elongation)** | *Control (CH0):* baseline<br>*CH17:* n.s. (not significant)<br>*CH19:* rounder, not thinner<br>*CH21:* n.s. (not significant) |
 
 Fields counted per channel: <!--n:n_ch0-->82<!--/n--> (control), <!--n:n_ch17-->112<!--/n--> (CH17), <!--n:n_ch19-->110<!--/n--> (CH19), <!--n:n_ch21-->94<!--/n--> (CH21). These numbers were recomputed for this page from `results/cv_analysis/white_counts.csv` joined to `data/photos/journal-mapping.csv`; they reproduce the report. That checks the arithmetic and the join, not the imaging itself.
 
 ### Key findings
 
-| Channel | Effect | Interpretation |
-|---|---|---|
-| **CH17** | +83% cell count, ≈1.6–1.8× control, densest in every method (cycles 2–3, 100×) | Strongest growth enhancer in these two cycles |
-| **CH21** | −21% cell count, below control, sparsest in every method | Deceleration, as predicted, but cycle 1 reverses this |
-| **CH19** | ≈ control by count (EXPECTED, not a null); cells ~7.6% smaller in area (p≈6e-5) but so are all field channels, and NOT more elongated (rounder if anything); budding flat | The thinner or faster-division hypothesis is NOT supported on this endpoint batch; it needs time-lapse and per-cell morphometry |
+| Channel | Effect · Interpretation |
+|---|---|
+| **CH17** | *Effect:* +83% cell count, ≈1.6–1.8× control, densest in every method (cycles 2–3, 100×)<br>*Interpretation:* Strongest growth enhancer in these two cycles |
+| **CH21** | *Effect:* −21% cell count, below control, sparsest in every method<br>*Interpretation:* Deceleration, as predicted, but cycle 1 reverses this |
+| **CH19** | *Effect:* ≈ control by count (EXPECTED, not a null); cells ~7.6% smaller in area (p≈6e-5) but so are all field channels, and NOT more elongated (rounder if anything); budding flat<br>*Interpretation:* The thinner or faster-division hypothesis is NOT supported on this endpoint batch; it needs time-lapse and per-cell morphometry |
 
 > **Caveat:** Preliminary. Two of three cycles agree; cycle 1 reverses the ordering; the data are pseudoreplicated and the p-values descriptive; the study itself asks for ≥5 cycles.
 <!-- /excerpt -->
@@ -288,14 +292,14 @@ Centre: the yeast study. It depends on the blood plasma study for the meaning of
 
 ### Related research repositories
 
-| Repository | Direction | Link |
-|---|---|---|
-| **Hyperbolic Field Blood Plasma Study** | Blood plasma coagulation: **companion study sharing channels CH17/CH19/CH21**; provided the plasma-system precedents for the directional channel hypotheses in this repository. OSF: [osf.io/8q42f](https://osf.io/8q42f) · DOI: [10.17605/OSF.IO/GWA9E](https://doi.org/10.17605/OSF.IO/GWA9E) | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study) |
-| **Hyperbolic Field Emitter Programs** | Emitter control software | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Emitter_Programs) |
-| **Hyperbolic Field Agricultural Study** | Plant and seed growth | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study) |
-| **Hyperbolic Field DAAT Crystal Study** | Crystal-human interaction | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study) |
-| **ASRP.art** | Art and consciousness | [View](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art) |
-| **UAP Reverse Engineering** | UAP analysis | [View](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study) |
+*Repository · Direction · Link*
+
+- **Hyperbolic Field Blood Plasma Study**<br>*Direction:* Blood plasma coagulation: **companion study sharing channels CH17/CH19/CH21**; provided the plasma-system precedents for the directional channel hypotheses in this repository. OSF: [osf.io/8q42f](https://osf.io/8q42f) · DOI: [10.17605/OSF.IO/GWA9E](https://doi.org/10.17605/OSF.IO/GWA9E)<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study)
+- **Hyperbolic Field Emitter Programs**<br>*Direction:* Emitter control software<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Emitter_Programs)
+- **Hyperbolic Field Agricultural Study**<br>*Direction:* Plant and seed growth<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study)
+- **Hyperbolic Field DAAT Crystal Study**<br>*Direction:* Crystal-human interaction<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study)
+- **ASRP.art**<br>*Direction:* Art and consciousness<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art)
+- **UAP Reverse Engineering**<br>*Direction:* UAP analysis<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study)
 
 The plasma study is a source of *hypotheses*, not of evidence for this study: the directional predictions (CH19 accelerates, CH21 decelerates) are carried over from plasma, and CH17 is exploratory. This repository cites no published article.
 <!-- /excerpt -->
@@ -333,9 +337,9 @@ Full page: [ASRP ecosystem, registration and patent](guide/ECOSYSTEM.md#osf-prer
 <!-- excerpt ECOSYSTEM 2 -->
 This study is grounded in the Fractal Biomedical Hyperbolic Field System patent **application** (see Key metrics on [Hypotheses and design](guide/DESIGN.md#key-metrics)): the emitter hardware and channel configurations (CH17/CH19/CH21) used here are the same hardware family covered by that filing.
 
-| Patent | Application | Status | Link |
-|---|---|---|---|
-| **Fractal Biomedical Hyperbolic Field System** | KZ 2025/1095.1 | Substantive Exam (as written in the earlier README; an application, not a granted patent) | [View](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent) |
+| Patent | Application · Status · Link |
+|---|---|
+| **Fractal Biomedical Hyperbolic Field System** | *Application:* KZ 2025/1095.1<br>*Status:* Substantive Exam (as written in the earlier README; an application, not a granted patent)<br>*Link:* [View](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent) |
 
 **Who holds it.** This repository does not name the applicants of the Kazakhstan filings. An application is not a granted patent. The earlier README does not name the applicant; this repository holds no filing text.
 
@@ -359,15 +363,15 @@ Full page: [ASRP ecosystem, registration and patent](guide/ECOSYSTEM.md#patent-c
 ## Research team
 
 <!-- excerpt STUDY 3 -->
-| Name | Role | Responsibilities |
-|---|---|---|
-| **Valeria Ovseannicova** | Director of Biomedical Research Department; Chief Researcher & Head of Experimental Work | Author of the experimental program and methodology; research infrastructure and hardware development; full-cycle research; hyperbolic field physics |
-| **Denis Banchenko** | Program Director, Author of Methodology & Technology | Coordination, OSF registration, workflow |
-| **Alexandr Ovsyannikov** | Head Hardware Engineer | Electrical systems |
-| **Mykhailo Kapustin** | CTO & Director of AI and IT | Data infrastructure |
-| **Kyryl Zmiienko** | Chief AI Engineer | Hypothesis formulation, scientific analysis |
-| **Ivan Savelyev** | Science Director & Editor-in-Chief ASRP.science | Data logging protocols, methodology review |
-| Two laboratory assistants (senior and junior) | Laboratory staff | Sample preparation, probe separation, laboratory support |
+*Name · Role · Responsibilities*
+
+- **Valeria Ovseannicova**<br>*Role:* Director of Biomedical Research Department; Chief Researcher & Head of Experimental Work<br>*Responsibilities:* Author of the experimental program and methodology; research infrastructure and hardware development; full-cycle research; hyperbolic field physics
+- **Denis Banchenko**<br>*Role:* Program Director, Author of Methodology & Technology<br>*Responsibilities:* Coordination, OSF registration, workflow
+- **Alexandr Ovsyannikov**<br>*Role:* Head Hardware Engineer<br>*Responsibilities:* Electrical systems
+- **Mykhailo Kapustin**<br>*Role:* CTO & Director of AI and IT<br>*Responsibilities:* Data infrastructure
+- **Kyryl Zmiienko**<br>*Role:* Chief AI Engineer<br>*Responsibilities:* Hypothesis formulation, scientific analysis
+- **Ivan Savelyev**<br>*Role:* Science Director & Editor-in-Chief ASRP.science<br>*Responsibilities:* Data logging protocols, methodology review
+- **Two laboratory assistants (senior and junior)**<br>*Role:* Laboratory staff<br>*Responsibilities:* Sample preparation, probe separation, laboratory support
 
 The earlier README lists eight researchers; the two laboratory assistants are not named here (private persons). No participant data exists in this study: the subject is yeast.
 <!-- /excerpt -->
@@ -390,21 +394,21 @@ Full page: [The study](guide/STUDY.md#research-team)
 <!-- excerpt NAVIGATION 0 -->
 The repository is a study repository, not a code project: most of its volume is photographs. Start from the question you have.
 
-| If you want | Go to |
-|---|---|
-| what the study asks and where it stands | [The study](guide/STUDY.md), then [Evidence](guide/EVIDENCE.md) |
-| the registered hypotheses, design and statistics | [Hypotheses and design](guide/DESIGN.md); protocol: [`reports/experiment_protocol_en.md`](reports/experiment_protocol_en.md) |
-| the one analysed batch and its limits | [Results so far](guide/RESULTS.md); full report: [`report_en.md`](reports/2026-06-09_density-analysis/report_en.md) |
-| how the photos map to channels | [Data and methods](guide/DATA.md); [`journal-mapping.csv`](data/photos/journal-mapping.csv), [`journal-note.txt`](data/photos/journal-note.txt) |
-| the numbers behind the report | [`results/cv_analysis/`](results/cv_analysis/white_counts.csv), [`results/llm_full/`](results/llm_full/llm_full.json) |
-| the analysis code | [`scripts/cv_analysis/`](scripts/cv_analysis/occupancy.py), [`scripts/llm_analysis/`](scripts/llm_analysis/run_single.py) |
-| the registration and the patent application | [Ecosystem, registration and patent](guide/ECOSYSTEM.md); [`OSF_PREREGISTRATION.md`](OSF_PREREGISTRATION.md) |
-| terms such as pseudoreplication, occupancy, endpoint | [Glossary](guide/GLOSSARY.md) |
-| every diagram, chart and photograph | [Figures](guide/FIGURES.md) |
-| what does not add up yet | [Open questions](guide/OPEN.md) |
-| the data hub of the earlier README | [`data/README.md`](data/README.md) (partly stale) |
-| the earlier English-only and Russian-only READMEs | [`en/README.md`](en/README.md), [`ru/README.md`](ru/README.md) |
-| the previous README, unchanged | [`archive/README_2026-11-19_pre-showcase.md`](archive/README_2026-11-19_pre-showcase.md) |
+*If you want · Go to*
+
+- **what the study asks and where it stands**<br>*Go to:* [The study](guide/STUDY.md), then [Evidence](guide/EVIDENCE.md)
+- **the registered hypotheses, design and statistics**<br>*Go to:* [Hypotheses and design](guide/DESIGN.md); protocol: [`reports/experiment_protocol_en.md`](reports/experiment_protocol_en.md)
+- **the one analysed batch and its limits**<br>*Go to:* [Results so far](guide/RESULTS.md); full report: [`report_en.md`](reports/2026-06-09_density-analysis/report_en.md)
+- **how the photos map to channels**<br>*Go to:* [Data and methods](guide/DATA.md); [`journal-mapping.csv`](data/photos/journal-mapping.csv), [`journal-note.txt`](data/photos/journal-note.txt)
+- **the numbers behind the report**<br>*Go to:* [`results/cv_analysis/`](results/cv_analysis/white_counts.csv), [`results/llm_full/`](results/llm_full/llm_full.json)
+- **the analysis code**<br>*Go to:* [`scripts/cv_analysis/`](scripts/cv_analysis/occupancy.py), [`scripts/llm_analysis/`](scripts/llm_analysis/run_single.py)
+- **the registration and the patent application**<br>*Go to:* [Ecosystem, registration and patent](guide/ECOSYSTEM.md); [`OSF_PREREGISTRATION.md`](OSF_PREREGISTRATION.md)
+- **terms such as pseudoreplication, occupancy, endpoint**<br>*Go to:* [Glossary](guide/GLOSSARY.md)
+- **every diagram, chart and photograph**<br>*Go to:* [Figures](guide/FIGURES.md)
+- **what does not add up yet**<br>*Go to:* [Open questions](guide/OPEN.md)
+- **the data hub of the earlier README**<br>*Go to:* [`data/README.md`](data/README.md) (partly stale)
+- **the earlier English-only and Russian-only READMEs**<br>*Go to:* [`en/README.md`](en/README.md), [`ru/README.md`](ru/README.md)
+- **the previous README, unchanged**<br>*Go to:* [`archive/README_2026-11-19_pre-showcase.md`](archive/README_2026-11-19_pre-showcase.md)
 <!-- /excerpt -->
 
 Full page: [Navigation and structure](guide/NAVIGATION.md)
@@ -414,18 +418,18 @@ Full page: [Navigation and structure](guide/NAVIGATION.md)
 ## Open questions
 
 <!-- excerpt OPEN 0 -->
-| # | What does not agree | Where | What would settle it |
-|---|---|---|---|
-| 1 | The preregistration file contains an already-obtained result ("found: raises cell count ×1.6–1.8") and was first committed on 2026-06-10, after the data (2026-04-19 to 2026-04-22) and the density report; the earlier README of 2026-04-09 listed fermentation outcomes as primary, the file lists cell count, occupancy and LLM scoring | `OSF_PREREGISTRATION.md:33` | the frozen April text of the OSF page |
-| 2 | The README says the effect is "reproducible"; the report says "not yet a reproducible effect" | earlier README `README.md:402` against `reports/2026-06-09_density-analysis/report_en.md` (Conclusion) | the wording needs a decision; the report is the stricter source |
-| 3 | Stain strength is written as "0.1% MB + 0.01% sodium citrate" in the metrics table and as "0.1 mg/mL in 2% sodium citrate dihydrate" in the protocol | `README.md:100` against `README.md:231` and `reports/experiment_protocol_en.md` | the lab's actual recipe |
-| 4 | The journal note speaks of "acceleration of the 19th frequency" (in Russian) while the README states the channel numbers are control-software identifiers, not physical frequencies | `data/photos/journal-note.txt:5` against `README.md:681` | a statement from the hardware lead |
-| 5 | The combined group CH17+CH19 is in the README (H9 to H11, the design table) but not in the OSF file conditions, the journal mapping or the data; N = 25–50 matches five groups, the data has four | `README.md:187` | whether that arm was run |
-| 6 | `data/README.md` says 198 photos and 180 HEIC and that it does "NOT attribute photos", which contradicts `data/photos/README.md` (<!--n:images_total-->990<!--/n--> images) and the journal mapping | `data/README.md:44` | updating the data hub |
-| 7 | The pilot blind runs (24 images, three "analysts") presume a methylene-blue-type stain; the researcher later confirmed there was no stain | `results/llm_blind/blind_run_2.json:13` | marking the pilots as superseded |
-| 8 | The OSF registration title ("... Cell Dynamics and Morphology") differs from the README subtitle ("... Fermentation Dynamics") | `OSF_PREREGISTRATION.md` against `README.md:1` | which title is the registered one |
-| 9 | The README gives a hypothesis precedent for CH17 as "found in blue whale research"; nothing in the repository sources it | `README.md:204` | a citation |
-| 10 | "Randomized double-blind" is stated; blinding is applied at scoring only, channel attribution comes from a handwritten journal, and there is no randomisation record | `README.md:187`, `scripts/llm_analysis/prompts.py` | the randomisation log, if it exists |
+*# · What does not agree · Where · What would settle it*
+
+- **1**<br>*What does not agree:* The preregistration file contains an already-obtained result ("found: raises cell count ×1.6–1.8") and was first committed on 2026-06-10, after the data (2026-04-19 to 2026-04-22) and the density report; the earlier README of 2026-04-09 listed fermentation outcomes as primary, the file lists cell count, occupancy and LLM scoring<br>*Where:* `OSF_PREREGISTRATION.md:33`<br>*What would settle it:* the frozen April text of the OSF page
+- **2**<br>*What does not agree:* The README says the effect is "reproducible"; the report says "not yet a reproducible effect"<br>*Where:* earlier README `README.md:402` against `reports/2026-06-09_density-analysis/report_en.md` (Conclusion)<br>*What would settle it:* the wording needs a decision; the report is the stricter source
+- **3**<br>*What does not agree:* Stain strength is written as "0.1% MB + 0.01% sodium citrate" in the metrics table and as "0.1 mg/mL in 2% sodium citrate dihydrate" in the protocol<br>*Where:* `README.md:100` against `README.md:231` and `reports/experiment_protocol_en.md`<br>*What would settle it:* the lab's actual recipe
+- **4**<br>*What does not agree:* The journal note speaks of "acceleration of the 19th frequency" (in Russian) while the README states the channel numbers are control-software identifiers, not physical frequencies<br>*Where:* `data/photos/journal-note.txt:5` against `README.md:681`<br>*What would settle it:* a statement from the hardware lead
+- **5**<br>*What does not agree:* The combined group CH17+CH19 is in the README (H9 to H11, the design table) but not in the OSF file conditions, the journal mapping or the data; N = 25–50 matches five groups, the data has four<br>*Where:* `README.md:187`<br>*What would settle it:* whether that arm was run
+- **6**<br>*What does not agree:* `data/README.md` says 198 photos and 180 HEIC and that it does "NOT attribute photos", which contradicts `data/photos/README.md` (<!--n:images_total-->990<!--/n--> images) and the journal mapping<br>*Where:* `data/README.md:44`<br>*What would settle it:* updating the data hub
+- **7**<br>*What does not agree:* The pilot blind runs (24 images, three "analysts") presume a methylene-blue-type stain; the researcher later confirmed there was no stain<br>*Where:* `results/llm_blind/blind_run_2.json:13`<br>*What would settle it:* marking the pilots as superseded
+- **8**<br>*What does not agree:* The OSF registration title ("... Cell Dynamics and Morphology") differs from the README subtitle ("... Fermentation Dynamics")<br>*Where:* `OSF_PREREGISTRATION.md` against `README.md:1`<br>*What would settle it:* which title is the registered one
+- **9**<br>*What does not agree:* The README gives a hypothesis precedent for CH17 as "found in blue whale research"; nothing in the repository sources it<br>*Where:* `README.md:204`<br>*What would settle it:* a citation
+- **10**<br>*What does not agree:* "Randomized double-blind" is stated; blinding is applied at scoring only, channel attribution comes from a handwritten journal, and there is no randomisation record<br>*Where:* `README.md:187`, `scripts/llm_analysis/prompts.py`<br>*What would settle it:* the randomisation log, if it exists
 <!-- /excerpt -->
 
 Full page: [Open questions](guide/OPEN.md)
@@ -438,12 +442,12 @@ Full page: [Open questions](guide/OPEN.md)
 <!-- excerpt ETHICS 0 -->
 ### Data classification
 
-| Level | Access | Marking | Description |
-|---|---|---|---|
-| **PUBLIC** | Open | GREEN | General information |
-| **RESEARCH** | Team Only | YELLOW | Research data |
-| **RESTRICTED** | Core Team | RED | Sensitive analysis |
-| **INTERNAL** | Director Only | BLACK | Director-level review only |
+*Level · Access · Marking · Description*
+
+- **PUBLIC**<br>*Access:* Open<br>*Marking:* GREEN<br>*Description:* General information
+- **RESEARCH**<br>*Access:* Team Only<br>*Marking:* YELLOW<br>*Description:* Research data
+- **RESTRICTED**<br>*Access:* Core Team<br>*Marking:* RED<br>*Description:* Sensitive analysis
+- **INTERNAL**<br>*Access:* Director Only<br>*Marking:* BLACK<br>*Description:* Director-level review only
 
 ### What the repository does not contain
 

@@ -24,14 +24,14 @@
 
 ### Связанные исследовательские репозитории
 
-| Репозиторий | Направление | Ссылка |
-|---|---|---|
-| **Исследование плазмы крови** | Свёртываемость плазмы крови — **сопутствующее исследование, разделяющее каналы CH17/CH19/CH21**; источник прецедентов плазменных систем для направленных канальных гипотез настоящего репозитория. OSF: [osf.io/8q42f](https://osf.io/8q42f) · DOI: [10.17605/OSF.IO/GWA9E](https://doi.org/10.17605/OSF.IO/GWA9E) | [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study) |
-| **Программы излучателей** | ПО управления излучателями | [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Emitter_Programs) |
-| **Сельскохозяйственное исследование** | Рост растений и семян | [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study) |
-| **Исследование кристаллов DAAT** | Взаимодействие кристалл-человек | [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study) |
-| **ASRP.art** | Искусство и сознание | [Просмотр](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art) |
-| **UAP Reverse Engineering** | Анализ НЛО | [Просмотр](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study) |
+*Репозиторий · Направление · Ссылка*
+
+- **Исследование плазмы крови**<br>*Направление:* Свёртываемость плазмы крови — **сопутствующее исследование, разделяющее каналы CH17/CH19/CH21**; источник прецедентов плазменных систем для направленных канальных гипотез настоящего репозитория. OSF: [osf.io/8q42f](https://osf.io/8q42f) · DOI: [10.17605/OSF.IO/GWA9E](https://doi.org/10.17605/OSF.IO/GWA9E)<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study)
+- **Программы излучателей**<br>*Направление:* ПО управления излучателями<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Emitter_Programs)
+- **Сельскохозяйственное исследование**<br>*Направление:* Рост растений и семян<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study)
+- **Исследование кристаллов DAAT**<br>*Направление:* Взаимодействие кристалл-человек<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study)
+- **ASRP.art**<br>*Направление:* Искусство и сознание<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art)
+- **UAP Reverse Engineering**<br>*Направление:* Анализ НЛО<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study)
 
 Исследование плазмы — источник *гипотез*, а не свидетельство для этого исследования: направленные предсказания (CH19 ускоряет, CH21 замедляет) перенесены из плазмы, а CH17 поисковый. Этот репозиторий не ссылается на опубликованные статьи.
 
@@ -55,9 +55,9 @@
 
 Исследование опирается на **заявку** на Фрактальную Биомедицинскую Систему Гиперболического Поля (см. Ключевые метрики на странице [Гипотезы и дизайн](DESIGN.ru.md#ключевые-метрики)): аппаратные излучатели и конфигурации каналов (CH17/CH19/CH21), используемые здесь, относятся к той же аппаратной линейке, что покрыта этой подачей.
 
-| Патент | Заявка | Статус | Ссылка |
-|---|---|---|---|
-| **Фрактальная Биомедицинская Система Гиперболического Поля** | KZ 2025/1095.1 | Substantive Exam (как записано в прежнем README; заявка, а не выданный патент) | [Просмотр](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent) |
+| Патент | Заявка · Статус · Ссылка |
+|---|---|
+| **Фрактальная Биомедицинская Система Гиперболического Поля** | *Заявка:* KZ 2025/1095.1<br>*Статус:* Substantive Exam (как записано в прежнем README; заявка, а не выданный патент)<br>*Ссылка:* [Просмотр](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent) |
 
 **Кто правообладатель.** Этот репозиторий не называет заявителей казахстанских подач. Заявка — это не выданный патент. Прежний README заявителя не называет; текста подачи в этом репозитории нет.
 

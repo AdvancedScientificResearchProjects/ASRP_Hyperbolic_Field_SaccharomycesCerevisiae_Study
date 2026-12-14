@@ -24,14 +24,14 @@ Centre: the yeast study. It depends on the blood plasma study for the meaning of
 
 ### Related research repositories
 
-| Repository | Direction | Link |
-|---|---|---|
-| **Hyperbolic Field Blood Plasma Study** | Blood plasma coagulation: **companion study sharing channels CH17/CH19/CH21**; provided the plasma-system precedents for the directional channel hypotheses in this repository. OSF: [osf.io/8q42f](https://osf.io/8q42f) · DOI: [10.17605/OSF.IO/GWA9E](https://doi.org/10.17605/OSF.IO/GWA9E) | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study) |
-| **Hyperbolic Field Emitter Programs** | Emitter control software | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Emitter_Programs) |
-| **Hyperbolic Field Agricultural Study** | Plant and seed growth | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study) |
-| **Hyperbolic Field DAAT Crystal Study** | Crystal-human interaction | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study) |
-| **ASRP.art** | Art and consciousness | [View](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art) |
-| **UAP Reverse Engineering** | UAP analysis | [View](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study) |
+*Repository · Direction · Link*
+
+- **Hyperbolic Field Blood Plasma Study**<br>*Direction:* Blood plasma coagulation: **companion study sharing channels CH17/CH19/CH21**; provided the plasma-system precedents for the directional channel hypotheses in this repository. OSF: [osf.io/8q42f](https://osf.io/8q42f) · DOI: [10.17605/OSF.IO/GWA9E](https://doi.org/10.17605/OSF.IO/GWA9E)<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study)
+- **Hyperbolic Field Emitter Programs**<br>*Direction:* Emitter control software<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Emitter_Programs)
+- **Hyperbolic Field Agricultural Study**<br>*Direction:* Plant and seed growth<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study)
+- **Hyperbolic Field DAAT Crystal Study**<br>*Direction:* Crystal-human interaction<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study)
+- **ASRP.art**<br>*Direction:* Art and consciousness<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art)
+- **UAP Reverse Engineering**<br>*Direction:* UAP analysis<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study)
 
 The plasma study is a source of *hypotheses*, not of evidence for this study: the directional predictions (CH19 accelerates, CH21 decelerates) are carried over from plasma, and CH17 is exploratory. This repository cites no published article.
 
@@ -55,9 +55,9 @@ The registered title ("... Cell Dynamics and Morphology") differs from the READM
 
 This study is grounded in the Fractal Biomedical Hyperbolic Field System patent **application** (see Key metrics on [Hypotheses and design](DESIGN.md#key-metrics)): the emitter hardware and channel configurations (CH17/CH19/CH21) used here are the same hardware family covered by that filing.
 
-| Patent | Application | Status | Link |
-|---|---|---|---|
-| **Fractal Biomedical Hyperbolic Field System** | KZ 2025/1095.1 | Substantive Exam (as written in the earlier README; an application, not a granted patent) | [View](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent) |
+| Patent | Application · Status · Link |
+|---|---|
+| **Fractal Biomedical Hyperbolic Field System** | *Application:* KZ 2025/1095.1<br>*Status:* Substantive Exam (as written in the earlier README; an application, not a granted patent)<br>*Link:* [View](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent) |
 
 **Who holds it.** This repository does not name the applicants of the Kazakhstan filings. An application is not a granted patent. The earlier README does not name the applicant; this repository holds no filing text.
 

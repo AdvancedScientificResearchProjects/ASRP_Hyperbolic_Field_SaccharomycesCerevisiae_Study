@@ -63,15 +63,15 @@ Redrawn from the earlier diagram charts/mermaid/root\_3.png. Eight steps in orde
 
 ## Research team
 
-| Name | Role | Responsibilities |
-|---|---|---|
-| **Valeria Ovseannicova** | Director of Biomedical Research Department; Chief Researcher & Head of Experimental Work | Author of the experimental program and methodology; research infrastructure and hardware development; full-cycle research; hyperbolic field physics |
-| **Denis Banchenko** | Program Director, Author of Methodology & Technology | Coordination, OSF registration, workflow |
-| **Alexandr Ovsyannikov** | Head Hardware Engineer | Electrical systems |
-| **Mykhailo Kapustin** | CTO & Director of AI and IT | Data infrastructure |
-| **Kyryl Zmiienko** | Chief AI Engineer | Hypothesis formulation, scientific analysis |
-| **Ivan Savelyev** | Science Director & Editor-in-Chief ASRP.science | Data logging protocols, methodology review |
-| Two laboratory assistants (senior and junior) | Laboratory staff | Sample preparation, probe separation, laboratory support |
+*Name · Role · Responsibilities*
+
+- **Valeria Ovseannicova**<br>*Role:* Director of Biomedical Research Department; Chief Researcher & Head of Experimental Work<br>*Responsibilities:* Author of the experimental program and methodology; research infrastructure and hardware development; full-cycle research; hyperbolic field physics
+- **Denis Banchenko**<br>*Role:* Program Director, Author of Methodology & Technology<br>*Responsibilities:* Coordination, OSF registration, workflow
+- **Alexandr Ovsyannikov**<br>*Role:* Head Hardware Engineer<br>*Responsibilities:* Electrical systems
+- **Mykhailo Kapustin**<br>*Role:* CTO & Director of AI and IT<br>*Responsibilities:* Data infrastructure
+- **Kyryl Zmiienko**<br>*Role:* Chief AI Engineer<br>*Responsibilities:* Hypothesis formulation, scientific analysis
+- **Ivan Savelyev**<br>*Role:* Science Director & Editor-in-Chief ASRP.science<br>*Responsibilities:* Data logging protocols, methodology review
+- **Two laboratory assistants (senior and junior)**<br>*Role:* Laboratory staff<br>*Responsibilities:* Sample preparation, probe separation, laboratory support
 
 The earlier README lists eight researchers; the two laboratory assistants are not named here (private persons). No participant data exists in this study: the subject is yeast.
 
