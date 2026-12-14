@@ -12,12 +12,12 @@
 
 ### Data classification
 
-| Level | Access | Marking | Description |
-|---|---|---|---|
-| **PUBLIC** | Open | GREEN | General information |
-| **RESEARCH** | Team Only | YELLOW | Research data |
-| **RESTRICTED** | Core Team | RED | Sensitive analysis |
-| **INTERNAL** | Director Only | BLACK | Director-level review only |
+*Level · Access · Marking · Description*
+
+- **PUBLIC**<br>*Access:* Open<br>*Marking:* GREEN<br>*Description:* General information
+- **RESEARCH**<br>*Access:* Team Only<br>*Marking:* YELLOW<br>*Description:* Research data
+- **RESTRICTED**<br>*Access:* Core Team<br>*Marking:* RED<br>*Description:* Sensitive analysis
+- **INTERNAL**<br>*Access:* Director Only<br>*Marking:* BLACK<br>*Description:* Director-level review only
 
 ### What the repository does not contain
 

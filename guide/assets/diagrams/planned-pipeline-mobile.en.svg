@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1170" width="480" height="1170" role="img" aria-labelledby="t d">
+<title id="t">Planned analysis stack</title>
+<desc id="d">Redrawn from the earlier diagram charts/mermaid/root_2.png. A phone camera image is restored with Cellpose3, then an image-type decision splits it. Microscopy goes to YeastSAM cell segmentation and morphometry (size, budding index). A macro Petri dish goes to OpenCV turbidity and colony measurement, then CIELAB to OD600 and HSV viability. Both branches feed AMiGA growth curves, then LME and ANOVA statistics, then results.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='1170' rx='18' fill='url(#bg)'/>
+
+<text x='20' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>PLANNED STACK · REDRAWN</text>
+<text x='20' y='64' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='23' fill='#e6ecff' text-anchor='start' font-weight='700'>Planned analysis stack</text>
+<text x='20' y='93' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Earlier diagram, redrawn; this is the plan, not the</text>
+<text x='20' y='114' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>analysed batch</text>
+<rect x='90.0' y='147' width='300' height='47' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-width='1.6'/>
+<text x='240.0' y='179.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Phone camera</text>
+<defs><marker id='m4ecdc4' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker></defs>
+<path d='M240.0,197.0 L240.0,219.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<rect x='90.0' y='222' width='300' height='92' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='240.0' y='254.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Cellpose3</text>
+<text x='240.0' y='276.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Restore / denoise</text>
+<polygon points='197.6,287.5 203.3,293.1 197.6,298.8 192.0,293.1' fill='none' stroke='#a78bfa' stroke-width='1.5'/><text x='209.2' y='299.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15.0' fill='#a78bfa' text-anchor='start' font-weight='800'>DECLARED</text>
+<path d='M240.0,317.0 L240.0,339.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<polygon points='240,342 350,394 240,446 130,394' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='240.0' y='399.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Image type</text>
+<defs><marker id='mffcf5c' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#ffcf5c'/></marker></defs>
+<path d='M240.0,448.0 L240.0,458.0 L127.0,458.0 L127.0,487.0' fill='none' stroke='#ffcf5c' stroke-width='2' marker-end='url(#mffcf5c)'></path>
+<path d='M240.0,448.0 L240.0,458.0 L353.0,458.0 L353.0,487.0' fill='none' stroke='#ffcf5c' stroke-width='2' marker-end='url(#mffcf5c)'></path>
+<text x='24' y='506' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='800'>MICROSCOPY</text>
+<rect x='20' y='528' width='214.0' height='92' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='127.0' y='560.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>YeastSAM</text>
+<text x='127.0' y='582.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Cell segmentation</text>
+<polygon points='84.6,593.5 90.3,599.1 84.6,604.8 79.0,599.1' fill='none' stroke='#a78bfa' stroke-width='1.5'/><text x='96.2' y='605.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15.0' fill='#a78bfa' text-anchor='start' font-weight='800'>DECLARED</text>
+<path d='M127.0,623.0 L127.0,645.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<rect x='20' y='648' width='214.0' height='92' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='127.0' y='680.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Morphometry</text>
+<text x='127.0' y='702.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>size, budding index</text>
+<polygon points='84.6,713.5 90.3,719.1 84.6,724.8 79.0,719.1' fill='none' stroke='#a78bfa' stroke-width='1.5'/><text x='96.2' y='725.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15.0' fill='#a78bfa' text-anchor='start' font-weight='800'>DECLARED</text>
+<text x='250.0' y='506' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='800'>MACRO PETRI</text>
+<rect x='246.0' y='528' width='214.0' height='92' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='353.0' y='560.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>OpenCV</text>
+<text x='353.0' y='582.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Turbidity + colony</text>
+<polygon points='310.6,593.5 316.3,599.1 310.6,604.8 305.0,599.1' fill='none' stroke='#a78bfa' stroke-width='1.5'/><text x='322.2' y='605.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15.0' fill='#a78bfa' text-anchor='start' font-weight='800'>DECLARED</text>
+<path d='M353.0,623.0 L353.0,645.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<rect x='246.0' y='648' width='214.0' height='92' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='353.0' y='680.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>CIELAB -&gt; OD600</text>
+<text x='353.0' y='702.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Viability / HSV</text>
+<polygon points='310.6,713.5 316.3,719.1 310.6,724.8 305.0,719.1' fill='none' stroke='#a78bfa' stroke-width='1.5'/><text x='322.2' y='725.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15.0' fill='#a78bfa' text-anchor='start' font-weight='800'>DECLARED</text>
+<path d='M127.0,743.0 L127.0,762.0 L240.0,762.0 L240.0,781.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M353.0,743.0 L353.0,762.0 L240.0,762.0 L240.0,781.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<rect x='90.0' y='784' width='300' height='92' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='240.0' y='816.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>AMiGA</text>
+<text x='240.0' y='838.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Growth curves</text>
+<polygon points='197.6,849.5 203.3,855.1 197.6,860.8 192.0,855.1' fill='none' stroke='#a78bfa' stroke-width='1.5'/><text x='209.2' y='861.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15.0' fill='#a78bfa' text-anchor='start' font-weight='800'>DECLARED</text>
+<path d='M240.0,879.0 L240.0,901.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<rect x='90.0' y='904' width='300' height='92' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='240.0' y='936.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>LME + ANOVA</text>
+<text x='240.0' y='958.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Statistics</text>
+<polygon points='197.6,969.5 203.3,975.1 197.6,980.8 192.0,975.1' fill='none' stroke='#a78bfa' stroke-width='1.5'/><text x='209.2' y='981.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15.0' fill='#a78bfa' text-anchor='start' font-weight='800'>DECLARED</text>
+<path d='M240.0,999.0 L240.0,1021.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<rect x='90.0' y='1024' width='300' height='47' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='240.0' y='1056.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Results</text>
+<text x='20' y='1101' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Planned tools as drawn earlier. The analysed batch used</text>
+<text x='20' y='1122' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>cyto2 cell count, texture occupancy and blind LLM scoring</text>
+<text x='20' y='1143' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(see Analysis flow).</text>
+</svg>

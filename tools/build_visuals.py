@@ -12,6 +12,7 @@ Output (English and Russian twin for every picture)
     guide/assets/diagrams/timeline.{en,ru}.svg            plan (old diagram) vs what the repository records
     guide/assets/diagrams/ecosystem-flow.{en,ru}.svg      what this study depends on and what depends on it
     guide/assets/icons/*.svg                              navigation icons
+    guide/assets/*/NAME-mobile.{en,ru}.svg                portrait phone twin of each figure above (tools/mobile_visuals.py)
 
 Every number printed on a picture comes from tools/facts.py (computed from the repository at build
 time). Every date on the timeline is checked against the repository text or git history it is taken from,
@@ -814,6 +815,8 @@ def main():
         write("guide/assets/diagrams/patent-connection.%s.svg" % lang, patent(lang))
     for name, (col, body, title) in ICONS.items():
         write("guide/assets/icons/%s.svg" % name, icon(col, body, title))
+    import mobile_visuals  # phone twins of the figures above, drawn from the same dictionaries and facts
+    mobile_visuals.main()
 
 
 if __name__ == "__main__":

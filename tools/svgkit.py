@@ -139,21 +139,22 @@ class Canvas:
             self.o.append(text(x + 16, y + 28, label, FS_KICKER, color if color != LINE else MUTED, "start", 800, 0.6, w - 32))
 
     def box(self, x, y, w, title=None, lines=(), status=(), stroke=TEAL, h=None, title_size=15, pad=14,
-            fill=PANEL, center=False, valign="middle"):
+            fill=PANEL, center=False, valign="middle", body_size=FS_SMALL, status_size=FS_SMALL):
         """A card. `lines` are muted body lines (auto-wrapped), `status` is a list of (text, colour)
         written in bold. With a fixed `h`, content is centred vertically unless valign="top".
-        `center=True` centres text horizontally. Returns (x, y, w, h) so arrows can attach to it."""
+        `center=True` centres text horizontally. `body_size` / `status_size` default to FS_SMALL (the phone variants
+        pass larger sizes). Returns (x, y, w, h) so arrows can attach to it."""
         inner = w - 2 * pad
         rows = []
         if title:
             for ln in wrap(title, title_size, inner, True):
                 rows.append((ln, title_size, INK, 700, title_size + 7))
         for body in lines:
-            for ln in wrap(body, FS_SMALL, inner):
-                rows.append((ln, FS_SMALL, MUTED, 400, FS_SMALL + 7))
+            for ln in wrap(body, body_size, inner):
+                rows.append((ln, body_size, MUTED, 400, body_size + 7))
         for st, col in status:
-            for ln in wrap(st, FS_SMALL, inner, True):
-                rows.append((ln, FS_SMALL, col, 800, FS_SMALL + 8))
+            for ln in wrap(st, status_size, inner, True):
+                rows.append((ln, status_size, col, 800, status_size + 8))
         need = pad + sum(r[4] for r in rows) + pad - 4
         if h is None:
             h = need

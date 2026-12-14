@@ -27,4 +27,5 @@
 | <img src="assets/icons/ethics.svg" width="30" alt="иконка: этика"> | [Этика, ИС и безопасность](ETHICS.ru.md) | классификация, статус ИС, поддержка, контакты, лицензия, отказ от ответственности |
 | <img src="assets/icons/glossary.svg" width="30" alt="иконка: глоссарий"> | [Глоссарий](GLOSSARY.ru.md) | термины статистики, анализа изображений, AI-метода, биологии и дизайна |
 | <img src="assets/icons/figures.svg" width="30" alt="иконка: рисунки"> | [Рисунки](FIGURES.ru.md) | все схемы, графики и фотографии репозитория |
+| <img src="assets/icons/navigation.svg" width="30" alt="иконка: проверка на телефоне"> | [Проверка на телефоне](PHONE_CHECK.ru.md) | как страницы устроены для телефона, что открыть и на что смотреть |
 | <img src="assets/icons/archive.svg" width="30" alt="иконка: архив"> | [Архивный README](../archive/README_2026-11-19_pre-showcase.md) | прежняя главная страница без изменений |
