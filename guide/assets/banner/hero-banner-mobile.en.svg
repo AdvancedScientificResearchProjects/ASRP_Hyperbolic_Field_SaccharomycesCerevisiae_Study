@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 628" width="480" height="628" role="img" aria-labelledby="t d">
+<title id="t">Hyperbolic Field × Yeast</title>
+<desc id="d">Generated illustration, not a screenshot. Left: four bars, mean cells per 100x microscope field in cycles 2 and 3 (control 112, channel 17 205, channel 19 118, channel 21 88), a preliminary density result. Right: the title, a one-line question and three figures computed from the repository: 990 microscopy images, 3 experiment cycles, 11 registered hypotheses.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='628' rx='18' fill='url(#bg)'/>
+
+<text x='20' y='32' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='700'>PUBLIC REPO · RESULTS PRELIMINARY</text>
+<text x='20' y='64' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>SACCHAROMYCES CEREVISIAE STUDY</text>
+<text x='20' y='106' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='30' fill='#e6ecff' text-anchor='start' font-weight='800'>Hyperbolic Field × Yeast</text>
+<text x='20' y='142' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#8ea0d6' text-anchor='start' font-weight='400'>Does a structured field change how yeast</text>
+<text x='20' y='166' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='18' fill='#8ea0d6' text-anchor='start' font-weight='400'>divides? One imaging batch so far</text>
+<text x='20' y='204' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>mean cells per 100× field, cycles 2–3</text>
+<line x1='30' y1='394' x2='450' y2='394' stroke='#2a3b78' stroke-width='1.5'/>
+<rect x='36.0' y='315.9' width='90.0' height='78.1' rx='6' fill='#8ea0d6' fill-opacity='0.85'/>
+<text x='81.0' y='307.9' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>112</text>
+<text x='81.0' y='416' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='600'>CH0</text>
+<rect x='142.0' y='251.0' width='90.0' height='143.0' rx='6' fill='#4ecdc4' fill-opacity='0.85'/>
+<text x='187.0' y='243.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>205</text>
+<text x='187.0' y='416' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='600'>CH17</text>
+<rect x='248.0' y='311.7' width='90.0' height='82.3' rx='6' fill='#a78bfa' fill-opacity='0.85'/>
+<text x='293.0' y='303.7' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>118</text>
+<text x='293.0' y='416' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='600'>CH19</text>
+<rect x='354.0' y='332.6' width='90.0' height='61.4' rx='6' fill='#ffa657' fill-opacity='0.85'/>
+<text x='399.0' y='324.6' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>88</text>
+<text x='399.0' y='416' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='600'>CH21</text>
+<rect x='20' y='438' width='124.8' height='34' rx='17' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.4'/>
+<text x='82.4' y='460' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>990 images</text>
+<rect x='20' y='482' width='193.5' height='34' rx='17' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.4'/>
+<text x='116.7' y='504' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>3 experiment cycles</text>
+<rect x='20' y='526' width='148.5' height='34' rx='17' fill='#0b1430' stroke='#34d399' stroke-width='1.4'/>
+<text x='94.3' y='548' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>11 hypotheses</text>
+<text x='20' y='580' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>first analysed batch; fermentation kinetics not yet</text>
+<text x='20' y='601' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>measured</text>
+</svg>

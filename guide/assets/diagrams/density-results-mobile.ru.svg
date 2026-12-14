@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 968" width="480" height="968" role="img" aria-labelledby="t d">
+<title id="t">Плотность по каналам: цикл 1 обратный</title>
+<desc id="d">Слева: средний счёт клеток на поле 100×, циклы 2 и 3 вместе, сегментация cyto2: контроль 112 (n 82), CH17 205 (+83 процентов, n 112), CH19 118 (+5 процентов, n 110), CH21 88 (−21 процентов, n 94). Справа: цикл 1, только занятость, доля снимка, занятая клетками: контроль 0.141, CH17 0.189, CH19 0.134, CH21 0.246; CH21 самый плотный (+74 процентов), обратно циклам 2 и 3. CH17 первый, CH21 последний в обоих циклах со счётом.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='968' rx='18' fill='url(#bg)'/>
+
+<text x='20' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>РЕЗУЛЬТАТЫ ПОКА</text>
+<text x='20' y='64' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='23' fill='#e6ecff' text-anchor='start' font-weight='700'>Плотность по каналам: цикл 1</text>
+<text x='20' y='93' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='23' fill='#e6ecff' text-anchor='start' font-weight='700'>обратный</text>
+<text x='20' y='122' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Предварительно: N = 2 цикла со счётом, только</text>
+<text x='20' y='143' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>описательно</text>
+<rect x='20' y='176' width='440' height='331' rx='14' fill='#0b1430' stroke='#6f9bff'/>
+<text x='36' y='206' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#6f9bff' text-anchor='start' font-weight='800'>СЧЁТ КЛЕТОК, 100×, ЦИКЛЫ 2–3</text>
+<line x1='48' y1='402' x2='432' y2='402' stroke='#2a3b78' stroke-width='1.5'/>
+<rect x='54.0' y='323.9' width='81.0' height='78.1' rx='6' fill='#8ea0d6' fill-opacity='0.85'/>
+<text x='94.5' y='315.9' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>112</text>
+<text x='94.5' y='424' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='600'>CH0</text>
+<rect x='151.0' y='259.0' width='81.0' height='143.0' rx='6' fill='#4ecdc4' fill-opacity='0.85'/>
+<text x='191.5' y='251.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>205</text>
+<text x='191.5' y='424' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='600'>CH17</text>
+<rect x='248.0' y='319.7' width='81.0' height='82.3' rx='6' fill='#a78bfa' fill-opacity='0.85'/>
+<text x='288.5' y='311.7' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>118</text>
+<text x='288.5' y='424' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='600'>CH19</text>
+<rect x='345.0' y='340.6' width='81.0' height='61.4' rx='6' fill='#ffa657' fill-opacity='0.85'/>
+<text x='385.5' y='332.6' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>88</text>
+<text x='385.5' y='424' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='600'>CH21</text>
+<text x='36' y='450' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='600'>По циклам (CH0 / CH17 / CH19 / CH21):</text>
+<text x='36' y='471' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>цикл 2: 95 / 226 / 94 / 64</text>
+<text x='36' y='492' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>цикл 3: 128 / 191 / 137 / 109</text>
+<rect x='20' y='521' width='440' height='310' rx='14' fill='#0b1430' stroke='#6f9bff'/>
+<text x='36' y='551' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#6f9bff' text-anchor='start' font-weight='800'>ЦИКЛ 1: ЗАНЯТОСТЬ, ОБРАТНЫЙ ПОРЯДОК</text>
+<line x1='48' y1='747' x2='432' y2='747' stroke='#2a3b78' stroke-width='1.5'/>
+<rect x='54.0' y='668.7' width='81.0' height='78.3' rx='6' fill='#8ea0d6' fill-opacity='0.85'/>
+<text x='94.5' y='660.7' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>0.141</text>
+<text x='94.5' y='769' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='600'>CH0</text>
+<rect x='151.0' y='642.0' width='81.0' height='105.0' rx='6' fill='#4ecdc4' fill-opacity='0.85'/>
+<text x='191.5' y='634.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>0.189</text>
+<text x='191.5' y='769' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='600'>CH17</text>
+<rect x='248.0' y='672.6' width='81.0' height='74.4' rx='6' fill='#a78bfa' fill-opacity='0.85'/>
+<text x='288.5' y='664.6' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>0.134</text>
+<text x='288.5' y='769' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='600'>CH19</text>
+<rect x='345.0' y='610.3' width='81.0' height='136.7' rx='6' fill='#ffa657' fill-opacity='0.85'/>
+<text x='385.5' y='602.3' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>0.246</text>
+<text x='385.5' y='769' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='600'>CH21</text>
+<text x='36' y='795' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Занятость = доля снимка, занятая клетками.</text>
+<text x='36' y='816' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>CH21 здесь +74% к контролю; CH17 лишь +34%.</text>
+<text x='20' y='857' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Те же пиксели, три метода согласуются по кадрам</text>
+<text x='20' y='878' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>(rho 0,81–0,89), но это не независимая репликация.</text>
+<text x='20' y='899' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Источник:</text>
+<text x='20' y='920' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>reports/2026-06-09_density-analysis/report_ru.md;</text>
+<text x='20' y='941' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>числа пересчитаны из results/cv_analysis/*.csv.</text>
+</svg>

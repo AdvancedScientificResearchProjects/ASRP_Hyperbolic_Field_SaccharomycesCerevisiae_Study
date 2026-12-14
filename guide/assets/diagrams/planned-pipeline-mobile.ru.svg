@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1235" width="480" height="1235" role="img" aria-labelledby="t d">
+<title id="t">Планируемый стек анализа</title>
+<desc id="d">Перерисовано с прежней схемы charts/mermaid/root_2.png. Снимок с камеры телефона восстанавливается Cellpose3, затем выбор типа изображения разводит потоки. Микроскопия идёт в сегментацию клеток YeastSAM и морфометрию (размер, индекс почкования). Макро чашки Петри идёт в мутность и колонии OpenCV, затем CIELAB в OD600 и жизнеспособность HSV. Обе ветви ведут к кривым роста AMiGA, затем к статистике LME и ANOVA и к результатам.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='1235' rx='18' fill='url(#bg)'/>
+
+<text x='20' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>ПЛАН СТЕКА · ПЕРЕРИСОВАНО</text>
+<text x='20' y='64' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='23' fill='#e6ecff' text-anchor='start' font-weight='700'>Планируемый стек анализа</text>
+<text x='20' y='93' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Прежняя схема, перерисована; это план, а не</text>
+<text x='20' y='114' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>проанализированная серия</text>
+<rect x='90.0' y='147' width='300' height='47' rx='12' fill='#0b1430' stroke='#8ea0d6' stroke-width='1.6'/>
+<text x='240.0' y='179.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Камера телефона</text>
+<defs><marker id='m4ecdc4' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker></defs>
+<path d='M240.0,197.0 L240.0,219.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<rect x='90.0' y='222' width='300' height='92' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='240.0' y='254.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Cellpose3</text>
+<text x='240.0' y='276.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Шумоподавление</text>
+<polygon points='197.6,287.5 203.3,293.1 197.6,298.8 192.0,293.1' fill='none' stroke='#a78bfa' stroke-width='1.5'/><text x='209.2' y='299.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15.0' fill='#a78bfa' text-anchor='start' font-weight='800'>ЗАЯВЛЕНО</text>
+<path d='M240.0,317.0 L240.0,339.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<polygon points='240,342 350,394 240,446 130,394' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='240.0' y='389.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>Тип</text>
+<text x='240.0' y='408.5' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='middle' font-weight='700'>изображения</text>
+<defs><marker id='mffcf5c' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#ffcf5c'/></marker></defs>
+<path d='M240.0,448.0 L240.0,458.0 L127.0,458.0 L127.0,487.0' fill='none' stroke='#ffcf5c' stroke-width='2' marker-end='url(#mffcf5c)'></path>
+<path d='M240.0,448.0 L240.0,458.0 L353.0,458.0 L353.0,487.0' fill='none' stroke='#ffcf5c' stroke-width='2' marker-end='url(#mffcf5c)'></path>
+<text x='24' y='506' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='800'>МИКРОСКОПИЯ</text>
+<rect x='20' y='528' width='214.0' height='114' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='127.0' y='560.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>YeastSAM</text>
+<text x='127.0' y='582.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Сегментация клеток</text>
+<polygon points='84.6,593.5 90.3,599.1 84.6,604.8 79.0,599.1' fill='none' stroke='#a78bfa' stroke-width='1.5'/><text x='96.2' y='605.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15.0' fill='#a78bfa' text-anchor='start' font-weight='800'>ЗАЯВЛЕНО</text>
+<path d='M127.0,645.0 L127.0,667.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<rect x='20' y='670' width='214.0' height='114' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='127.0' y='702.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Морфометрия</text>
+<text x='127.0' y='724.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>размер, индекс</text>
+<text x='127.0' y='746.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>почкования</text>
+<polygon points='84.6,757.5 90.3,763.1 84.6,768.8 79.0,763.1' fill='none' stroke='#a78bfa' stroke-width='1.5'/><text x='96.2' y='769.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15.0' fill='#a78bfa' text-anchor='start' font-weight='800'>ЗАЯВЛЕНО</text>
+<text x='250.0' y='506' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='800'>МАКРО ЧАШКА</text>
+<rect x='246.0' y='528' width='214.0' height='114' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='353.0' y='560.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>OpenCV</text>
+<text x='353.0' y='582.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Мутность + колонии</text>
+<polygon points='310.6,593.5 316.3,599.1 310.6,604.8 305.0,599.1' fill='none' stroke='#a78bfa' stroke-width='1.5'/><text x='322.2' y='605.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15.0' fill='#a78bfa' text-anchor='start' font-weight='800'>ЗАЯВЛЕНО</text>
+<path d='M353.0,645.0 L353.0,667.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<rect x='246.0' y='670' width='214.0' height='114' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='353.0' y='702.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>CIELAB -&gt; OD600</text>
+<text x='353.0' y='724.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Жизнеспособность HSV</text>
+<polygon points='310.6,735.5 316.3,741.1 310.6,746.8 305.0,741.1' fill='none' stroke='#a78bfa' stroke-width='1.5'/><text x='322.2' y='747.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15.0' fill='#a78bfa' text-anchor='start' font-weight='800'>ЗАЯВЛЕНО</text>
+<path d='M127.0,787.0 L127.0,806.0 L240.0,806.0 L240.0,825.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M353.0,787.0 L353.0,806.0 L240.0,806.0 L240.0,825.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<rect x='90.0' y='828' width='300' height='92' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='240.0' y='860.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>AMiGA</text>
+<text x='240.0' y='882.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Кривые роста</text>
+<polygon points='197.6,893.5 203.3,899.1 197.6,904.8 192.0,899.1' fill='none' stroke='#a78bfa' stroke-width='1.5'/><text x='209.2' y='905.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15.0' fill='#a78bfa' text-anchor='start' font-weight='800'>ЗАЯВЛЕНО</text>
+<path d='M240.0,923.0 L240.0,945.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<rect x='90.0' y='948' width='300' height='92' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='240.0' y='980.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>LME + ANOVA</text>
+<text x='240.0' y='1002.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='middle' font-weight='400'>Статистика</text>
+<polygon points='197.6,1013.5 203.3,1019.1 197.6,1024.8 192.0,1019.1' fill='none' stroke='#a78bfa' stroke-width='1.5'/><text x='209.2' y='1025.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15.0' fill='#a78bfa' text-anchor='start' font-weight='800'>ЗАЯВЛЕНО</text>
+<path d='M240.0,1043.0 L240.0,1065.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<rect x='90.0' y='1068' width='300' height='47' rx='12' fill='#0b1430' stroke='#34d399' stroke-width='1.6'/>
+<text x='240.0' y='1100.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='middle' font-weight='700'>Результаты</text>
+<text x='20' y='1145' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Планируемые инструменты как на схеме.</text>
+<text x='20' y='1166' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Проанализированная серия использовала счёт клеток</text>
+<text x='20' y='1187' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>cyto2, занятость текстуры и слепую оценку LLM (см.</text>
+<text x='20' y='1208' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Поток анализа).</text>
+</svg>
