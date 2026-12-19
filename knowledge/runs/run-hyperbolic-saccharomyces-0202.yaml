@@ -1,0 +1,20 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-saccharomyces-0202
+date: '2026-12-07'
+corner: hyperbolic-saccharomyces
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.0
+inputs:
+- path: knowledge/_parts/p2-density-results.yaml
+  sha256: b2dcb1f8b470d6928768a4f1b22350c7f15b4862b21247918cc3ad8222a4e4b5
+outputs:
+- path: knowledge/_parts/p2-density-results.yaml
+  sha256: f078ebc722b3c9c95cf30d44bc1c625913dfd418abc383a8a073987b2bb8824e
+counts:
+  sources: 0
+  findings: 59
+notes: Part p2-density-results. Mechanical check by script (59 pass, 0 fail). Semantic pass on 59;
+  wording fixed on 11 findings, evidence added on 13. E2 for 5 count findings after tools/facts.py
+  reproduced the means. record_status stays stated (own sources are not stored under knowledge/files).

@@ -1,0 +1,38 @@
+standard: asrp-knowledge/1.1
+run_id: run-hyperbolic-saccharomyces-1001
+date: '2026-12-07'
+corner: hyperbolic-saccharomyces
+step: sources
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-sources-appraisal/1.1
+inputs:
+- path: knowledge/findings.yaml
+  sha256: 3444caad4cf759108e01618f0226a1a97e6799f562e8a2e4b402af2b407a242f
+- path: knowledge/sources.yaml
+  sha256: 7c2b228c9959e7ce76d0ecff68ec6a55c57a463eced63128a58fb9bed5ece8f0
+- path: knowledge/argument.yaml
+  sha256: 19e66e56e93fac1fb9920d9ff226355f40be047bb1160e2f84db11d2eec498af
+- path: knowledge/files/august2019/paper.txt
+  sha256: 59a8b990ae4d268df81220ec5f14f7b957226278e37a64365f8ee05f4eacff46
+- path: knowledge/files/kthiri2019/paper.txt
+  sha256: d8a94f189e5488ebe3aec7ce405caeb84f41fcb62a88835621ee162e6ae42b37
+- path: knowledge/files/sladicekova2021/paper.txt
+  sha256: 1eb2356607c8820e66981117ccb7f6715e477f142835c5f2c08894f109d3776b
+- path: knowledge/files/pachitariu2022cellpose2/paper.txt
+  sha256: f94aa7adf6384599faaa2b6f08cc0e33ae0f46cfda95906821a0926521d040c3
+- path: knowledge/files/stringer2025cellpose3/paper.txt
+  sha256: fce41c1e909779dd16ab97e953f6053c6a97dd7e4d8b3224487f816eaad1dd14
+outputs:
+- path: knowledge/sources.yaml
+  sha256: ad9c1ea18f512738510a354f2a1f5b885a92544f0090d2d60d7137c53836c6ad
+counts:
+  stored_full_texts: 0
+  reappraised_full_text: 5
+  newly_appraised: 11
+  followups_added: 0
+  full_text_basis: 5
+  abstract_basis: 5
+  metadata_basis: 1
+  findings_upgraded_to_source_text: 0
+notes: 'No new full texts: the fetch record list was empty. Of the 11 unappraised priority sources, 5 have stored full text (august2019, kthiri2019, sladicekova2021, pachitariu2022cellpose2, stringer2025cellpose3) and were appraised on it; 5 were appraised from the PubMed abstract (nosek2018, gos1997, novak2007, ruizgomez2004, schmidtglenewinkel2014); the patent application has metadata only. Fidelity: overstated for august2019, stringer2025cellpose3, schmidtglenewinkel2014; matches for 6; not-checked for the patent. Follow-up list was empty, so no follow-up was written. No finding changed.'

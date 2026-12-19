@@ -1,0 +1,20 @@
+run_id: run-hyperbolic-saccharomyces-0201
+date: '2026-12-07'
+corner: hyperbolic-saccharomyces
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.0
+inputs:
+- path: knowledge/_parts/p1-thesis-readme.yaml
+  sha256: 2ef0365a95275a539c6aecd1f696bafabecc73700962810586213664390921bd
+- path: README.md
+  sha256: 02209f684755f06a4f25978a8d5953fc1e1da05f72203e31d0bbe30bf0243835
+- path: knowledge/sources.yaml
+  sha256: 899d886a5dd3bd43f9fc6ba8a478d71ea767da42154296ea3eaa100f16eab540
+outputs:
+- path: knowledge/_parts/p1-thesis-readme.yaml
+  sha256: d767c09c5a5097de5b476f187fef920beba13faf1b0de32d812f72cb84d785a3
+counts:
+  findings: 47
+notes: Part p1-thesis-readme. 47 mechanical pass, 47 semantic pass. Edits - claims about the study's own sentences reworded to "The study states"; ch19-count-control retyped observation and softened; ch19 cell-area gained a second quote; no-published-article scope note. No record_status or evidence_level raised.

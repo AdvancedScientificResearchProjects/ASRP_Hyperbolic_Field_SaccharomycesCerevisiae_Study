@@ -1,0 +1,14 @@
+standard: asrp-knowledge/1.0
+run_id: run-hyperbolic-saccharomyces-0205
+date: '2026-12-07'
+corner: hyperbolic-saccharomyces
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.0
+inputs:
+- path: knowledge/_parts/p5-notes-pseudorep.yaml
+  sha256: d6dbdf9d97225dfa45a4ebdba7cdbd176d5bdbb10b5d4c2e61a2578d7a0b6586
+outputs:
+- path: knowledge/_parts/p5-notes-pseudorep.yaml
+  sha256: 60f9ac80710b06c83e4cdfce8e2fc0f231b5543f1fbfe6e51dac57253efdd908
