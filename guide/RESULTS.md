@@ -13,28 +13,34 @@
 **What was analysed.** The first imaging batch: <!--n:llm_fields-->920<!--/n--> fields scored by a blind LLM, <!--n:count_fields-->398<!--/n--> fields counted by cyto2 and <!--n:occupancy_fields-->972<!--/n--> fields scored for occupancy, from cycles 001–003 (<!--n:images_total-->990<!--/n--> images in all). The density of yeast cells differs by channel in the two cycles that have counts: **CH17 is the densest, CH21 falls below control, CH19 matches control by count.** The study's own verdict is *a directional signal in cycles 2–3, not yet a reproducible effect*: cycle 1 reverses the order, the cell counts rest on two cycles, and the p-values are descriptive.
 
 <div align="center">
-<a href="assets/diagrams/density-results.en.svg"><img src="assets/diagrams/density-results.en.svg" width="100%" alt="Left: mean cells per 100x field in cycles 2 and 3, control 112, CH17 205, CH19 118, CH21 88. Right: cycle 1 occupancy, control 0.141, CH17 0.189, CH19 0.134, CH21 0.246, the reverse order"></a>
+<a href="assets/diagrams/density-results.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/density-results-mobile.en.svg"><img src="assets/diagrams/density-results.en.svg" width="100%" alt="Left: mean cells per 100x field in cycles 2 and 3, control 112, CH17 205, CH19 118, CH21 88. Right: cycle 1 occupancy, control 0.141, CH17 0.189, CH19 0.134, CH21 0.246, the reverse order"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Left: mean cell count per 100x field, cycles 2 and 3 pooled, cyto2 segmentation: control 112 (n 82), CH17 205 (+83 percent, n 112), CH19 118 (+5 percent, n 110), CH21 88 (−21 percent, n 94). Right: cycle 1, occupancy only, the fraction of the image covered by cells: control 0.141, CH17 0.189, CH19 0.134, CH21 0.246; CH21 is the densest (+74 percent), the opposite of cycles 2 and 3. CH17 ranks first and CH21 last in both cycles that have counts.
+
+</details>
 </div>
 
 ### Comparative results
 
-| Parameter | Control (CH0) | CH17 | CH19 | CH21 |
-|---|:---:|:---:|:---:|:---:|
-| **Cell count 100×** | <!--n:mean_ch0-->112<!--/n--> | **<!--n:mean_ch17-->205<!--/n--> (<!--n:pct_ch17-->+83<!--/n-->%)** | <!--n:mean_ch19-->118<!--/n--> (<!--n:pct_ch19-->+5<!--/n-->%) | **<!--n:mean_ch21-->88<!--/n--> (<!--n:pct_ch21-->−21<!--/n-->%)** |
-| **vs control (×)** | 1.0× | **≈1.6–1.8×** | ≈1.05× | ≈0.79× |
-| **Occupancy rank (cycles 2–3)** | mid | **1st** | 2nd | **4th (lowest)** |
-| **Cell area 100×** | baseline | −12.7% (p≈6e-11 = 0.00000000006, the chance probability) | −7.6% (p≈6e-5 = 0.00006) | −6.1% (p≈4e-3 = 0.004) |
-| **Cell shape (elongation)** | baseline | n.s. (not significant) | rounder, not thinner | n.s. (not significant) |
+| Parameter | Control (CH0) · CH17 · CH19 · CH21 |
+|---|---|
+| **Cell count 100×** | *Control (CH0):* <!--n:mean_ch0-->112<!--/n--><br>*CH17:* **<!--n:mean_ch17-->205<!--/n--> (<!--n:pct_ch17-->+83<!--/n-->%)**<br>*CH19:* <!--n:mean_ch19-->118<!--/n--> (<!--n:pct_ch19-->+5<!--/n-->%)<br>*CH21:* **<!--n:mean_ch21-->88<!--/n--> (<!--n:pct_ch21-->−21<!--/n-->%)** |
+| **vs control (×)** | *Control (CH0):* 1.0×<br>*CH17:* **≈1.6–1.8×**<br>*CH19:* ≈1.05×<br>*CH21:* ≈0.79× |
+| **Occupancy rank (cycles 2–3)** | *Control (CH0):* mid<br>*CH17:* **1st**<br>*CH19:* 2nd<br>*CH21:* **4th (lowest)** |
+| **Cell area 100×** | *Control (CH0):* baseline<br>*CH17:* −12.7% (p≈6e-11 = 0.00000000006, the chance probability)<br>*CH19:* −7.6% (p≈6e-5 = 0.00006)<br>*CH21:* −6.1% (p≈4e-3 = 0.004) |
+| **Cell shape (elongation)** | *Control (CH0):* baseline<br>*CH17:* n.s. (not significant)<br>*CH19:* rounder, not thinner<br>*CH21:* n.s. (not significant) |
 
 Fields counted per channel: <!--n:n_ch0-->82<!--/n--> (control), <!--n:n_ch17-->112<!--/n--> (CH17), <!--n:n_ch19-->110<!--/n--> (CH19), <!--n:n_ch21-->94<!--/n--> (CH21). These numbers were recomputed for this page from `results/cv_analysis/white_counts.csv` joined to `data/photos/journal-mapping.csv`; they reproduce the report. That checks the arithmetic and the join, not the imaging itself.
 
 ### Key findings
 
-| Channel | Effect | Interpretation |
-|---|---|---|
-| **CH17** | +83% cell count, ≈1.6–1.8× control, densest in every method (cycles 2–3, 100×) | Strongest growth enhancer in these two cycles |
-| **CH21** | −21% cell count, below control, sparsest in every method | Deceleration, as predicted, but cycle 1 reverses this |
-| **CH19** | ≈ control by count (EXPECTED, not a null); cells ~7.6% smaller in area (p≈6e-5) but so are all field channels, and NOT more elongated (rounder if anything); budding flat | The thinner or faster-division hypothesis is NOT supported on this endpoint batch; it needs time-lapse and per-cell morphometry |
+| Channel | Effect · Interpretation |
+|---|---|
+| **CH17** | *Effect:* +83% cell count, ≈1.6–1.8× control, densest in every method (cycles 2–3, 100×)<br>*Interpretation:* Strongest growth enhancer in these two cycles |
+| **CH21** | *Effect:* −21% cell count, below control, sparsest in every method<br>*Interpretation:* Deceleration, as predicted, but cycle 1 reverses this |
+| **CH19** | *Effect:* ≈ control by count (EXPECTED, not a null); cells ~7.6% smaller in area (p≈6e-5) but so are all field channels, and NOT more elongated (rounder if anything); budding flat<br>*Interpretation:* The thinner or faster-division hypothesis is NOT supported on this endpoint batch; it needs time-lapse and per-cell morphometry |
 
 > **Caveat:** Preliminary. Two of three cycles agree; cycle 1 reverses the ordering; the data are pseudoreplicated and the p-values descriptive; the study itself asks for ≥5 cycles.
 
@@ -83,8 +89,8 @@ Full report: [EN](../reports/2026-06-09_density-analysis/report_en.md) | [RU](..
 
 ## Reports
 
-| # | Report | Date | Status | EN | RU |
-|:---:|---|:---:|:---:|:---:|:---:|
-| 1 | Density response to field exposure (triangulated CV + LLM) | 2026-06-09 | Complete | [EN](../reports/2026-06-09_density-analysis/report_en.md) | [RU](../reports/2026-06-09_density-analysis/report_ru.md) |
+| # | Report · Date · Status · EN · RU |
+|---|---|
+| 1 | *Report:* Density response to field exposure (triangulated CV + LLM)<br>*Date:* 2026-06-09<br>*Status:* Complete<br>*EN:* [EN](../reports/2026-06-09_density-analysis/report_en.md)<br>*RU:* [RU](../reports/2026-06-09_density-analysis/report_ru.md) |
 
 The experiment protocol is in [`reports/experiment_protocol_en.md`](../reports/experiment_protocol_en.md) ([RU](../reports/experiment_protocol_ru.md)).

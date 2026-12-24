@@ -12,18 +12,18 @@ These are inconsistencies and gaps found inside the repository. None has been fi
 
 ## Inconsistencies inside the repository
 
-| # | What does not agree | Where | What would settle it |
-|---|---|---|---|
-| 1 | The preregistration file contains an already-obtained result ("found: raises cell count ×1.6–1.8") and was first committed on 2026-06-10, after the data (2026-04-19 to 2026-04-22) and the density report; the earlier README of 2026-04-09 listed fermentation outcomes as primary, the file lists cell count, occupancy and LLM scoring | `OSF_PREREGISTRATION.md:33` | the frozen April text of the OSF page |
-| 2 | The README says the effect is "reproducible"; the report says "not yet a reproducible effect" | earlier README `README.md:402` against `reports/2026-06-09_density-analysis/report_en.md` (Conclusion) | the wording needs a decision; the report is the stricter source |
-| 3 | Stain strength is written as "0.1% MB + 0.01% sodium citrate" in the metrics table and as "0.1 mg/mL in 2% sodium citrate dihydrate" in the protocol | `README.md:100` against `README.md:231` and `reports/experiment_protocol_en.md` | the lab's actual recipe |
-| 4 | The journal note speaks of "acceleration of the 19th frequency" (in Russian) while the README states the channel numbers are control-software identifiers, not physical frequencies | `data/photos/journal-note.txt:5` against `README.md:681` | a statement from the hardware lead |
-| 5 | The combined group CH17+CH19 is in the README (H9 to H11, the design table) but not in the OSF file conditions, the journal mapping or the data; N = 25–50 matches five groups, the data has four | `README.md:187` | whether that arm was run |
-| 6 | `data/README.md` says 198 photos and 180 HEIC and that it does "NOT attribute photos", which contradicts `data/photos/README.md` (<!--n:images_total-->990<!--/n--> images) and the journal mapping | `data/README.md:44` | updating the data hub |
-| 7 | The pilot blind runs (24 images, three "analysts") presume a methylene-blue-type stain; the researcher later confirmed there was no stain | `results/llm_blind/blind_run_2.json:13` | marking the pilots as superseded |
-| 8 | The OSF registration title ("... Cell Dynamics and Morphology") differs from the README subtitle ("... Fermentation Dynamics") | `OSF_PREREGISTRATION.md` against `README.md:1` | which title is the registered one |
-| 9 | The README gives a hypothesis precedent for CH17 as "found in blue whale research"; nothing in the repository sources it | `README.md:204` | a citation |
-| 10 | "Randomized double-blind" is stated; blinding is applied at scoring only, channel attribution comes from a handwritten journal, and there is no randomisation record | `README.md:187`, `scripts/llm_analysis/prompts.py` | the randomisation log, if it exists |
+*# · What does not agree · Where · What would settle it*
+
+- **1**<br>*What does not agree:* The preregistration file contains an already-obtained result ("found: raises cell count ×1.6–1.8") and was first committed on 2026-06-10, after the data (2026-04-19 to 2026-04-22) and the density report; the earlier README of 2026-04-09 listed fermentation outcomes as primary, the file lists cell count, occupancy and LLM scoring<br>*Where:* `OSF_PREREGISTRATION.md:33`<br>*What would settle it:* the frozen April text of the OSF page
+- **2**<br>*What does not agree:* The README says the effect is "reproducible"; the report says "not yet a reproducible effect"<br>*Where:* earlier README `README.md:402` against `reports/2026-06-09_density-analysis/report_en.md` (Conclusion)<br>*What would settle it:* the wording needs a decision; the report is the stricter source
+- **3**<br>*What does not agree:* Stain strength is written as "0.1% MB + 0.01% sodium citrate" in the metrics table and as "0.1 mg/mL in 2% sodium citrate dihydrate" in the protocol<br>*Where:* `README.md:100` against `README.md:231` and `reports/experiment_protocol_en.md`<br>*What would settle it:* the lab's actual recipe
+- **4**<br>*What does not agree:* The journal note speaks of "acceleration of the 19th frequency" (in Russian) while the README states the channel numbers are control-software identifiers, not physical frequencies<br>*Where:* `data/photos/journal-note.txt:5` against `README.md:681`<br>*What would settle it:* a statement from the hardware lead
+- **5**<br>*What does not agree:* The combined group CH17+CH19 is in the README (H9 to H11, the design table) but not in the OSF file conditions, the journal mapping or the data; N = 25–50 matches five groups, the data has four<br>*Where:* `README.md:187`<br>*What would settle it:* whether that arm was run
+- **6**<br>*What does not agree:* `data/README.md` says 198 photos and 180 HEIC and that it does "NOT attribute photos", which contradicts `data/photos/README.md` (<!--n:images_total-->990<!--/n--> images) and the journal mapping<br>*Where:* `data/README.md:44`<br>*What would settle it:* updating the data hub
+- **7**<br>*What does not agree:* The pilot blind runs (24 images, three "analysts") presume a methylene-blue-type stain; the researcher later confirmed there was no stain<br>*Where:* `results/llm_blind/blind_run_2.json:13`<br>*What would settle it:* marking the pilots as superseded
+- **8**<br>*What does not agree:* The OSF registration title ("... Cell Dynamics and Morphology") differs from the README subtitle ("... Fermentation Dynamics")<br>*Where:* `OSF_PREREGISTRATION.md` against `README.md:1`<br>*What would settle it:* which title is the registered one
+- **9**<br>*What does not agree:* The README gives a hypothesis precedent for CH17 as "found in blue whale research"; nothing in the repository sources it<br>*Where:* `README.md:204`<br>*What would settle it:* a citation
+- **10**<br>*What does not agree:* "Randomized double-blind" is stated; blinding is applied at scoring only, channel attribution comes from a handwritten journal, and there is no randomisation record<br>*Where:* `README.md:187`, `scripts/llm_analysis/prompts.py`<br>*What would settle it:* the randomisation log, if it exists
 
 ## Things that need access outside the repository
 

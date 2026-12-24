@@ -23,7 +23,13 @@ All experimental materials, protocols, and data will be made available via the a
 **Where it stands.** Yeast cells were imaged under four conditions (a control and three emitter channels) in <!--n:cycles-->3<!--/n--> repeated experiments. In the two repeats that have cell counts, channel 17 shows more cells per field than control (<!--n:pct_ch17-->+83<!--/n-->%) and channel 21 fewer (<!--n:pct_ch21-->−21<!--/n-->%), and a blind AI scorer agrees on the ordering; the third repeat points the other way. The study calls this a preliminary directional signal, not a confirmed effect. Fermentation kinetics, viability and the channel 19 division-rate hypothesis have not been tested. A patent application is an IP claim, not validation of the field effect.
 
 <div align="center">
-<a href="assets/diagrams/programme-map.en.svg"><img src="assets/diagrams/programme-map.en.svg" width="100%" alt="Three cards: fermentation kinetics (registered primary track, no data, not done), viability stain (registered, first batch used none, pending), density imaging (990 images in 3 cycles, preliminary); below, the registered design of 11 hypotheses and five groups, of which the data holds four"></a>
+<a href="assets/diagrams/programme-map.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/programme-map-mobile.en.svg"><img src="assets/diagrams/programme-map.en.svg" width="100%" alt="Three cards: fermentation kinetics (registered primary track, no data, not done), viability stain (registered, first batch used none, pending), density imaging (990 images in 3 cycles, preliminary); below, the registered design of 11 hypotheses and five groups, of which the data holds four"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Three cards. Fermentation kinetics: the registered primary programme (gas production, turbidity and time to onset, indices FAI, FDI, FPI), no data in the repository, not done. Viability stain: methylene blue protocol registered; the first batch used no stain, pending. Density imaging: 990 microscopy images in 3 cycles, cell count and occupancy by channel, analysed and preliminary. Below, the registered design: 11 hypotheses, groups control, CH19, CH21, CH17 and CH17+CH19; the data holds four of the five groups.
+
+</details>
 </div>
 
 ## Registered versus analysed
@@ -33,27 +39,39 @@ The registered programme is fermentation kinetics: gas production, turbidity and
 ## Timeline
 
 <div align="center">
-<a href="assets/diagrams/timeline.en.svg"><img src="assets/diagrams/timeline.en.svg" width="100%" alt="Two lanes of eight events: the plan drawn in the earlier README (team assembled in March, OSF registration in April, irradiation in the second quarter of 2026, analysis and publication in the second half) and what the repository records (first commit 2026-03-28, photos from 2026-04-19, density report 2026-06-09, preregistration file first committed 2026-06-10, last change 2026-07-18)"></a>
+<a href="assets/diagrams/timeline.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/timeline-mobile.en.svg"><img src="assets/diagrams/timeline.en.svg" width="100%" alt="Two lanes of eight events: the plan drawn in the earlier README (team assembled in March, OSF registration in April, irradiation in the second quarter of 2026, analysis and publication in the second half) and what the repository records (first commit 2026-03-28, photos from 2026-04-19, density report 2026-06-09, preregistration file first committed 2026-06-10, last change 2026-07-18)"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Two lanes of eight events, in order, not to scale. Lane one, the plan drawn in the old README: Mar 28 Team assembled, protocol defined; Mar 29 Emitter upgrade 0.7 W to 60 W / 144 W; Mar 31 Microscopy and staining validated; Apr 4 OSF preregistration submitted; Apr 7 OSF registration accepted; Q2 2026 Irradiation experiments begin; Q3–Q4 2026 Data collection and CV analysis; Q3–Q4 2026 Publication preparation. Lane two, what the repository records: 2026-03-28 Repository created (first commit); 2026-04-04 OSF project osf.io/vxkum registered; 2026-04-19 First photos observed (198 dated, to 2026-04-22); 2026-05-06 Photo hub and manifest added to the repository; 2026-06-09 Density report v2: preliminary signal; 2026-06-10 Preregistration file first committed, results already in it; 2026-07-18 Last change: README aligned to the house template; 2026-11-19 Showcase restructuring (this change).
+
+</details>
 </div>
 
 The upper lane is the plan as the earlier README drew it (`charts/mermaid/root_3.png`, still in the repository). The lower lane is what git history and the files record; each date was checked against its source when the picture was built. The plan places irradiation experiments in the second quarter of 2026 and data collection in the second half; the repository holds photographs dated <!--n:date_first-->2026-04-19<!--/n--> to <!--n:date_last-->2026-04-22<!--/n--> (<!--n:images_dated-->198<!--/n--> of <!--n:images_total-->990<!--/n--> carry a date) and no later experimental record.
 
 <div align="center">
-<a href="assets/diagrams/plan-milestones.en.svg"><img src="assets/diagrams/plan-milestones.en.svg" width="100%" alt="Earlier plan diagram: team assembled and protocol defined, emitter upgrade, microscopy and staining validated, OSF submission and acceptance, irradiation experiments, data collection, publication preparation"></a><br>
+<a href="assets/diagrams/plan-milestones.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/plan-milestones-mobile.en.svg"><img src="assets/diagrams/plan-milestones.en.svg" width="100%" alt="Earlier plan diagram: team assembled and protocol defined, emitter upgrade, microscopy and staining validated, OSF submission and acceptance, irradiation experiments, data collection, publication preparation"></picture></a><br>
 <sub>Original figure: <a href="../charts/mermaid/root_3.png"><code>charts/mermaid/root_3.png</code></a></sub>
+
+<details><summary>Figure description</summary>
+
+Redrawn from the earlier diagram charts/mermaid/root\_3.png. Eight steps in order: Mar 28 team assembled and protocol defined; Mar 29 emitter upgrade 0.7 W to 60 W / 144 W; Mar 31 microscopy and staining validated; Apr 4 OSF preregistration submitted; Apr 7 OSF registration accepted; Q2 2026 irradiation experiments begin; Q3-Q4 2026 data collection and CV analysis; Q3-Q4 2026 publication preparation.
+
+</details>
 </div>
 
 ## Research team
 
-| Name | Role | Responsibilities |
-|---|---|---|
-| **Valeria Ovseannicova** | Director of Biomedical Research Department; Chief Researcher & Head of Experimental Work | Author of the experimental program and methodology; research infrastructure and hardware development; full-cycle research; hyperbolic field physics |
-| **Denis Banchenko** | Program Director, Author of Methodology & Technology | Coordination, OSF registration, workflow |
-| **Alexandr Ovsyannikov** | Head Hardware Engineer | Electrical systems |
-| **Mykhailo Kapustin** | CTO & Director of AI and IT | Data infrastructure |
-| **Kyryl Zmiienko** | Chief AI Engineer | Hypothesis formulation, scientific analysis |
-| **Ivan Savelyev** | Science Director & Editor-in-Chief ASRP.science | Data logging protocols, methodology review |
-| Two laboratory assistants (senior and junior) | Laboratory staff | Sample preparation, probe separation, laboratory support |
+*Name · Role · Responsibilities*
+
+- **Valeria Ovseannicova**<br>*Role:* Director of Biomedical Research Department; Chief Researcher & Head of Experimental Work<br>*Responsibilities:* Author of the experimental program and methodology; research infrastructure and hardware development; full-cycle research; hyperbolic field physics
+- **Denis Banchenko**<br>*Role:* Program Director, Author of Methodology & Technology<br>*Responsibilities:* Coordination, OSF registration, workflow
+- **Alexandr Ovsyannikov**<br>*Role:* Head Hardware Engineer<br>*Responsibilities:* Electrical systems
+- **Mykhailo Kapustin**<br>*Role:* CTO & Director of AI and IT<br>*Responsibilities:* Data infrastructure
+- **Kyryl Zmiienko**<br>*Role:* Chief AI Engineer<br>*Responsibilities:* Hypothesis formulation, scientific analysis
+- **Ivan Savelyev**<br>*Role:* Science Director & Editor-in-Chief ASRP.science<br>*Responsibilities:* Data logging protocols, methodology review
+- **Two laboratory assistants (senior and junior)**<br>*Role:* Laboratory staff<br>*Responsibilities:* Sample preparation, probe separation, laboratory support
 
 The earlier README lists eight researchers; the two laboratory assistants are not named here (private persons). No participant data exists in this study: the subject is yeast.
 

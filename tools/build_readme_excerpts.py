@@ -64,7 +64,8 @@ def rebase(line, page_file):
         return "guide/" + target
 
     line = re.sub(r"\]\(([^)\s]+)\)", lambda m: "](" + fix(m.group(1)) + ")", line)
-    return re.sub(r"(src|href)=\"([^\"]+)\"", lambda m: '%s="%s"' % (m.group(1), fix(m.group(2))), line)
+    # srcset: the phone variant inside <picture> (tools/mobile_pictures.py) moves with its desktop figure
+    return re.sub(r"\b(srcset|src|href)=\"([^\"]+)\"", lambda m: '%s="%s"' % (m.group(1), fix(m.group(2))), line)
 
 
 def render(page, index, opts, ru):

@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 1600" width="480" height="1600" role="img" aria-labelledby="t d">
+<title id="t">Plan versus what the repository records</title>
+<desc id="d">Two lanes of eight events, in order, not to scale. Lane one, the plan drawn in the old README: Mar 28 Team assembled, protocol defined; Mar 29 Emitter upgrade 0.7 W to 60 W / 144 W; Mar 31 Microscopy and staining validated; Apr 4 OSF preregistration submitted; Apr 7 OSF registration accepted; Q2 2026 Irradiation experiments begin; Q3–Q4 2026 Data collection and CV analysis; Q3–Q4 2026 Publication preparation. Lane two, what the repository records: 2026-03-28 Repository created (first commit); 2026-04-04 OSF project osf.io/vxkum registered; 2026-04-19 First photos observed (198 dated, to 2026-04-22); 2026-05-06 Photo hub and manifest added to the repository; 2026-06-09 Density report v2: preliminary signal; 2026-06-10 Preregistration file first committed, results already in it; 2026-07-18 Last change: README aligned to the house template; 2026-11-19 Showcase restructuring (this change).</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='1600' rx='18' fill='url(#bg)'/>
+
+<text x='20' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>TIMELINE</text>
+<text x='20' y='64' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='23' fill='#e6ecff' text-anchor='start' font-weight='700'>Plan versus what the repository</text>
+<text x='20' y='93' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='23' fill='#e6ecff' text-anchor='start' font-weight='700'>records</text>
+<text x='20' y='122' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Not to scale; recorded dates come from git history or</text>
+<text x='20' y='143' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>repository files</text>
+<text x='20' y='186' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#ffcf5c' text-anchor='start' font-weight='800'>THE PLAN (diagram of the old README)</text>
+<rect x='48' y='208' width='412' height='68' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='62' y='239.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Mar 28</text>
+<text x='62' y='261.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Team assembled, protocol defined</text>
+<rect x='48' y='284' width='412' height='68' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='62' y='315.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Mar 29</text>
+<text x='62' y='337.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Emitter upgrade 0.7 W to 60 W / 144 W</text>
+<rect x='48' y='360' width='412' height='68' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='62' y='391.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Mar 31</text>
+<text x='62' y='413.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Microscopy and staining validated</text>
+<rect x='48' y='436' width='412' height='68' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='62' y='467.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Apr 4</text>
+<text x='62' y='489.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>OSF preregistration submitted</text>
+<rect x='48' y='512' width='412' height='68' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='62' y='543.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Apr 7</text>
+<text x='62' y='565.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>OSF registration accepted</text>
+<rect x='48' y='588' width='412' height='68' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='62' y='619.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Q2 2026</text>
+<text x='62' y='641.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Irradiation experiments begin</text>
+<rect x='48' y='664' width='412' height='68' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='62' y='695.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Q3–Q4 2026</text>
+<text x='62' y='717.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Data collection and CV analysis</text>
+<rect x='48' y='740' width='412' height='68' rx='12' fill='#0b1430' stroke='#ffcf5c' stroke-width='1.6'/>
+<text x='62' y='771.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>Q3–Q4 2026</text>
+<text x='62' y='793.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Publication preparation</text>
+<line x1='28' y1='216' x2='28' y2='762' stroke='#ffcf5c' stroke-width='2' stroke-opacity='0.6'/>
+<circle cx='28' cy='230' r='6' fill='#ffcf5c'/>
+<circle cx='28' cy='306' r='6' fill='#ffcf5c'/>
+<circle cx='28' cy='382' r='6' fill='#ffcf5c'/>
+<circle cx='28' cy='458' r='6' fill='#ffcf5c'/>
+<circle cx='28' cy='534' r='6' fill='#ffcf5c'/>
+<circle cx='28' cy='610' r='6' fill='#ffcf5c'/>
+<circle cx='28' cy='686' r='6' fill='#ffcf5c'/>
+<circle cx='28' cy='762' r='6' fill='#ffcf5c'/>
+<text x='20' y='834' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='800'>RECORDED IN THE REPOSITORY</text>
+<rect x='48' y='856' width='412' height='68' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='62' y='887.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026-03-28</text>
+<text x='62' y='909.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Repository created (first commit)</text>
+<rect x='48' y='932' width='412' height='68' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='62' y='963.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026-04-04</text>
+<text x='62' y='985.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>OSF project osf.io/vxkum registered</text>
+<rect x='48' y='1008' width='412' height='90' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='62' y='1039.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026-04-19</text>
+<text x='62' y='1061.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>First photos observed (198 dated, to</text>
+<text x='62' y='1083.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>2026-04-22)</text>
+<rect x='48' y='1106' width='412' height='68' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='62' y='1137.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026-05-06</text>
+<text x='62' y='1159.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Photo hub and manifest added to the repository</text>
+<rect x='48' y='1182' width='412' height='68' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='62' y='1213.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026-06-09</text>
+<text x='62' y='1235.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Density report v2: preliminary signal</text>
+<rect x='48' y='1258' width='412' height='90' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='62' y='1289.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026-06-10</text>
+<text x='62' y='1311.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Preregistration file first committed, results</text>
+<text x='62' y='1333.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>already in it</text>
+<rect x='48' y='1356' width='412' height='90' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='62' y='1387.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026-07-18</text>
+<text x='62' y='1409.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Last change: README aligned to the house</text>
+<text x='62' y='1431.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>template</text>
+<rect x='48' y='1454' width='412' height='68' rx='12' fill='#0b1430' stroke='#4ecdc4' stroke-width='1.6'/>
+<text x='62' y='1485.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#e6ecff' text-anchor='start' font-weight='700'>2026-11-19</text>
+<text x='62' y='1507.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Showcase restructuring (this change)</text>
+<rect x='48.0' y='1454' width='412.0' height='68' rx='12' fill='none' stroke='#070b18' stroke-width='4'/>
+<rect x='48.0' y='1454' width='412.0' height='68' rx='12' fill='none' stroke='#4ecdc4' stroke-width='2' stroke-dasharray='6 5'/>
+<line x1='28' y1='864' x2='28' y2='1476' stroke='#4ecdc4' stroke-width='2' stroke-opacity='0.6'/>
+<circle cx='28' cy='878' r='6' fill='#4ecdc4'/>
+<circle cx='28' cy='954' r='6' fill='#4ecdc4'/>
+<circle cx='28' cy='1030' r='6' fill='#4ecdc4'/>
+<circle cx='28' cy='1128' r='6' fill='#4ecdc4'/>
+<circle cx='28' cy='1204' r='6' fill='#4ecdc4'/>
+<circle cx='28' cy='1280' r='6' fill='#4ecdc4'/>
+<circle cx='28' cy='1378' r='6' fill='#4ecdc4'/>
+<circle cx='28' cy='1476' r='6' fill='#4ecdc4'/>
+<text x='20' y='1552' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Irradiation, fermentation and publication steps of the</text>
+<text x='20' y='1573' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>plan have no recorded result yet.</text>
+</svg>

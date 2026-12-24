@@ -27,7 +27,13 @@ The repository holds one observational image set. Counts below are computed from
 **Where the channel comes from.** A photograph does not carry its experimental condition. The channel, medium, replicate and magnification of each photo come from a handwritten lab journal of three pages, transcribed into `data/photos/journal-mapping.csv` (99.5 % coverage according to the report). Every comparison between channels therefore rests on that transcription; `data/photos/journal-note.txt` holds the note about the journal.
 
 <div align="center">
-<a href="assets/diagrams/analysis-flow.en.svg"><img src="assets/diagrams/analysis-flow.en.svg" width="100%" alt="Handwritten journal to mapping CSV to 990 photographs; three methods run without the channel label (cyto2 count on 398 fields, occupancy on 972 fields, blind LLM scoring of 920 fields); the channel is joined back at aggregation; one report"></a>
+<a href="assets/diagrams/analysis-flow.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/analysis-flow-mobile.en.svg"><img src="assets/diagrams/analysis-flow.en.svg" width="100%" alt="Handwritten journal to mapping CSV to 990 photographs; three methods run without the channel label (cyto2 count on 398 fields, occupancy on 972 fields, blind LLM scoring of 920 fields); the channel is joined back at aggregation; one report"></picture></a>
+
+<details><summary>Figure description</summary>
+
+Left to right: the handwritten lab journal, transcribed into journal-mapping.csv (81 rows, 967 images, 3 cycles); the photo set (990 files, 972 HEIC and 18 PNG); then three methods run without the channel label: cyto2 cell count on 398 fields, texture occupancy on 972 fields and blind LLM scoring of 920 fields; the channel is joined back only at aggregation; the output is one report.
+
+</details>
 </div>
 
 **Unit of replication.** The replicate is the experiment cycle (set 001, 002, 003), not the photo. Many fields from one cycle are technical sub-samples; treating them as independent is pseudoreplication (see the [glossary](GLOSSARY.md)). The three methods are independent algorithms but not independent observations: the two computer-vision methods read the same pixels.
@@ -38,22 +44,28 @@ The repository holds one observational image set. Counts below are computed from
 
 The earlier README describes this stack as the analysis pipeline. What the repository actually contains is narrower: cyto2 segmentation, a segmentation-free occupancy score and a blind LLM scoring script (next section). The tools below that are not in `scripts/` (YeastSAM, AMiGA, the CIELAB turbidity regression, napari) are **planned**, not run.
 
-| Task | Tool | Rationale |
-|---|---|---|
-| **Image denoising** | Cellpose3 one-click restore | Handles phone-through-eyepiece noise, blur, vignetting |
-| **Cell segmentation** | YeastSAM | 72% accuracy on budding cells vs 9-18% Cellpose3 |
-| **Colony counting (macro)** | ImageJ/Fiji via PyImageJ | Validated for CFU, mature tool |
-| **Turbidity (OD600 proxy)** | CIELAB regression (OpenCV) | R²=0.81 on S. cerevisiae with iPhone |
-| **Viability scoring** | OpenCV LAB b* channel | Per-setup calibration required |
-| **Growth curves** | AMiGA (Gaussian Process) | Non-parametric, auto phase detection, publishable |
-| **Statistics** | LME (statsmodels) + Tukey | More powerful than ANOVA for repeated measures |
-| **Annotation/QC** | napari + YeastSAM plugin | Native Python integration, human-in-the-loop |
+| Task | Tool · Rationale |
+|---|---|
+| **Image denoising** | *Tool:* Cellpose3 one-click restore<br>*Rationale:* Handles phone-through-eyepiece noise, blur, vignetting |
+| **Cell segmentation** | *Tool:* YeastSAM<br>*Rationale:* 72% accuracy on budding cells vs 9-18% Cellpose3 |
+| **Colony counting (macro)** | *Tool:* ImageJ/Fiji via PyImageJ<br>*Rationale:* Validated for CFU, mature tool |
+| **Turbidity (OD600 proxy)** | *Tool:* CIELAB regression (OpenCV)<br>*Rationale:* R²=0.81 on S. cerevisiae with iPhone |
+| **Viability scoring** | *Tool:* OpenCV LAB b* channel<br>*Rationale:* Per-setup calibration required |
+| **Growth curves** | *Tool:* AMiGA (Gaussian Process)<br>*Rationale:* Non-parametric, auto phase detection, publishable |
+| **Statistics** | *Tool:* LME (statsmodels) + Tukey<br>*Rationale:* More powerful than ANOVA for repeated measures |
+| **Annotation/QC** | *Tool:* napari + YeastSAM plugin<br>*Rationale:* Native Python integration, human-in-the-loop |
 
 ### Pipeline architecture
 
 <div align="center">
-<a href="assets/diagrams/planned-pipeline.en.svg"><img src="assets/diagrams/planned-pipeline.en.svg" width="100%" alt="Earlier pipeline diagram of the planned analysis stack"></a><br>
+<a href="assets/diagrams/planned-pipeline.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/planned-pipeline-mobile.en.svg"><img src="assets/diagrams/planned-pipeline.en.svg" width="100%" alt="Earlier pipeline diagram of the planned analysis stack"></picture></a><br>
 <sub>Original figure: <a href="../charts/mermaid/root_2.png"><code>charts/mermaid/root_2.png</code></a></sub>
+
+<details><summary>Figure description</summary>
+
+Redrawn from the earlier diagram charts/mermaid/root\_2.png. A phone camera image is restored with Cellpose3, then an image-type decision splits it. Microscopy goes to YeastSAM cell segmentation and morphometry (size, budding index). A macro Petri dish goes to OpenCV turbidity and colony measurement, then CIELAB to OD600 and HSV viability. Both branches feed AMiGA growth curves, then LME and ANOVA statistics, then results.
+
+</details>
 </div>
 
 ### Dependencies
@@ -77,26 +89,26 @@ pandas>=2.1.0            # data management
 
 The density signal was triangulated across three independent analysis stacks (blind LLM vision, deep-learning segmentation, and segmentation-free classical CV). Models and roles are stated openly below.
 
-| Provider | Model | Type | Status |
-|---|---|---|---|
-| **Anthropic** | Claude Opus 4.8 (claude-opus-4-8) | Blind vision density scoring | Done (920 fields, LLM-scored subset) |
-| **Cellpose** | cyto2 (cellpose 3.x) | CV cell segmentation / count | Done |
-| **Classical CV** | texture-occupancy + LoG blob | CV density (segmentation-free) | Done |
+| Provider | Model · Type · Status |
+|---|---|
+| **Anthropic** | *Model:* Claude Opus 4.8 (claude-opus-4-8)<br>*Type:* Blind vision density scoring<br>*Status:* Done (920 fields, LLM-scored subset) |
+| **Cellpose** | *Model:* cyto2 (cellpose 3.x)<br>*Type:* CV cell segmentation / count<br>*Status:* Done |
+| **Classical CV** | *Model:* texture-occupancy + LoG blob<br>*Type:* CV density (segmentation-free)<br>*Status:* Done |
 
 Blinding in practice: the scoring scripts (`scripts/llm_analysis/`) pass neutral file names and no condition to the model; the channel is joined afterwards through the journal mapping. Two earlier pilot runs in `results/llm_blind/` assume a methylene-blue-type stain that was later ruled out by the researcher; the final scoring is `results/llm_full/llm_full.json`.
 
 ## Data structure
 
-| Folder | What it holds |
-|---|---|
-| `data/photos/` | Flat photo set: `manifest.json`, `journal-mapping.csv` and `.json`, `journal-note.txt`, `original/` (HEIC and PNG), `jpg/` (<!--n:jpg_previews-->972<!--/n--> previews) |
-| `data/control-01` to `control-03`, `data/sample-ch17`, `sample-ch19`, `sample-ch21`, `sample-ch17-19` | Protocol-aligned analysis bins, placeholders only |
-| `data/equipment/`, `data/microscopy/` | Equipment-setup and microscopy photographs |
-| `results/cv_analysis/` | `white_counts.csv`, `white_counts_morpho.csv`, `occupancy_full.csv` (and `.json` twins) |
-| `results/llm_blind/`, `results/llm_full/` | Pilot blind runs and the final LLM scoring |
-| `reports/` | Protocol (EN, RU) and the density report with its charts |
-| `scripts/` | `cv_analysis/` and `llm_analysis/` (<!--n:scripts_py-->8<!--/n--> Python files) |
-| `charts/mermaid/` | <!--n:charts_mermaid-->4<!--/n--> rendered diagrams of the earlier README |
-| `protocols/` | Empty placeholder |
+*Folder · What it holds*
+
+- **`data/photos/`**<br>*What it holds:* Flat photo set: `manifest.json`, `journal-mapping.csv` and `.json`, `journal-note.txt`, `original/` (HEIC and PNG), `jpg/` (<!--n:jpg_previews-->972<!--/n--> previews)
+- **`data/control-01` to `control-03`, `data/sample-ch17`, `sample-ch19`, `sample-ch21`, `sample-ch17-19`**<br>*What it holds:* Protocol-aligned analysis bins, placeholders only
+- **`data/equipment/`, `data/microscopy/`**<br>*What it holds:* Equipment-setup and microscopy photographs
+- **`results/cv_analysis/`**<br>*What it holds:* `white_counts.csv`, `white_counts_morpho.csv`, `occupancy_full.csv` (and `.json` twins)
+- **`results/llm_blind/`, `results/llm_full/`**<br>*What it holds:* Pilot blind runs and the final LLM scoring
+- **`reports/`**<br>*What it holds:* Protocol (EN, RU) and the density report with its charts
+- **`scripts/`**<br>*What it holds:* `cv_analysis/` and `llm_analysis/` (<!--n:scripts_py-->8<!--/n--> Python files)
+- **`charts/mermaid/`**<br>*What it holds:* <!--n:charts_mermaid-->4<!--/n--> rendered diagrams of the earlier README
+- **`protocols/`**<br>*What it holds:* Empty placeholder
 
 The repository is about 2.4 GB with about 2,050 tracked files (2050), mostly raw microscopy and equipment photographs under `data/`; see [`data/README.md`](../data/README.md) for the data hub. That hub is partly stale (see [Open questions](OPEN.md)). The full annotated folder tree is on [Navigation](NAVIGATION.md#folder-tree).
