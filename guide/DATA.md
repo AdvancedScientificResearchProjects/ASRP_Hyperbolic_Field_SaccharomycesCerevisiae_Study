@@ -107,7 +107,7 @@ Blinding in practice: the scoring scripts (`scripts/llm_analysis/`) pass neutral
 - **`results/cv_analysis/`**<br>*What it holds:* `white_counts.csv`, `white_counts_morpho.csv`, `occupancy_full.csv` (and `.json` twins)
 - **`results/llm_blind/`, `results/llm_full/`**<br>*What it holds:* Pilot blind runs and the final LLM scoring
 - **`reports/`**<br>*What it holds:* Protocol (EN, RU) and the density report with its charts
-- **`scripts/`**<br>*What it holds:* `cv_analysis/` and `llm_analysis/` (<!--n:scripts_py-->9<!--/n--> Python files)
+- **`scripts/`**<br>*What it holds:* `cv_analysis/`, `llm_analysis/` and `fetch_literature.py` (<!--n:scripts_py-->9<!--/n--> Python files)
 - **`charts/mermaid/`**<br>*What it holds:* <!--n:charts_mermaid-->4<!--/n--> rendered diagrams of the earlier README
 - **`protocols/`**<br>*What it holds:* Empty placeholder
 

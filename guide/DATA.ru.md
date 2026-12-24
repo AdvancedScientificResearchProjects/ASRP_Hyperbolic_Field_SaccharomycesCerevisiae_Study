@@ -107,7 +107,7 @@ pandas>=2.1.0            # data management
 - **`results/cv_analysis/`**<br>*Что в ней:* `white_counts.csv`, `white_counts_morpho.csv`, `occupancy_full.csv` (и близнецы `.json`)
 - **`results/llm_blind/`, `results/llm_full/`**<br>*Что в ней:* Пилотные слепые прогоны и итоговая оценка LLM
 - **`reports/`**<br>*Что в ней:* Протокол (EN, RU) и отчёт по плотности с графиками
-- **`scripts/`**<br>*Что в ней:* `cv_analysis/` и `llm_analysis/` (<!--n:scripts_py-->9<!--/n--> файлов Python)
+- **`scripts/`**<br>*Что в ней:* `cv_analysis/`, `llm_analysis/` и `fetch_literature.py` (<!--n:scripts_py-->9<!--/n--> файлов Python)
 - **`charts/mermaid/`**<br>*Что в ней:* <!--n:charts_mermaid-->4<!--/n--> отрисованные схемы прежнего README
 - **`protocols/`**<br>*Что в ней:* Пустая заглушка
 

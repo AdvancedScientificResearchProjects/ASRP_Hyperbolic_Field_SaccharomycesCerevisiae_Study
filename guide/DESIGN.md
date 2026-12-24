@@ -115,6 +115,8 @@ The data holds four of these five groups: the combined group CH17+CH19 is not in
 | **CH17** | *Effect:* Unknown -- 3 scenarios (H7)<br>*Plasma Precedent:* Found in blue whale research |
 | **CH17+CH19** | *Effect:* Interaction effects (H9, H10, H11)<br>*Plasma Precedent:* Not tested in plasma |
 
+Precedents as stated in this study; the text of the plasma study's OSF registration contains no channel numbers or clot results.
+
 ### Environment
 
 | Parameter | Value |
