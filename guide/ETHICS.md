@@ -21,11 +21,11 @@
 
 ### What the repository does not contain
 
-The subject of the study is yeast, so there is no participant data. The photographs are microscopy and equipment images. The repository holds no credentials or personal records; the two laboratory assistants of the team are not named on these pages.
+The subject of the study is yeast, so there is no participant data.<!-- /claim:s-saccharomyces-no-participant-data --> The photographs are microscopy and equipment images. <!-- claim:s-saccharomyces-no-credentials-records -->The repository holds no credentials or personal records<!-- /claim:s-saccharomyces-no-credentials-records -->; the two laboratory assistants of the team are not named on these pages.
 
 ### IP status
 
-- The linked filing KZ 2025/1095.1 is a patent **application** (stated status: substantive examination). It is not a granted patent and it does not validate the field effect.
+- The linked filing KZ 2025/1095.1 is a patent **application** <!-- claim:f-p1-thesis-readme-patent-application-not-validation -->(stated status: substantive examination)<!-- /claim:f-p1-thesis-readme-patent-application-not-validation -->. It is not a granted patent and it does not validate the field effect.
 - This repository does not name the applicants of the Kazakhstan filings; an application is not a granted patent ([Ecosystem](ECOSYSTEM.md#patent-connection)).
 - The study text is licensed CC-BY-NC-ND 4.0 (below).
 
@@ -65,4 +65,4 @@ This work is licensed under the Creative Commons Attribution-NonCommercial-NoDer
 
 ## Disclaimer
 
-All findings are preliminary and subject to validation. Nothing here is medical, agricultural or other applied advice. A patent application is an IP claim, not validation of the field effect. Results come from one imaging batch and do not establish a reproducible effect.
+All findings are preliminary and subject to validation. Nothing here is medical, agricultural or other applied advice. A patent application is an IP claim, not validation of the field effect. <!-- claim:f-p1-thesis-readme-results-do-not-establish-effect -->Results come from one imaging batch and do not establish a reproducible effect.<!-- /claim:f-p1-thesis-readme-results-do-not-establish-effect -->
