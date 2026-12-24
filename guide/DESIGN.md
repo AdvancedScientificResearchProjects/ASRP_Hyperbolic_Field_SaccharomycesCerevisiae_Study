@@ -20,7 +20,7 @@ This page is the **registered plan**: what the study set out to test and how. It
 | **Channels** | <!-- claim:s-saccharomyces-channels-list -->CH17, CH19, CH21, CH17+CH19<!-- /claim:s-saccharomyces-channels-list --> |
 | **Samples per condition** | 5-10 independent samples |
 | **Total sample size** | <!-- claim:f-p3-design-prereg-sample-size -->N = 25-50<!-- /claim:f-p3-design-prereg-sample-size --> |
-| **Blinding** | <!-- claim:s-saccharomyces-blinding-registered -->Double-blind: coded identifiers, researchers unaware of conditions during analysis<!-- /claim:s-saccharomyces-blinding-registered --> |
+| **Blinding** | <!-- claim:s-saccharomyces-blinding-registered -->Double-blind: coded identifiers, researchers unaware of conditions during analysis (as registered; the repository shows blinding at scoring only and no randomisation record)<!-- /claim:s-saccharomyces-blinding-registered --> |
 | **Randomization** | Simple random assignment via RNG |
 | **Emitter power** | <!-- claim:s-saccharomyces-emitter-power -->60W avg / 144W peak (6 nodes, clean sine wave)<!-- /claim:s-saccharomyces-emitter-power --> |
 | **Temperature** | <!-- claim:f-p3-design-prereg-temperature-two-sites -->10 C (basement) / 18 C (lab)<!-- /claim:f-p3-design-prereg-temperature-two-sites --> |
@@ -84,7 +84,7 @@ If CH19 is associated with increased activity and CH17 exhibits a similar or int
 
 | Parameter | Value |
 |---|---|
-| **Type** | Randomized, double-blind, controlled |
+| **Type** | Randomized, double-blind, controlled (as registered) |
 | **Groups** | Control, CH19, CH21, CH17, CH17+CH19 |
 | **Samples per group** | 5-10 independent samples |
 | **Total N** | 25-50 |
@@ -114,6 +114,8 @@ The data holds four of these five groups: the combined group CH17+CH19 is not in
 | **CH21** | <!-- claim:s-saccharomyces-ch21-plasma-precedent -->*Effect:* Delayed fermentation phases<br>*Plasma Precedent:* Lagged behind control<!-- /claim:s-saccharomyces-ch21-plasma-precedent --> |
 | **CH17** | *Effect:* Unknown -- 3 scenarios (H7)<br>*Plasma Precedent:* Found in blue whale research |
 | **CH17+CH19** | *Effect:* Interaction effects (H9, H10, H11)<br>*Plasma Precedent:* Not tested in plasma |
+
+Precedents as stated in this study; the text of the plasma study's OSF registration contains no channel numbers or clot results.
 
 ### Environment
 

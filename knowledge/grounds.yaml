@@ -82,7 +82,7 @@ marks:
   sha: {en: 'h1:68acda1b4c910c597c2394adda5e139c7cfb0efb1e8f706fd448fa11cf68a76c', ru: 'h1:09239fa88c6cfff580cfa0015dba6e65e2d6a33597135748b7af04770c1f0cba'}
 - id: f-p4-archive-fieldlit-plasma-precedent-for-channel-predictions
   at: guide/ECOSYSTEM.md
-  sha: {en: 'h1:0f22282645da84c30a559def177cedc2ffed82d0604ec1c756cec11c8c5b5d40', ru: 'h1:900e546d5317dc00a5dbc1aef40106ea92c25e9e6fc8267e03dcf4949d20d617'}
+  sha: {en: 'h1:ecb1ba643ab50372ace96bb8417c36d2aee296a497e4319c899136c021f437a7', ru: 'h1:4e738f7ac7c87028eaaee6850e9e20a6baa6539409ad71b1f240ecccaddd0b27'}
 - id: f-p1-thesis-readme-plasma-study-hypothesis-source-only
   at: guide/ECOSYSTEM.md
   sha: {en: 'h1:c2003cfad254130c748bdbdc1df96949a5de53982b7a30821eabe8d89b463453', ru: 'h1:30fa9f3c5b3665eb2c25a0cebeb66eeb6e7aa4f7712b000b838ad37ed50f1ebd'}
@@ -342,7 +342,7 @@ statements:
     pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:94d4491a52e82d9449d175f79d9960094b72c0db6a199d926fdfd7ed79a1a9d7', ru: 'h1:358afb4bb80d1c87148766a2c5d72e4394370ff5a0693651eaf6e68d0c3ea2fb'}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
     note_en: "Covers only: coded identifiers hide channels until aggregation."
-  - rel: qualifies
+  - rel: cites
     target: 'hyperbolic-saccharomyces:f-p1-thesis-readme-blinding-at-scoring-only'
     pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:a0ccc4bde93375333cb2d7c157491c2b00d20642f55a618816d84211444be935', ru: 'h1:7a66a18112f70dc5fd35a05858b77e266682604904c42749dc4c95650b35f49e'}}
     checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
@@ -696,19 +696,20 @@ statements:
   at: guide/DATA.md
   kind: number
   basis: own
-- id: s-saccharomyces-cellpose3-handles-phone-noise
+- id: s-saccharomyces-cellpose3-expected-help
   at: guide/DATA.md
   kind: claim
   basis: missing
   grounds:
-  - rel: contradicts
+  - rel: relies_on
     target: 'hyperbolic-saccharomyces:f-p6-methods-fulltext-cp3-training-degradations-three-types'
     pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:561eaded835ccfb499b765914060fb0240799db781de521d7e11ae4972a2e4be', ru: 'h1:a190862f4ce15a4d18561825042b91fa3df5a4eb9061fcfcf306e25434820f4e'}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
-  - rel: contradicts
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: vignetting is not among the degradations the paper reports."
+  - rel: cites
     target: 'hyperbolic-saccharomyces:f-p5-notes-pseudorep-stringer2025cellpose3-study-overstated'
     pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:909efb945772ef5c0c6d660d823e853f8c014f7dc977b384727ab735ff076b45', ru: 'h1:ae33614fb9ecd909b22f83ac3100201cc720f826532db7ee1b31054e590ba5a8'}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
 - id: s-saccharomyces-cyto2-segmentation-done
   at: guide/DATA.md
   kind: claim

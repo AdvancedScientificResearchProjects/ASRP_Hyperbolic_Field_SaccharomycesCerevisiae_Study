@@ -46,10 +46,10 @@ The earlier README describes this stack as the analysis pipeline. What the repos
 
 | Task | Tool · Rationale |
 |---|---|
-| **Image denoising** | *Tool:* Cellpose3 one-click restore<br>*Rationale:* <!-- claim:s-saccharomyces-cellpose3-handles-phone-noise -->Handles phone-through-eyepiece noise, blur, vignetting<!-- /claim:s-saccharomyces-cellpose3-handles-phone-noise --> |
+| **Image denoising** | *Tool:* Cellpose3 one-click restore<br>*Rationale:* <!-- claim:s-saccharomyces-cellpose3-expected-help -->Expected to help with phone-through-eyepiece noise and blur; not tested on such photographs, and vignetting is not among the degradations its paper reports<!-- /claim:s-saccharomyces-cellpose3-expected-help --> |
 | **Cell segmentation** | *Tool:* YeastSAM<br>*Rationale:* <!-- claim:f-p3-design-prereg-yeastsam-accuracy-claim -->72% accuracy on budding cells vs 9-18% Cellpose3<!-- /claim:f-p3-design-prereg-yeastsam-accuracy-claim --> |
 | **Colony counting (macro)** | *Tool:* ImageJ/Fiji via PyImageJ<br>*Rationale:* Validated for CFU, mature tool |
-| **Turbidity (OD600 proxy)** | *Tool:* CIELAB regression (OpenCV)<br>*Rationale:* <!-- claim:f-p3-design-prereg-turbidity-r2-081-claim -->R²=0.81 on S. cerevisiae with iPhone<!-- /claim:f-p3-design-prereg-turbidity-r2-081-claim --> |
+| **Turbidity (OD600 proxy)** | *Tool:* CIELAB regression (OpenCV)<br>*Rationale:* <!-- claim:f-p3-design-prereg-turbidity-r2-081-claim -->R²=0.81 on S. cerevisiae with iPhone<!-- /claim:f-p3-design-prereg-turbidity-r2-081-claim -->, reported for whole shake flasks, not for Petri dishes or microscope fields |
 | **Viability scoring** | *Tool:* OpenCV LAB b* channel<br>*Rationale:* Per-setup calibration required |
 | **Growth curves** | *Tool:* AMiGA (Gaussian Process)<br>*Rationale:* Non-parametric, auto phase detection, publishable |
 | **Statistics** | *Tool:* LME (statsmodels) + Tukey<br>*Rationale:* More powerful than ANOVA for repeated measures |
@@ -107,7 +107,7 @@ Blinding in practice: the scoring scripts (`scripts/llm_analysis/`) <!-- claim:s
 - **`results/cv_analysis/`**<br>*What it holds:* `white_counts.csv`, `white_counts_morpho.csv`, `occupancy_full.csv` (and `.json` twins)
 - **`results/llm_blind/`, `results/llm_full/`**<br>*What it holds:* Pilot blind runs and the final LLM scoring
 - **`reports/`**<br>*What it holds:* Protocol (EN, RU) and the density report with its charts
-- **`scripts/`**<br>*What it holds:* `cv_analysis/` and `llm_analysis/` (<!--n:scripts_py-->8<!--/n--> Python files)
+- **`scripts/`**<br>*What it holds:* `cv_analysis/`, `llm_analysis/` and `fetch_literature.py` (<!--n:scripts_py-->9<!--/n--> Python files)
 - **`charts/mermaid/`**<br>*What it holds:* <!--n:charts_mermaid-->4<!--/n--> rendered diagrams of the earlier README
 - **`protocols/`**<br>*What it holds:* Empty placeholder
 

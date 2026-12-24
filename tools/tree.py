@@ -37,7 +37,7 @@ SPEC = [
         ("reports/experiment_protocol_en.md", "experiment protocol", "протокол эксперимента"),
         ("reports/2026-06-09_density-analysis/", "report v2 EN + RU, {charts_report} charts, chart script", "отчёт v2 EN + RU, {charts_report} графиков, скрипт графиков"),
     ]),
-    ("scripts/", "{scripts_py} Python files: cv_analysis/, llm_analysis/", "{scripts_py} файлов Python: cv_analysis/, llm_analysis/"),
+    ("scripts/", "{scripts_py} Python files: cv_analysis/, llm_analysis/, fetch_literature.py", "{scripts_py} файлов Python: cv_analysis/, llm_analysis/, fetch_literature.py"),
     ("charts/", "{charts_mermaid} rendered diagrams of the earlier README", "{charts_mermaid} отрисованные схемы прежнего README", [
         ("charts/mermaid/", "root_1 to root_3, retry_1 (PNG)", "root_1 — root_3, retry_1 (PNG)"),
     ]),

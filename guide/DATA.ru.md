@@ -46,10 +46,10 @@
 
 | Задача | Инструмент · Обоснование |
 |---|---|
-| **Подавление шума** | *Инструмент:* Cellpose3 восстановление в один клик<br>*Обоснование:* <!-- claim:s-saccharomyces-cellpose3-handles-phone-noise -->Устраняет шум, размытие, виньетирование при съёмке через окуляр телефоном<!-- /claim:s-saccharomyces-cellpose3-handles-phone-noise --> |
+| **Подавление шума** | *Инструмент:* Cellpose3 восстановление в один клик<br>*Обоснование:* <!-- claim:s-saccharomyces-cellpose3-expected-help -->Ожидается помощь с шумом и размытием при съёмке через окуляр телефоном; на таких снимках не проверялось, а виньетирования нет среди искажений, о которых сообщает статья<!-- /claim:s-saccharomyces-cellpose3-expected-help --> |
 | **Сегментация клеток** | *Инструмент:* YeastSAM<br>*Обоснование:* <!-- claim:f-p3-design-prereg-yeastsam-accuracy-claim -->72% точность на почкующихся клетках vs 9-18% Cellpose3<!-- /claim:f-p3-design-prereg-yeastsam-accuracy-claim --> |
 | **Подсчёт колоний (макро)** | *Инструмент:* ImageJ/Fiji через PyImageJ<br>*Обоснование:* Валидирован для КОЕ, зрелый инструмент |
-| **Мутность (OD600 прокси)** | *Инструмент:* CIELAB регрессия (OpenCV)<br>*Обоснование:* <!-- claim:f-p3-design-prereg-turbidity-r2-081-claim -->R²=0.81 на S. cerevisiae с iPhone<!-- /claim:f-p3-design-prereg-turbidity-r2-081-claim --> |
+| **Мутность (OD600 прокси)** | *Инструмент:* CIELAB регрессия (OpenCV)<br>*Обоснование:* <!-- claim:f-p3-design-prereg-turbidity-r2-081-claim -->R²=0.81 на S. cerevisiae с iPhone<!-- /claim:f-p3-design-prereg-turbidity-r2-081-claim -->, получено для целых колб, а не для чашек Петри или полей микроскопа |
 | **Оценка жизнеспособности** | *Инструмент:* Канал b* LAB в OpenCV<br>*Обоснование:* Требуется калибровка для каждой установки |
 | **Кривые роста** | *Инструмент:* AMiGA (Гауссовский процесс)<br>*Обоснование:* Непараметрический, автодетекция фаз, пригоден для публикации |
 | **Статистика** | *Инструмент:* LME (statsmodels) + Тьюки<br>*Обоснование:* Мощнее ANOVA для повторных измерений |
@@ -107,7 +107,7 @@ pandas>=2.1.0            # data management
 - **`results/cv_analysis/`**<br>*Что в ней:* `white_counts.csv`, `white_counts_morpho.csv`, `occupancy_full.csv` (и близнецы `.json`)
 - **`results/llm_blind/`, `results/llm_full/`**<br>*Что в ней:* Пилотные слепые прогоны и итоговая оценка LLM
 - **`reports/`**<br>*Что в ней:* Протокол (EN, RU) и отчёт по плотности с графиками
-- **`scripts/`**<br>*Что в ней:* `cv_analysis/` и `llm_analysis/` (<!--n:scripts_py-->8<!--/n--> файлов Python)
+- **`scripts/`**<br>*Что в ней:* `cv_analysis/`, `llm_analysis/` и `fetch_literature.py` (<!--n:scripts_py-->9<!--/n--> файлов Python)
 - **`charts/mermaid/`**<br>*Что в ней:* <!--n:charts_mermaid-->4<!--/n--> отрисованные схемы прежнего README
 - **`protocols/`**<br>*Что в ней:* Пустая заглушка
 

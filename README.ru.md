@@ -155,7 +155,7 @@
 | **Каналы** | <!-- claim:s-saccharomyces-channels-list -->CH17, CH19, CH21, CH17+CH19<!-- /claim:s-saccharomyces-channels-list --> |
 | **Образцов на условие** | 5-10 независимых образцов |
 | **Общий размер выборки** | <!-- claim:f-p3-design-prereg-sample-size -->N = 25-50<!-- /claim:f-p3-design-prereg-sample-size --> |
-| **Ослепление** | <!-- claim:s-saccharomyces-blinding-registered -->Двойное слепое: кодированные идентификаторы<!-- /claim:s-saccharomyces-blinding-registered --> |
+| **Ослепление** | <!-- claim:s-saccharomyces-blinding-registered -->Двойное слепое: кодированные идентификаторы (как зарегистрировано; в репозитории показано ослепление только при оценке, записи о рандомизации нет)<!-- /claim:s-saccharomyces-blinding-registered --> |
 | **Рандомизация** | Простая рандомизация через ГСЧ |
 | **Мощность излучателя** | <!-- claim:s-saccharomyces-emitter-power -->60Вт средн. / 144Вт пик (6 узлов, чистая синусоида)<!-- /claim:s-saccharomyces-emitter-power --> |
 | **Температура** | <!-- claim:f-p3-design-prereg-temperature-two-sites -->10 C (подвал) / 18 C (лаборатория)<!-- /claim:f-p3-design-prereg-temperature-two-sites --> |
@@ -286,7 +286,7 @@
 
 *Репозиторий · Направление · Ссылка*
 
-- **Исследование плазмы крови**<br>*Направление:* Свёртываемость плазмы крови — <!-- claim:f-p4-archive-fieldlit-plasma-precedent-for-channel-predictions -->**сопутствующее исследование, разделяющее каналы CH17/CH19/CH21**; источник прецедентов плазменных систем для направленных канальных гипотез настоящего репозитория.<!-- /claim:f-p4-archive-fieldlit-plasma-precedent-for-channel-predictions --> OSF: [osf.io/8q42f](https://osf.io/8q42f) · DOI: [10.17605/OSF.IO/GWA9E](https://doi.org/10.17605/OSF.IO/GWA9E)<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study)
+- **Исследование плазмы крови**<br>*Направление:* Свёртываемость плазмы крови — <!-- claim:f-p4-archive-fieldlit-plasma-precedent-for-channel-predictions -->**сопутствующее исследование, разделяющее каналы CH17/CH19/CH21**; названо здесь источником прецедентов плазменных систем для направленных канальных гипотез настоящего репозитория<!-- /claim:f-p4-archive-fieldlit-plasma-precedent-for-channel-predictions -->; в тексте его регистрации OSF нет номеров каналов и результатов по сгусткам. OSF: [osf.io/8q42f](https://osf.io/8q42f) · DOI: [10.17605/OSF.IO/GWA9E](https://doi.org/10.17605/OSF.IO/GWA9E)<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study)
 - **Программы излучателей**<br>*Направление:* ПО управления излучателями<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Emitter_Programs)
 - **Сельскохозяйственное исследование**<br>*Направление:* Рост растений и семян<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study)
 - **Исследование кристаллов DAAT**<br>*Направление:* Взаимодействие кристалл-человек<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study)

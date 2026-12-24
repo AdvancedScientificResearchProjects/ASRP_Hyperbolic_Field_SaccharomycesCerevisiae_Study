@@ -65,7 +65,7 @@ ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/
 ├── reports/                          # protocol (EN, RU) and the density report
 │   ├── experiment_protocol_en.md     # experiment protocol
 │   └── 2026-06-09_density-analysis/  # report v2 EN + RU, 5 charts, chart script
-├── scripts/                          # 8 Python files: cv_analysis/, llm_analysis/
+├── scripts/                          # 9 Python files: cv_analysis/, llm_analysis/, fetch_literature.py
 ├── charts/                           # 4 rendered diagrams of the earlier README
 │   └── mermaid/                      # root_1 to root_3, retry_1 (PNG)
 └── protocols/                        # empty placeholder

@@ -160,7 +160,7 @@ Full page: [The study](guide/STUDY.md#timeline)
 | **Channels** | <!-- claim:s-saccharomyces-channels-list -->CH17, CH19, CH21, CH17+CH19<!-- /claim:s-saccharomyces-channels-list --> |
 | **Samples per condition** | 5-10 independent samples |
 | **Total sample size** | <!-- claim:f-p3-design-prereg-sample-size -->N = 25-50<!-- /claim:f-p3-design-prereg-sample-size --> |
-| **Blinding** | <!-- claim:s-saccharomyces-blinding-registered -->Double-blind: coded identifiers, researchers unaware of conditions during analysis<!-- /claim:s-saccharomyces-blinding-registered --> |
+| **Blinding** | <!-- claim:s-saccharomyces-blinding-registered -->Double-blind: coded identifiers, researchers unaware of conditions during analysis (as registered; the repository shows blinding at scoring only and no randomisation record)<!-- /claim:s-saccharomyces-blinding-registered --> |
 | **Randomization** | Simple random assignment via RNG |
 | **Emitter power** | <!-- claim:s-saccharomyces-emitter-power -->60W avg / 144W peak (6 nodes, clean sine wave)<!-- /claim:s-saccharomyces-emitter-power --> |
 | **Temperature** | <!-- claim:f-p3-design-prereg-temperature-two-sites -->10 C (basement) / 18 C (lab)<!-- /claim:f-p3-design-prereg-temperature-two-sites --> |
@@ -294,7 +294,7 @@ Centre: the yeast study. It depends on the blood plasma study for the meaning of
 
 *Repository · Direction · Link*
 
-- **Hyperbolic Field Blood Plasma Study**<br>*Direction:* Blood plasma coagulation: <!-- claim:f-p4-archive-fieldlit-plasma-precedent-for-channel-predictions -->**companion study sharing channels CH17/CH19/CH21**; provided the plasma-system precedents for the directional channel hypotheses in this repository.<!-- /claim:f-p4-archive-fieldlit-plasma-precedent-for-channel-predictions --> OSF: [osf.io/8q42f](https://osf.io/8q42f) · DOI: [10.17605/OSF.IO/GWA9E](https://doi.org/10.17605/OSF.IO/GWA9E)<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study)
+- **Hyperbolic Field Blood Plasma Study**<br>*Direction:* Blood plasma coagulation: <!-- claim:f-p4-archive-fieldlit-plasma-precedent-for-channel-predictions -->**companion study sharing channels CH17/CH19/CH21**; named here as the source of the plasma-system precedents for the directional channel hypotheses in this repository<!-- /claim:f-p4-archive-fieldlit-plasma-precedent-for-channel-predictions -->; the text of its OSF registration contains no channel numbers and no clot results. OSF: [osf.io/8q42f](https://osf.io/8q42f) · DOI: [10.17605/OSF.IO/GWA9E](https://doi.org/10.17605/OSF.IO/GWA9E)<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study)
 - **Hyperbolic Field Emitter Programs**<br>*Direction:* Emitter control software<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Emitter_Programs)
 - **Hyperbolic Field Agricultural Study**<br>*Direction:* Plant and seed growth<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study)
 - **Hyperbolic Field DAAT Crystal Study**<br>*Direction:* Crystal-human interaction<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study)
