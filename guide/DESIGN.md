@@ -20,7 +20,7 @@ This page is the **registered plan**: what the study set out to test and how. It
 | **Channels** | CH17, CH19, CH21, CH17+CH19 |
 | **Samples per condition** | 5-10 independent samples |
 | **Total sample size** | N = 25-50 |
-| **Blinding** | Double-blind: coded identifiers, researchers unaware of conditions during analysis |
+| **Blinding** | Double-blind: coded identifiers, researchers unaware of conditions during analysis (as registered; the repository shows blinding at scoring only and no randomisation record) |
 | **Randomization** | Simple random assignment via RNG |
 | **Emitter power** | 60W avg / 144W peak (6 nodes, clean sine wave) |
 | **Temperature** | 10 C (basement) / 18 C (lab) |
@@ -84,7 +84,7 @@ If CH19 is associated with increased activity and CH17 exhibits a similar or int
 
 | Parameter | Value |
 |---|---|
-| **Type** | Randomized, double-blind, controlled |
+| **Type** | Randomized, double-blind, controlled (as registered) |
 | **Groups** | Control, CH19, CH21, CH17, CH17+CH19 |
 | **Samples per group** | 5-10 independent samples |
 | **Total N** | 25-50 |
