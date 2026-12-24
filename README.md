@@ -160,7 +160,7 @@ Full page: [The study](guide/STUDY.md#timeline)
 | **Channels** | CH17, CH19, CH21, CH17+CH19 |
 | **Samples per condition** | 5-10 independent samples |
 | **Total sample size** | N = 25-50 |
-| **Blinding** | Double-blind: coded identifiers, researchers unaware of conditions during analysis |
+| **Blinding** | Double-blind: coded identifiers, researchers unaware of conditions during analysis (as registered; the repository shows blinding at scoring only and no randomisation record) |
 | **Randomization** | Simple random assignment via RNG |
 | **Emitter power** | 60W avg / 144W peak (6 nodes, clean sine wave) |
 | **Temperature** | 10 C (basement) / 18 C (lab) |
@@ -294,7 +294,7 @@ Centre: the yeast study. It depends on the blood plasma study for the meaning of
 
 *Repository · Direction · Link*
 
-- **Hyperbolic Field Blood Plasma Study**<br>*Direction:* Blood plasma coagulation: **companion study sharing channels CH17/CH19/CH21**; provided the plasma-system precedents for the directional channel hypotheses in this repository. OSF: [osf.io/8q42f](https://osf.io/8q42f) · DOI: [10.17605/OSF.IO/GWA9E](https://doi.org/10.17605/OSF.IO/GWA9E)<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study)
+- **Hyperbolic Field Blood Plasma Study**<br>*Direction:* Blood plasma coagulation: **companion study sharing channels CH17/CH19/CH21**; named here as the source of the plasma-system precedents for the directional channel hypotheses in this repository; the text of its OSF registration contains no channel numbers and no clot results. OSF: [osf.io/8q42f](https://osf.io/8q42f) · DOI: [10.17605/OSF.IO/GWA9E](https://doi.org/10.17605/OSF.IO/GWA9E)<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study)
 - **Hyperbolic Field Emitter Programs**<br>*Direction:* Emitter control software<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Emitter_Programs)
 - **Hyperbolic Field Agricultural Study**<br>*Direction:* Plant and seed growth<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study)
 - **Hyperbolic Field DAAT Crystal Study**<br>*Direction:* Crystal-human interaction<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study)
