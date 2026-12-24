@@ -640,12 +640,12 @@ statements:
 - id: s-saccharomyces-cycle1-different-protocol
   at: guide/RESULTS.md
   kind: claim
-  basis: missing
+  basis: grounded
   grounds:
   - rel: derived_from
     target: 'hyperbolic-saccharomyces:f-p2-density-results-cycle1-protocol'
     pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:c25c4f3dcb4926bce98f16a3097f5c2898c55e5c22f954db291c1509f7b17115', ru: 'h1:fbfc048c22285a06175557de4df15aee966fb6833152c0d808e8d945702ae68c'}}
-    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    checked: {by: 'agent:fable-run', at: 2026-12-24, verdict: holds}
     note_en: "Covers only: cycle 1 used a different imaging protocol."
 - id: s-saccharomyces-cyto2-undercount
   at: guide/RESULTS.md
