@@ -647,6 +647,11 @@ statements:
     pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:c25c4f3dcb4926bce98f16a3097f5c2898c55e5c22f954db291c1509f7b17115', ru: 'h1:fbfc048c22285a06175557de4df15aee966fb6833152c0d808e8d945702ae68c'}}
     checked: {by: 'agent:fable-run', at: 2026-12-24, verdict: holds}
     note_en: "Covers only: cycle 1 used a different imaging protocol."
+  - rel: relies_on
+    target: 'hyperbolic-saccharomyces:f-p2-density-results-cycle1-reversal'
+    pin: {commit: f7dbc038eb71de5dc10e26ac7a57cd71adabce7d, sha: {en: 'h1:63a4edb80a92a7899a804cf31e916f0e42cb8f286686c80ca9b4dd2337369e2a', ru: 'h1:92963485d18dec57bd0acd876f439a5a2a5d81ac1e12cd9dc80618219270a6f5'}}
+    checked: {by: 'agent:fable-run', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: cycle 1 reverses the order."
 - id: s-saccharomyces-cyto2-undercount
   at: guide/RESULTS.md
   kind: claim
