@@ -514,6 +514,15 @@ CC-BY-NC-ND 4.0 International
 Данная работа лицензирована по международной лицензии Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 (С указанием авторства — Некоммерческая — Без производных произведений) ([текст](https://creativecommons.org/licenses/by-nc-nd/4.0/)).
 <!-- /excerpt -->
 
+<!-- asrp:hubs-and-memory -->
+## ASRP: хабы и память
+
+- [Общая память ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/README.ru.md): факты с источником и статусом; для ИИ-агентов — [`llms.txt`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/llms.txt)
+- [Это исследование в научном хабе ASRP](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.ru.md)
+- [Научный хаб](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md): реестр исследований и публикаций
+- [Патентный хаб](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/main/README.ru.md): патентные заявки (патенты по ним не выданы)
+- Как цитировать: [`CITATION.cff`](CITATION.cff)
+
 ---
 
 ## Отказ от ответственности

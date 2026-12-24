@@ -530,6 +530,15 @@ CC-BY-NC-ND 4.0 International
 This work is licensed under the Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International License ([text](https://creativecommons.org/licenses/by-nc-nd/4.0/)).
 <!-- /excerpt -->
 
+<!-- asrp:hubs-and-memory -->
+## ASRP: hubs and memory
+
+- [ASRP shared memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory): facts with their source and status; for AI agents, [`llms.txt`](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/llms.txt)
+- [This study in the ASRP Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.md)
+- [Research Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub): registry of studies and publications
+- [Patents Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub): patent applications (not granted patents)
+- How to cite: [`CITATION.cff`](CITATION.cff)
+
 ---
 
 ## Disclaimer
