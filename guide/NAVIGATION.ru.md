@@ -12,21 +12,21 @@
 
 Это репозиторий исследования, а не программный проект: большая часть объёма — фотографии. Начните с вашего вопроса.
 
-| Если нужно | Куда идти |
-|---|---|
-| что исследование спрашивает и где оно сейчас | [Исследование](STUDY.ru.md), затем [Доказательства](EVIDENCE.ru.md) |
-| зарегистрированные гипотезы, дизайн и статистика | [Гипотезы и дизайн](DESIGN.ru.md); протокол: [`reports/experiment_protocol_ru.md`](../reports/experiment_protocol_ru.md) |
-| единственный проанализированный пакет и его границы | [Результаты пока](RESULTS.ru.md); полный отчёт: [`report_ru.md`](../reports/2026-06-09_density-analysis/report_ru.md) |
-| как фото соотносятся с каналами | [Данные и методы](DATA.ru.md); [`journal-mapping.csv`](../data/photos/journal-mapping.csv), [`journal-note.txt`](../data/photos/journal-note.txt) |
-| числа за отчётом | [`results/cv_analysis/`](../results/cv_analysis/white_counts.csv), [`results/llm_full/`](../results/llm_full/llm_full.json) |
-| код анализа | [`scripts/cv_analysis/`](../scripts/cv_analysis/occupancy.py), [`scripts/llm_analysis/`](../scripts/llm_analysis/run_single.py) |
-| регистрация и патентная заявка | [Экосистема, регистрация и патент](ECOSYSTEM.ru.md); [`OSF_PREREGISTRATION.md`](../OSF_PREREGISTRATION.md) |
-| термины: псевдорепликация, занятость, конечная точка | [Глоссарий](GLOSSARY.ru.md) |
-| все схемы, графики и фотографии | [Рисунки](FIGURES.ru.md) |
-| что пока не сходится | [Открытые вопросы](OPEN.ru.md) |
-| хаб данных прежнего README | [`data/README.md`](../data/README.md) (частично устарел) |
-| прежние англоязычный и русскоязычный README | [`en/README.md`](../en/README.md), [`ru/README.md`](../ru/README.md) |
-| прежний README без изменений | [`archive/README_2026-11-19_pre-showcase.md`](../archive/README_2026-11-19_pre-showcase.md) |
+*Если нужно · Куда идти*
+
+- **что исследование спрашивает и где оно сейчас**<br>*Куда идти:* [Исследование](STUDY.ru.md), затем [Доказательства](EVIDENCE.ru.md)
+- **зарегистрированные гипотезы, дизайн и статистика**<br>*Куда идти:* [Гипотезы и дизайн](DESIGN.ru.md); протокол: [`reports/experiment_protocol_ru.md`](../reports/experiment_protocol_ru.md)
+- **единственный проанализированный пакет и его границы**<br>*Куда идти:* [Результаты пока](RESULTS.ru.md); полный отчёт: [`report_ru.md`](../reports/2026-06-09_density-analysis/report_ru.md)
+- **как фото соотносятся с каналами**<br>*Куда идти:* [Данные и методы](DATA.ru.md); [`journal-mapping.csv`](../data/photos/journal-mapping.csv), [`journal-note.txt`](../data/photos/journal-note.txt)
+- **числа за отчётом**<br>*Куда идти:* [`results/cv_analysis/`](../results/cv_analysis/white_counts.csv), [`results/llm_full/`](../results/llm_full/llm_full.json)
+- **код анализа**<br>*Куда идти:* [`scripts/cv_analysis/`](../scripts/cv_analysis/occupancy.py), [`scripts/llm_analysis/`](../scripts/llm_analysis/run_single.py)
+- **регистрация и патентная заявка**<br>*Куда идти:* [Экосистема, регистрация и патент](ECOSYSTEM.ru.md); [`OSF_PREREGISTRATION.md`](../OSF_PREREGISTRATION.md)
+- **термины: псевдорепликация, занятость, конечная точка**<br>*Куда идти:* [Глоссарий](GLOSSARY.ru.md)
+- **все схемы, графики и фотографии**<br>*Куда идти:* [Рисунки](FIGURES.ru.md)
+- **что пока не сходится**<br>*Куда идти:* [Открытые вопросы](OPEN.ru.md)
+- **хаб данных прежнего README**<br>*Куда идти:* [`data/README.md`](../data/README.md) (частично устарел)
+- **прежние англоязычный и русскоязычный README**<br>*Куда идти:* [`en/README.md`](../en/README.md), [`ru/README.md`](../ru/README.md)
+- **прежний README без изменений**<br>*Куда идти:* [`archive/README_2026-11-19_pre-showcase.md`](../archive/README_2026-11-19_pre-showcase.md)
 
 ## Для чего каждая папка
 

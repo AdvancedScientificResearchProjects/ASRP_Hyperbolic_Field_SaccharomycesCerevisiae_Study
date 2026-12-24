@@ -12,21 +12,21 @@
 
 The repository is a study repository, not a code project: most of its volume is photographs. Start from the question you have.
 
-| If you want | Go to |
-|---|---|
-| what the study asks and where it stands | [The study](STUDY.md), then [Evidence](EVIDENCE.md) |
-| the registered hypotheses, design and statistics | [Hypotheses and design](DESIGN.md); protocol: [`reports/experiment_protocol_en.md`](../reports/experiment_protocol_en.md) |
-| the one analysed batch and its limits | [Results so far](RESULTS.md); full report: [`report_en.md`](../reports/2026-06-09_density-analysis/report_en.md) |
-| how the photos map to channels | [Data and methods](DATA.md); [`journal-mapping.csv`](../data/photos/journal-mapping.csv), [`journal-note.txt`](../data/photos/journal-note.txt) |
-| the numbers behind the report | [`results/cv_analysis/`](../results/cv_analysis/white_counts.csv), [`results/llm_full/`](../results/llm_full/llm_full.json) |
-| the analysis code | [`scripts/cv_analysis/`](../scripts/cv_analysis/occupancy.py), [`scripts/llm_analysis/`](../scripts/llm_analysis/run_single.py) |
-| the registration and the patent application | [Ecosystem, registration and patent](ECOSYSTEM.md); [`OSF_PREREGISTRATION.md`](../OSF_PREREGISTRATION.md) |
-| terms such as pseudoreplication, occupancy, endpoint | [Glossary](GLOSSARY.md) |
-| every diagram, chart and photograph | [Figures](FIGURES.md) |
-| what does not add up yet | [Open questions](OPEN.md) |
-| the data hub of the earlier README | [`data/README.md`](../data/README.md) (partly stale) |
-| the earlier English-only and Russian-only READMEs | [`en/README.md`](../en/README.md), [`ru/README.md`](../ru/README.md) |
-| the previous README, unchanged | [`archive/README_2026-11-19_pre-showcase.md`](../archive/README_2026-11-19_pre-showcase.md) |
+*If you want · Go to*
+
+- **what the study asks and where it stands**<br>*Go to:* [The study](STUDY.md), then [Evidence](EVIDENCE.md)
+- **the registered hypotheses, design and statistics**<br>*Go to:* [Hypotheses and design](DESIGN.md); protocol: [`reports/experiment_protocol_en.md`](../reports/experiment_protocol_en.md)
+- **the one analysed batch and its limits**<br>*Go to:* [Results so far](RESULTS.md); full report: [`report_en.md`](../reports/2026-06-09_density-analysis/report_en.md)
+- **how the photos map to channels**<br>*Go to:* [Data and methods](DATA.md); [`journal-mapping.csv`](../data/photos/journal-mapping.csv), [`journal-note.txt`](../data/photos/journal-note.txt)
+- **the numbers behind the report**<br>*Go to:* [`results/cv_analysis/`](../results/cv_analysis/white_counts.csv), [`results/llm_full/`](../results/llm_full/llm_full.json)
+- **the analysis code**<br>*Go to:* [`scripts/cv_analysis/`](../scripts/cv_analysis/occupancy.py), [`scripts/llm_analysis/`](../scripts/llm_analysis/run_single.py)
+- **the registration and the patent application**<br>*Go to:* [Ecosystem, registration and patent](ECOSYSTEM.md); [`OSF_PREREGISTRATION.md`](../OSF_PREREGISTRATION.md)
+- **terms such as pseudoreplication, occupancy, endpoint**<br>*Go to:* [Glossary](GLOSSARY.md)
+- **every diagram, chart and photograph**<br>*Go to:* [Figures](FIGURES.md)
+- **what does not add up yet**<br>*Go to:* [Open questions](OPEN.md)
+- **the data hub of the earlier README**<br>*Go to:* [`data/README.md`](../data/README.md) (partly stale)
+- **the earlier English-only and Russian-only READMEs**<br>*Go to:* [`en/README.md`](../en/README.md), [`ru/README.md`](../ru/README.md)
+- **the previous README, unchanged**<br>*Go to:* [`archive/README_2026-11-19_pre-showcase.md`](../archive/README_2026-11-19_pre-showcase.md)
 
 ## What each folder is for
 

@@ -94,20 +94,26 @@ If CH19 is associated with increased activity and CH17 exhibits a similar or int
 ### Sample groups
 
 <div align="center">
-<a href="assets/diagrams/design-groups.en.svg"><img src="assets/diagrams/design-groups.en.svg" width="100%" alt="Earlier diagram: four treatment groups CH17, CH19, CH21 and CH17+CH19 and one control group, 5-10 samples each, flowing to measurements and results"></a><br>
+<a href="assets/diagrams/design-groups.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/design-groups-mobile.en.svg"><img src="assets/diagrams/design-groups.en.svg" width="100%" alt="Earlier diagram: four treatment groups CH17, CH19, CH21 and CH17+CH19 and one control group, 5-10 samples each, flowing to measurements and results"></picture></a><br>
 <sub>Original figure: <a href="../charts/mermaid/root_1.png"><code>charts/mermaid/root_1.png</code></a></sub>
+
+<details><summary>Figure description</summary>
+
+Redrawn from the earlier diagram charts/mermaid/root\_1.png. Four treatment groups, CH17, CH19, CH21 and CH17+CH19, and one control group, each stated as 5-10 samples, flow into measurements and then results.
+
+</details>
 </div>
 
 The data holds four of these five groups: the combined group CH17+CH19 is not in the journal mapping or in the photographs ([Evidence](EVIDENCE.md)).
 
 ### Channel predictions
 
-| Channel | Effect | Plasma Precedent |
-|---|---|---|
-| **CH19** | Accelerated fermentation phases | Most coagulated + lysis |
-| **CH21** | Delayed fermentation phases | Lagged behind control |
-| **CH17** | Unknown -- 3 scenarios (H7) | Found in blue whale research |
-| **CH17+CH19** | Interaction effects (H9, H10, H11) | Not tested in plasma |
+| Channel | Effect · Plasma Precedent |
+|---|---|
+| **CH19** | *Effect:* Accelerated fermentation phases<br>*Plasma Precedent:* Most coagulated + lysis |
+| **CH21** | *Effect:* Delayed fermentation phases<br>*Plasma Precedent:* Lagged behind control |
+| **CH17** | *Effect:* Unknown -- 3 scenarios (H7)<br>*Plasma Precedent:* Found in blue whale research |
+| **CH17+CH19** | *Effect:* Interaction effects (H9, H10, H11)<br>*Plasma Precedent:* Not tested in plasma |
 
 ### Environment
 
@@ -156,11 +162,11 @@ The stain strength is written two ways in the earlier README: "0.1% MB + 0.01% s
 
 ### Derived indices
 
-| Index | Formula | Description |
-|---|---|---|
-| **FAI (Fermentation Activity Index)** | AUC_condition / AUC_control | Relative fermentation activity |
-| **FDI (Fermentation Delay Index)** | lag_condition - lag_control | Lag phase difference |
-| **FPI (Fermentation Progression Index)** | umax_condition / umax_control | Maximum growth rate ratio |
+| Index | Formula · Description |
+|---|---|
+| **FAI (Fermentation Activity Index)** | *Formula:* AUC_condition / AUC_control<br>*Description:* Relative fermentation activity |
+| **FDI (Fermentation Delay Index)** | *Formula:* lag_condition - lag_control<br>*Description:* Lag phase difference |
+| **FPI (Fermentation Progression Index)** | *Formula:* umax_condition / umax_control<br>*Description:* Maximum growth rate ratio |
 
 ### Control variables
 

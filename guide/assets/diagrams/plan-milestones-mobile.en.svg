@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 829" width="480" height="829" role="img" aria-labelledby="t d">
+<title id="t">Milestone plan as the earlier README drew it</title>
+<desc id="d">Redrawn from the earlier diagram charts/mermaid/root_3.png. Eight steps in order: Mar 28 team assembled and protocol defined; Mar 29 emitter upgrade 0.7 W to 60 W / 144 W; Mar 31 microscopy and staining validated; Apr 4 OSF preregistration submitted; Apr 7 OSF registration accepted; Q2 2026 irradiation experiments begin; Q3-Q4 2026 data collection and CV analysis; Q3-Q4 2026 publication preparation.</desc>
+<defs><linearGradient id='bg' x1='0' y1='0' x2='1' y2='1'><stop offset='0' stop-color='#070b18'/><stop offset='1' stop-color='#0d1530'/></linearGradient><filter id='glow' x='-50%' y='-50%' width='200%' height='200%'><feGaussianBlur stdDeviation='3' result='b'/><feMerge><feMergeNode in='b'/><feMergeNode in='SourceGraphic'/></feMerge></filter></defs>
+<rect width='480' height='829' rx='18' fill='url(#bg)'/>
+
+<text x='20' y='34' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#4ecdc4' text-anchor='start' font-weight='700'>PLAN · REDRAWN</text>
+<text x='20' y='64' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='23' fill='#e6ecff' text-anchor='start' font-weight='700'>Milestone plan as the earlier</text>
+<text x='20' y='93' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='23' fill='#e6ecff' text-anchor='start' font-weight='700'>README drew it</text>
+<text x='20' y='122' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Earlier diagram, redrawn; dates are as that diagram</text>
+<text x='20' y='143' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>states them</text>
+<rect x='20.0' y='176' width='214.0' height='114' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='34.0' y='208.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Mar 28</text>
+<text x='34.0' y='230.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Team assembled,</text>
+<text x='34.0' y='252.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>protocol defined</text>
+<polygon points='41.1,263.5 46.8,269.1 41.1,274.8 35.5,269.1' fill='none' stroke='#a78bfa' stroke-width='1.5'/><text x='52.7' y='275.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15.0' fill='#a78bfa' text-anchor='start' font-weight='800'>DECLARED</text>
+<rect x='246.0' y='176' width='214.0' height='114' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='260.0' y='208.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Mar 29</text>
+<text x='260.0' y='230.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Emitter upgrade 0.7W</text>
+<path d='M264.0,246.2 L275.3,246.2 M271.3,242.2 L275.3,246.2 L271.3,250.2' fill='none' stroke='#8ea0d6' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/><text x='280.2' y='252.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15.0' fill='#8ea0d6' text-anchor='start' font-weight='400'>60W/144W</text>
+<polygon points='267.1,263.5 272.8,269.1 267.1,274.8 261.5,269.1' fill='none' stroke='#a78bfa' stroke-width='1.5'/><text x='278.7' y='275.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15.0' fill='#a78bfa' text-anchor='start' font-weight='800'>DECLARED</text>
+<rect x='20.0' y='324' width='214.0' height='114' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='34.0' y='356.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Mar 31</text>
+<text x='34.0' y='378.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Microscopy &amp; staining</text>
+<text x='34.0' y='400.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>validated</text>
+<polygon points='41.1,411.5 46.8,417.1 41.1,422.8 35.5,417.1' fill='none' stroke='#a78bfa' stroke-width='1.5'/><text x='52.7' y='423.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15.0' fill='#a78bfa' text-anchor='start' font-weight='800'>DECLARED</text>
+<rect x='246.0' y='324' width='214.0' height='114' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='260.0' y='356.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Apr 4</text>
+<text x='260.0' y='378.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>OSF preregistration</text>
+<text x='260.0' y='400.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>submitted</text>
+<polygon points='267.1,411.5 272.8,417.1 267.1,422.8 261.5,417.1' fill='none' stroke='#a78bfa' stroke-width='1.5'/><text x='278.7' y='423.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15.0' fill='#a78bfa' text-anchor='start' font-weight='800'>DECLARED</text>
+<rect x='20.0' y='472' width='214.0' height='114' rx='12' fill='#0b1430' stroke='#a78bfa' stroke-width='1.6'/>
+<text x='34.0' y='504.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Apr 7</text>
+<text x='34.0' y='526.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>OSF registration</text>
+<text x='34.0' y='548.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>accepted</text>
+<polygon points='41.1,559.5 46.8,565.1 41.1,570.8 35.5,565.1' fill='none' stroke='#a78bfa' stroke-width='1.5'/><text x='52.7' y='571.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15.0' fill='#a78bfa' text-anchor='start' font-weight='800'>DECLARED</text>
+<rect x='246.0' y='472' width='214.0' height='114' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='260.0' y='504.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Q2 2026</text>
+<text x='260.0' y='526.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Irradiation experiments</text>
+<text x='260.0' y='548.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>begin</text>
+<polygon points='267.1,559.5 272.8,565.1 267.1,570.8 261.5,565.1' fill='none' stroke='#a78bfa' stroke-width='1.5'/><text x='278.7' y='571.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15.0' fill='#a78bfa' text-anchor='start' font-weight='800'>PLANNED ONLY</text>
+<rect x='20.0' y='620' width='214.0' height='114' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='34.0' y='652.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Q3–Q4 2026</text>
+<text x='34.0' y='674.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Data collection &amp; CV</text>
+<text x='34.0' y='696.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>analysis</text>
+<polygon points='41.1,707.5 46.8,713.1 41.1,718.8 35.5,713.1' fill='none' stroke='#a78bfa' stroke-width='1.5'/><text x='52.7' y='719.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15.0' fill='#a78bfa' text-anchor='start' font-weight='800'>PLANNED ONLY</text>
+<rect x='246.0' y='620' width='214.0' height='114' rx='12' fill='#0b1430' stroke='#ffa657' stroke-width='1.6'/>
+<text x='260.0' y='652.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='16' fill='#e6ecff' text-anchor='start' font-weight='700'>Q3–Q4 2026</text>
+<text x='260.0' y='674.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Publication preparation</text>
+<polygon points='267.1,685.5 272.8,691.1 267.1,696.8 261.5,691.1' fill='none' stroke='#a78bfa' stroke-width='1.5'/><text x='278.7' y='697.0' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15.0' fill='#a78bfa' text-anchor='start' font-weight='800'>PLANNED ONLY</text>
+<defs><marker id='m4ecdc4' viewBox='0 0 10 10' refX='9' refY='5' markerWidth='7' markerHeight='7' orient='auto'><path d='M0,0 L10,5 L0,10z' fill='#4ecdc4'/></marker></defs>
+<path d='M235.0,233.0 L244.0,233.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M353.0,293.0 L353.0,307.0 L127.0,307.0 L127.0,321.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M235.0,381.0 L244.0,381.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M353.0,441.0 L353.0,455.0 L127.0,455.0 L127.0,469.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M235.0,529.0 L244.0,529.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M353.0,589.0 L353.0,603.0 L127.0,603.0 L127.0,617.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<path d='M235.0,677.0 L244.0,677.0' fill='none' stroke='#4ecdc4' stroke-width='2' marker-end='url(#m4ecdc4)'></path>
+<text x='20' y='760' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>Dated record against this plan: the Timeline picture. The</text>
+<text x='20' y='781' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>first five dates are the earlier README's statements;</text>
+<text x='20' y='802' font-family="'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif" font-size='15' fill='#8ea0d6' text-anchor='start' font-weight='400'>the last three are plans.</text>
+</svg>
