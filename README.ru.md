@@ -177,7 +177,7 @@
 | Что | Число |
 |---|---|
 | Файлов снимков в манифесте | <!-- claim:f-p2-density-results-dataset-size --><!--n:images_total-->990<!--/n--> (<!--n:images_heic-->972<!--/n--> полей окуляра HEIC + <!--n:images_png-->18<!--/n--> PNG цифровой микроскопии)<!-- /claim:f-p2-density-results-dataset-size --> |
-| <!-- claim:s-saccharomyces-jpg-previews -->JPEG-превью<!-- /claim:s-saccharomyces-jpg-previews --> | <!--n:jpg_previews-->0<!--/n--> |
+| <!-- claim:s-saccharomyces-jpg-previews -->JPEG-превью<!-- /claim:s-saccharomyces-jpg-previews --> | <!--n:jpg_previews-->972<!--/n--> |
 | Снимков с датой наблюдения | <!-- claim:f-p3-design-prereg-images-dated-subset --><!--n:images_dated-->198<!--/n--> (<!--n:date_first-->2026-04-19<!--/n--> — <!--n:date_last-->2026-04-22<!--/n-->); без даты <!--n:images_undated-->792<!--/n--><!-- /claim:f-p3-design-prereg-images-dated-subset --> |
 | Сопоставление по журналу | <!-- claim:f-p3-design-prereg-journal-mapping-coverage --><!--n:mapping_rows-->81<!--/n--> строк на <!--n:mapping_images-->967<!--/n--> снимков в <!--n:cycles-->3<!--/n--> циклах (набор 1: <!--n:set1_rows-->17<!--/n--> строк, набор 2: <!--n:set2_rows-->32<!--/n-->, набор 3: <!--n:set3_rows-->32<!--/n-->)<!-- /claim:f-p3-design-prereg-journal-mapping-coverage --> |
 | Уверенность сопоставления | <!--n:conf_high-->72<!--/n--> высокая, <!--n:conf_med-->6<!--/n--> средняя, <!--n:conf_low-->3<!--/n--> низкая; <!--n:mapping_blank_rows-->2<!--/n--> пустых строки (один сорвавшийся образец) |

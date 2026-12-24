@@ -183,7 +183,7 @@ The repository holds one observational image set. Counts below are computed from
 | What | Number |
 |---|---|
 | Image files in the manifest | <!-- claim:f-p2-density-results-dataset-size --><!--n:images_total-->990<!--/n--> (<!--n:images_heic-->972<!--/n--> HEIC eyepiece fields + <!--n:images_png-->18<!--/n--> PNG digital microscopy)<!-- /claim:f-p2-density-results-dataset-size --> |
-| <!-- claim:s-saccharomyces-jpg-previews -->JPEG previews<!-- /claim:s-saccharomyces-jpg-previews --> | <!--n:jpg_previews-->0<!--/n--> |
+| <!-- claim:s-saccharomyces-jpg-previews -->JPEG previews<!-- /claim:s-saccharomyces-jpg-previews --> | <!--n:jpg_previews-->972<!--/n--> |
 | Images that carry an observation date | <!-- claim:f-p3-design-prereg-images-dated-subset --><!--n:images_dated-->198<!--/n--> (<!--n:date_first-->2026-04-19<!--/n--> to <!--n:date_last-->2026-04-22<!--/n-->); <!--n:images_undated-->792<!--/n--> are undated<!-- /claim:f-p3-design-prereg-images-dated-subset --> |
 | Journal mapping | <!-- claim:f-p3-design-prereg-journal-mapping-coverage --><!--n:mapping_rows-->81<!--/n--> rows covering <!--n:mapping_images-->967<!--/n--> images in <!--n:cycles-->3<!--/n--> cycles (set 1: <!--n:set1_rows-->17<!--/n--> rows, set 2: <!--n:set2_rows-->32<!--/n-->, set 3: <!--n:set3_rows-->32<!--/n-->)<!-- /claim:f-p3-design-prereg-journal-mapping-coverage --> |
 | Mapping confidence | <!--n:conf_high-->72<!--/n--> high, <!--n:conf_med-->6<!--/n--> medium, <!--n:conf_low-->3<!--/n--> low; <!--n:mapping_blank_rows-->2<!--/n--> blank rows (one failed sample) |

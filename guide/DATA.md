@@ -15,7 +15,7 @@ The repository holds one observational image set. Counts below are computed from
 | What | Number |
 |---|---|
 | Image files in the manifest | <!-- claim:f-p2-density-results-dataset-size --><!--n:images_total-->990<!--/n--> (<!--n:images_heic-->972<!--/n--> HEIC eyepiece fields + <!--n:images_png-->18<!--/n--> PNG digital microscopy)<!-- /claim:f-p2-density-results-dataset-size --> |
-| <!-- claim:s-saccharomyces-jpg-previews -->JPEG previews<!-- /claim:s-saccharomyces-jpg-previews --> | <!--n:jpg_previews-->0<!--/n--> |
+| <!-- claim:s-saccharomyces-jpg-previews -->JPEG previews<!-- /claim:s-saccharomyces-jpg-previews --> | <!--n:jpg_previews-->972<!--/n--> |
 | Images that carry an observation date | <!-- claim:f-p3-design-prereg-images-dated-subset --><!--n:images_dated-->198<!--/n--> (<!--n:date_first-->2026-04-19<!--/n--> to <!--n:date_last-->2026-04-22<!--/n-->); <!--n:images_undated-->792<!--/n--> are undated<!-- /claim:f-p3-design-prereg-images-dated-subset --> |
 | Journal mapping | <!-- claim:f-p3-design-prereg-journal-mapping-coverage --><!--n:mapping_rows-->81<!--/n--> rows covering <!--n:mapping_images-->967<!--/n--> images in <!--n:cycles-->3<!--/n--> cycles (set 1: <!--n:set1_rows-->17<!--/n--> rows, set 2: <!--n:set2_rows-->32<!--/n-->, set 3: <!--n:set3_rows-->32<!--/n-->)<!-- /claim:f-p3-design-prereg-journal-mapping-coverage --> |
 | Mapping confidence | <!--n:conf_high-->72<!--/n--> high, <!--n:conf_med-->6<!--/n--> medium, <!--n:conf_low-->3<!--/n--> low; <!--n:mapping_blank_rows-->2<!--/n--> blank rows (one failed sample) |
@@ -101,14 +101,14 @@ Blinding in practice: the scoring scripts (`scripts/llm_analysis/`) <!-- claim:s
 
 *Folder · What it holds*
 
-- **`data/photos/`**<br>*What it holds:* Flat photo set: `manifest.json`, `journal-mapping.csv` and `.json`, `journal-note.txt`, `original/` (HEIC and PNG), `jpg/` (<!--n:jpg_previews-->0<!--/n--> previews)
+- **`data/photos/`**<br>*What it holds:* Flat photo set: `manifest.json`, `journal-mapping.csv` and `.json`, `journal-note.txt`, `original/` (HEIC and PNG), `jpg/` (<!--n:jpg_previews-->972<!--/n--> previews)
 - **`data/control-01` to `control-03`, `data/sample-ch17`, `sample-ch19`, `sample-ch21`, `sample-ch17-19`**<br>*What it holds:* Protocol-aligned analysis bins, placeholders only
 - **`data/equipment/`, `data/microscopy/`**<br>*What it holds:* Equipment-setup and microscopy photographs
 - **`results/cv_analysis/`**<br>*What it holds:* `white_counts.csv`, `white_counts_morpho.csv`, `occupancy_full.csv` (and `.json` twins)
 - **`results/llm_blind/`, `results/llm_full/`**<br>*What it holds:* Pilot blind runs and the final LLM scoring
 - **`reports/`**<br>*What it holds:* Protocol (EN, RU) and the density report with its charts
 - **`scripts/`**<br>*What it holds:* `cv_analysis/`, `llm_analysis/` and `fetch_literature.py` (<!--n:scripts_py-->9<!--/n--> Python files)
-- **`charts/mermaid/`**<br>*What it holds:* <!--n:charts_mermaid-->0<!--/n--> rendered diagrams of the earlier README
+- **`charts/mermaid/`**<br>*What it holds:* <!--n:charts_mermaid-->4<!--/n--> rendered diagrams of the earlier README
 - **`protocols/`**<br>*What it holds:* Empty placeholder
 
 The repository is <!-- claim:s-saccharomyces-repo-size -->about 2.4 GB with about 2,050 tracked files<!-- /claim:s-saccharomyces-repo-size --> (2050), mostly raw microscopy and equipment photographs under `data/`; see [`data/README.md`](../data/README.md) for the data hub. That hub is partly stale (see [Open questions](OPEN.md)). The full annotated folder tree is on [Navigation](NAVIGATION.md#folder-tree).
