@@ -1,0 +1,42 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "Chrono-Regulatory Effects of Hyperbolic Field Modulation on Saccharomyces cerevisiae Fermentation Dynamics"
+type: dataset
+authors:
+  - family-names: Ovseannicova
+    given-names: Valeria
+  - family-names: Ovseannicov
+    given-names: Alexandr
+  - family-names: Ovseannicova
+    given-names: Galina
+  - family-names: Kapustin
+    given-names: Mykhailo
+  - family-names: Zmiienko
+    given-names: Kyryl
+  - family-names: Banchenko
+    given-names: Denis
+repository-code: "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"
+url: "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"
+identifiers:
+  - type: url
+    value: "https://osf.io/jgt3h"
+    description: "OSF project (not a registration)"
+license: CC-BY-NC-ND-4.0
+references:
+  - type: article
+    title: "Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (Combined report on three experimental studies)"
+    authors:
+      - family-names: Banchenko
+        given-names: Denis
+      - family-names: Ovseannicova
+        given-names: Valeria
+      - family-names: Kapustin
+        given-names: Mykhailo
+      - family-names: Zmiienko
+        given-names: Kyryl
+    doi: 10.66082/asrp-2026-003
+    year: 2026
+    journal: "ASRP Science"
+    notes: "Self-published: ASRP Science is ASRP's own imprint."
+abstract: >-
+  Preliminary results; the irradiation and fermentation track is stated as ongoing. A patent application is not validation of the field effect.
