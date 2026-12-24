@@ -15,7 +15,7 @@
 | Что | Число |
 |---|---|
 | Файлов снимков в манифесте | <!-- claim:f-p2-density-results-dataset-size --><!--n:images_total-->990<!--/n--> (<!--n:images_heic-->972<!--/n--> полей окуляра HEIC + <!--n:images_png-->18<!--/n--> PNG цифровой микроскопии)<!-- /claim:f-p2-density-results-dataset-size --> |
-| <!-- claim:s-saccharomyces-jpg-previews -->JPEG-превью<!-- /claim:s-saccharomyces-jpg-previews --> | <!--n:jpg_previews-->972<!--/n--> |
+| <!-- claim:s-saccharomyces-jpg-previews -->JPEG-превью<!-- /claim:s-saccharomyces-jpg-previews --> | <!--n:jpg_previews-->0<!--/n--> |
 | Снимков с датой наблюдения | <!-- claim:f-p3-design-prereg-images-dated-subset --><!--n:images_dated-->198<!--/n--> (<!--n:date_first-->2026-04-19<!--/n--> — <!--n:date_last-->2026-04-22<!--/n-->); без даты <!--n:images_undated-->792<!--/n--><!-- /claim:f-p3-design-prereg-images-dated-subset --> |
 | Сопоставление по журналу | <!-- claim:f-p3-design-prereg-journal-mapping-coverage --><!--n:mapping_rows-->81<!--/n--> строк на <!--n:mapping_images-->967<!--/n--> снимков в <!--n:cycles-->3<!--/n--> циклах (набор 1: <!--n:set1_rows-->17<!--/n--> строк, набор 2: <!--n:set2_rows-->32<!--/n-->, набор 3: <!--n:set3_rows-->32<!--/n-->)<!-- /claim:f-p3-design-prereg-journal-mapping-coverage --> |
 | Уверенность сопоставления | <!--n:conf_high-->72<!--/n--> высокая, <!--n:conf_med-->6<!--/n--> средняя, <!--n:conf_low-->3<!--/n--> низкая; <!--n:mapping_blank_rows-->2<!--/n--> пустых строки (один сорвавшийся образец) |
@@ -101,14 +101,14 @@ pandas>=2.1.0            # data management
 
 *Папка · Что в ней*
 
-- **`data/photos/`**<br>*Что в ней:* Плоский набор фото: `manifest.json`, `journal-mapping.csv` и `.json`, `journal-note.txt`, `original/` (HEIC и PNG), `jpg/` (<!--n:jpg_previews-->972<!--/n--> превью)
+- **`data/photos/`**<br>*Что в ней:* Плоский набор фото: `manifest.json`, `journal-mapping.csv` и `.json`, `journal-note.txt`, `original/` (HEIC и PNG), `jpg/` (<!--n:jpg_previews-->0<!--/n--> превью)
 - **`data/control-01` — `control-03`, `data/sample-ch17`, `sample-ch19`, `sample-ch21`, `sample-ch17-19`**<br>*Что в ней:* Аналитические корзины по протоколу, только заглушки
 - **`data/equipment/`, `data/microscopy/`**<br>*Что в ней:* Фото установки и микроскопии
 - **`results/cv_analysis/`**<br>*Что в ней:* `white_counts.csv`, `white_counts_morpho.csv`, `occupancy_full.csv` (и близнецы `.json`)
 - **`results/llm_blind/`, `results/llm_full/`**<br>*Что в ней:* Пилотные слепые прогоны и итоговая оценка LLM
 - **`reports/`**<br>*Что в ней:* Протокол (EN, RU) и отчёт по плотности с графиками
 - **`scripts/`**<br>*Что в ней:* `cv_analysis/`, `llm_analysis/` и `fetch_literature.py` (<!--n:scripts_py-->9<!--/n--> файлов Python)
-- **`charts/mermaid/`**<br>*Что в ней:* <!--n:charts_mermaid-->4<!--/n--> отрисованные схемы прежнего README
+- **`charts/mermaid/`**<br>*Что в ней:* <!--n:charts_mermaid-->0<!--/n--> отрисованные схемы прежнего README
 - **`protocols/`**<br>*Что в ней:* Пустая заглушка
 
 Репозиторий занимает <!-- claim:s-saccharomyces-repo-size -->около 2,4 ГБ (≈2.4 GB), около 2050 отслеживаемых файлов<!-- /claim:s-saccharomyces-repo-size --> (2,050), в основном сырые фото микроскопии и оборудования в `data/`; хаб данных — [`data/README.md`](../data/README.md). Этот хаб частично устарел (см. [Открытые вопросы](OPEN.ru.md)). Полное дерево папок — на странице [Навигация](NAVIGATION.ru.md#дерево-папок).
