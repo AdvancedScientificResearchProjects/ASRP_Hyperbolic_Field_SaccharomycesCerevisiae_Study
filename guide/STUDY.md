@@ -10,17 +10,17 @@
 
 ## What this study is
 
-This research project investigates the effects of hyperbolic field modulation on biological process dynamics using *Saccharomyces cerevisiae* as a model system. The study is part of a broader research program focused on chrono-regulatory and biochronal mechanisms in living systems.
+This research project investigates the effects of hyperbolic field modulation on biological process dynamics using *Saccharomyces cerevisiae* as a model system. <!-- claim:s-saccharomyces-chrono-regulatory-programme -->The study is part of a broader research program focused on chrono-regulatory and biochronal mechanisms in living systems.<!-- /claim:s-saccharomyces-chrono-regulatory-programme -->
 
-The central objective is to determine whether controlled exposure to a structured physical field can induce measurable changes in fermentation kinetics, metabolic activity, and temporal organization of biochemical processes. Yeast fermentation provides a well-characterized and quantifiable system for assessing rate-based biological responses under controlled experimental conditions.
+The central objective is to determine whether controlled exposure to a structured physical field can induce measurable changes in fermentation kinetics, metabolic activity, and temporal organization of biochemical processes.<!-- /claim:f-p1-thesis-readme-central-objective-field-changes-fermentation --> Yeast fermentation provides a well-characterized and quantifiable system for assessing rate-based biological responses under controlled experimental conditions.
 
-The study employs a controlled experimental design comparing exposed and non-exposed samples, with continuous and time-resolved measurements of fermentation dynamics. Primary outcome measures include fermentation rate, gas production, and temporal progression of metabolic activity.
+The study employs a controlled experimental design comparing exposed and non-exposed samples, with continuous and time-resolved measurements of fermentation dynamics. Primary outcome measures include fermentation rate, gas production, and temporal progression of metabolic activity.<!-- /claim:s-saccharomyces-design-continuous-measurements -->
 
-This work aims to establish a reproducible experimental framework for investigating field-mediated modulation of biological systems, with potential implications for broader applications in biophysics, systems biology, and non-pharmacological regulation of biological processes.
+This work aims to establish a reproducible experimental framework for investigating field-mediated modulation of biological systems<!-- /claim:s-saccharomyces-reproducible-framework-aim -->, with potential implications for broader applications in biophysics, systems biology, and non-pharmacological regulation of biological processes.
 
-All experimental materials, protocols, and data will be made available via the associated OSF project and integrated GitHub repository to ensure transparency and reproducibility.
+All experimental materials, protocols, and data will be made available via the associated OSF project and integrated GitHub repository to ensure transparency and reproducibility.<!-- /claim:s-saccharomyces-data-to-be-on-osf -->
 
-**Where it stands.** Yeast cells were imaged under four conditions (a control and three emitter channels) in <!--n:cycles-->3<!--/n--> repeated experiments. In the two repeats that have cell counts, channel 17 shows more cells per field than control (<!--n:pct_ch17-->+83<!--/n-->%) and channel 21 fewer (<!--n:pct_ch21-->−21<!--/n-->%), and a blind AI scorer agrees on the ordering; the third repeat points the other way. The study calls this a preliminary directional signal, not a confirmed effect. Fermentation kinetics, viability and the channel 19 division-rate hypothesis have not been tested. A patent application is an IP claim, not validation of the field effect.
+**Where it stands.** Yeast cells were imaged under four conditions (a control and three emitter channels) in <!--n:cycles-->3<!--/n--> repeated experiments. <!-- claim:p-density-order -->In the two repeats that have cell counts, channel 17 shows more cells per field than control (<!--n:pct_ch17-->+83<!--/n-->%) and channel 21 fewer (<!--n:pct_ch21-->−21<!--/n-->%), and a blind AI scorer agrees on the ordering; the third repeat points the other way.<!-- /claim:p-density-order --> The study calls this a preliminary directional signal, not a confirmed effect. <!-- claim:f-p1-thesis-readme-fermentation-viability-untested -->Fermentation kinetics, viability and the channel 19 division-rate hypothesis have not been tested.<!-- /claim:f-p1-thesis-readme-fermentation-viability-untested --> A patent application is an IP claim, not validation of the field effect.
 
 <div align="center">
 <a href="assets/diagrams/programme-map.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/programme-map-mobile.en.svg"><img src="assets/diagrams/programme-map.en.svg" width="100%" alt="Three cards: fermentation kinetics (registered primary track, no data, not done), viability stain (registered, first batch used none, pending), density imaging (990 images in 3 cycles, preliminary); below, the registered design of 11 hypotheses and five groups, of which the data holds four"></picture></a>
@@ -48,7 +48,7 @@ Two lanes of eight events, in order, not to scale. Lane one, the plan drawn in t
 </details>
 </div>
 
-The upper lane is the plan as the earlier README drew it (`charts/mermaid/root_3.png`, still in the repository). The lower lane is what git history and the files record; each date was checked against its source when the picture was built. The plan places irradiation experiments in the second quarter of 2026 and data collection in the second half; the repository holds photographs dated <!--n:date_first-->2026-04-19<!--/n--> to <!--n:date_last-->2026-04-22<!--/n--> (<!--n:images_dated-->198<!--/n--> of <!--n:images_total-->990<!--/n--> carry a date) and no later experimental record.
+The upper lane is the plan as the earlier README drew it (`charts/mermaid/root_3.png`, still in the repository). The lower lane is what git history and the files record; each date was checked against its source when the picture was built. The plan places irradiation experiments in the second quarter of 2026 and data collection in the second half; <!-- claim:f-p1-thesis-readme-timeline-plan-vs-record -->the repository holds photographs dated <!--n:date_first-->2026-04-19<!--/n--> to <!--n:date_last-->2026-04-22<!--/n--> (<!--n:images_dated-->198<!--/n--> of <!--n:images_total-->990<!--/n--> carry a date) and no later experimental record.<!-- /claim:f-p1-thesis-readme-timeline-plan-vs-record -->
 
 <div align="center">
 <a href="assets/diagrams/plan-milestones.en.svg"><picture><source media="(max-width: 600px)" srcset="assets/diagrams/plan-milestones-mobile.en.svg"><img src="assets/diagrams/plan-milestones.en.svg" width="100%" alt="Earlier plan diagram: team assembled and protocol defined, emitter upgrade, microscopy and staining validated, OSF submission and acceptance, irradiation experiments, data collection, publication preparation"></picture></a><br>
@@ -83,8 +83,8 @@ The earlier README lists eight researchers; the two laboratory assistants are no
 
 ## Status
 
-**Last updated** (earlier README): June 2026. **Status:** Preliminary results; the irradiation and fermentation track is stated as ongoing.
+**Last updated** (earlier README): June 2026. **Status:** Preliminary results; <!-- claim:f-p1-thesis-readme-status-preliminary-ongoing -->the irradiation and fermentation track is stated as ongoing.<!-- /claim:f-p1-thesis-readme-status-preliminary-ongoing -->
 
 ### Roadmap
 
-The density batch is the first analysed slice of a larger preregistered programme. The full protocol (<!--n:hypotheses-->11<!--/n--> OSF-registered hypotheses, RCT N=25–50, double-blind) covers the irradiation/fermentation track that is still ongoing. Pending: additional cycles (≥5), staining/viability, OD600 calibration, and the full CV pipeline scripts.
+The density batch is the first analysed slice of a larger preregistered programme.<!-- /claim:f-p4-archive-fieldlit-density-batch-registered-programme --> The full protocol (<!--n:hypotheses-->11<!--/n--> OSF-registered hypotheses, RCT N=25–50, double-blind) covers the irradiation/fermentation track that is still ongoing. Pending: additional cycles (≥5), staining/viability, OD600 calibration, and the full CV pipeline scripts.

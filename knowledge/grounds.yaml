@@ -1,0 +1,888 @@
+# What the statements of this study rest on (ADR-0018 of ASRP_All_Memory, knowledge standard 1.4, section 15).
+# README.md copies sections of guide/, so marks stand in guide/; README.md is marked only outside the copied sections.
+# Memory facts and journal articles written from this study are its retellings: such links are circular and are not written.
+standard: asrp-knowledge/1.4
+corner: hyperbolic-saccharomyces
+enforce: warn
+marks:
+- id: f-p1-thesis-readme-analysed-data-single-batch
+  at: README.md
+  sha: {en: 'h1:d26b6a8da80e320ec11ccf63c75fe19c7c3f096c7c3dc4ed92908c1ffa0b6a24', ru: 'h1:766c279646a03dcbbbffd78d851a92317b29b4f44990cb48697c7458315bd60d'}
+- id: f-p1-thesis-readme-fermentation-viability-untested
+  at: README.md
+  sha: {en: 'h1:7eecce7a5556bd8b738dda6426351fef25f0e128129defbf8a1d390b59ccff67', ru: 'h1:df8ebc0b6cebaeadbc4cd71ca1ae98793fb9107439a42774befbe0eb0fc1083b'}
+- id: f-p1-thesis-readme-patent-application-not-validation
+  at: README.md
+  sha: {en: 'h1:7621186b39e1d139cc1738f95152153f6488f8df85aa7b19664ed7c0ffaf2602', ru: 'h1:140e0ac2f36150fbd73b4e0be45419237a153ff10cc7be8066a1b151f16920a9'}
+- id: f-p1-thesis-readme-central-objective-field-changes-fermentation
+  at: guide/STUDY.md
+  sha: {en: 'h1:7f06b116c418e3b55da6dfe309f841d0e83f5214ddb1172a4b6e32238126bfb4', ru: 'h1:51aa39d2a29b34c2338dcdf2a5df3bc3a63884ba1b9011b32912002adbbfe6b8'}
+- id: p-density-order
+  at: guide/STUDY.md
+  sha: {en: 'h1:656b6f07d3fe9a6dfa9bfab1fe108a14d9ebae5eaea7bddab999af9606a2582e', ru: 'h1:9e76ccc093d203dcea185192bfda1da6d5f0fd3a3982861a8dbd2b2c10644a5d'}
+- id: f-p1-thesis-readme-fermentation-viability-untested
+  at: guide/STUDY.md
+  sha: {en: 'h1:c4690b9d0c20ce7d1d2d31b4d1e9377ad579176699c4db1104bae98a17a2af5f', ru: 'h1:5457b739640dded11cf42c829db70310deef04ebffeb3d194511f6702bcb697c'}
+- id: f-p1-thesis-readme-timeline-plan-vs-record
+  at: guide/STUDY.md
+  sha: {en: 'h1:122bba808117ee35b89aa4f7c15e8aefa0a1f08b1afd6f02017fe116114cc254', ru: 'h1:b804712739d3075ca998613aac7dd157a60534af98784aa36ab5cb1ff0830821'}
+- id: f-p1-thesis-readme-registered-design-rct
+  at: guide/DESIGN.md
+  sha: {en: 'h1:4181ef53ab636b8656381768f47274b4d971377606abd1de884720356bbfa66a', ru: 'h1:7ca2ba5184ad8cbe607e2f512616cbb11562d34849a4549cf1110c3b2b79ea96'}
+- id: f-p3-design-prereg-sample-size
+  at: guide/DESIGN.md
+  sha: {en: 'h1:6dec6f525bbe75d4c9f5f056989cee1e6d01b230b996c620703aec9ab1fc1a93', ru: 'h1:6dec6f525bbe75d4c9f5f056989cee1e6d01b230b996c620703aec9ab1fc1a93'}
+- id: f-p3-design-prereg-temperature-two-sites
+  at: guide/DESIGN.md
+  sha: {en: 'h1:bc863c5bf263a5a31f13d020dce6c29c47ea5f3fa406d879c35e5d214fd9f2e4', ru: 'h1:ac69dbd14c6b187d5ca7878774406d350958669a592fa362b24458c41dce16b0'}
+- id: f-p2-density-results-dataset-size
+  at: guide/DATA.md
+  sha: {en: 'h1:37fa7574af7183afc8d9cd2f291d0ab6094cc8ca9a182930a821f90eb4f32cf2', ru: 'h1:04d6aef38afc2ac677aa3cf0d32c752a4172715a7e2bab3d07e75f5777ba341f'}
+- id: f-p3-design-prereg-images-dated-subset
+  at: guide/DATA.md
+  sha: {en: 'h1:d3664e07eca994353854966eb3e71ba35829be82bd079192bc37aa38213f39e2', ru: 'h1:665ba6d993f7ca7affeb9710cdc7388583dbc2420b05927c9247d20b80ce4155'}
+- id: f-p3-design-prereg-journal-mapping-coverage
+  at: guide/DATA.md
+  sha: {en: 'h1:44c18507c48b8464279298840c6e062ae2f44c1fa5b0d8cdf7c2b4ad5f2d974b', ru: 'h1:24745a4d1e9b91dce4fb508824de830a6b672092caac747cbf9167362f6b4d17'}
+- id: f-p1-thesis-readme-channel-label-from-journal
+  at: guide/DATA.md
+  sha: {en: 'h1:267af73cb6dd194930df7cf7af2bcb94a7c0d4db1c511c2dec86c1422ff7a402', ru: 'h1:2189cb5375fd39f978d5b595b9df3c2772f9e084b1d2b9cfec9f48f189d43556'}
+- id: f-p2-density-results-journal-mapping-coverage
+  at: guide/DATA.md
+  sha: {en: 'h1:267af73cb6dd194930df7cf7af2bcb94a7c0d4db1c511c2dec86c1422ff7a402', ru: 'h1:2189cb5375fd39f978d5b595b9df3c2772f9e084b1d2b9cfec9f48f189d43556'}
+- id: f-p2-density-results-pseudoreplication
+  at: guide/DATA.md
+  sha: {en: 'h1:3694704043400435bded2ec4e5ad97c7ebe278585b03d7e976b606e9aea9be38', ru: 'h1:64f89a2ac3a84cab9b35f5431dec91ebba39f2116c4bce4aaa6b5c5af670f36d'}
+- id: f-p2-density-results-methods-not-independent
+  at: guide/DATA.md
+  sha: {en: 'h1:7c719abfa4be0b1034c646f6fa4bb87d1c286f50218177081c123cb8428b3e37', ru: 'h1:272da4bc0d364fff76f5b389b47ea2535c2e9d33308775be5bafc757b88d5648'}
+- id: f-p2-density-results-combined-evidence-verdict
+  at: guide/RESULTS.md
+  sha: {en: 'h1:6f0003b0245818876a6ee0a32a7b019cc0e79e9793869c23faf181014bd55465', ru: 'h1:d530f1aefd153b3224f3221bcbcad8bed27cc4d5b3f911b8e161e21a9c6b8c57'}
+- id: f-p1-thesis-readme-numbers-reproduce-report
+  at: guide/RESULTS.md
+  sha: {en: 'h1:5ba022b5868a0c0253a1f5905e74bbba8ddafb803b766be27085a2ee0f278889', ru: 'h1:1c54a73039f2b467ab82bf8d128a7205e9a0f30a2fa0ab33153e282023d38822'}
+- id: f-p2-density-results-ch17-growth-enhancer
+  at: guide/RESULTS.md
+  sha: {en: 'h1:cec39d29e3a71969283a810cc4bc6e8cf9396100e2cf153dcf75b4701ee9c2e4', ru: 'h1:9ecfa93cc170138d425d222a681c99e6a4f04d75adf1755f986d054a757262f1'}
+- id: f-p2-density-results-ch21-matches-prediction
+  at: guide/RESULTS.md
+  sha: {en: 'h1:e3ae9825066fed0786df4b0dcc7486fdf3902f2d3596cb8c5bdaed24205cf94e', ru: 'h1:c8882acf00cef96e14280df7a862c17420076af8e66c0e5bf0bbb28411f0e892'}
+- id: f-p2-density-results-ch19-verdict-unsupported
+  at: guide/RESULTS.md
+  sha: {en: 'h1:d9d9a08d1a1988ab6ecc9779bcc5c0d89200ba3557460653f63198b9378d8544', ru: 'h1:13c779dfa7580ae3f7e0b5a451a1cc46cc3b10fd71a5614e4c41cf4501b25ab4'}
+- id: f-p2-density-results-confirmation-needs-5
+  at: guide/RESULTS.md
+  sha: {en: 'h1:3ae3b8fda17113dcfb59d927340446e3b6dd42ce3761cc99c50fd5e8f67ad508', ru: 'h1:799323d6a8031571d35e9bfc633f16ccff9f6bca6282f8d94e69ef49aec407eb'}
+- id: f-p1-thesis-readme-only-density-signal-shown
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:1b902829669861e29bd4498911d73c4b97c7d5e97d533fd61191eaedccbb34b9', ru: 'h1:9e98e4762cd00df1f5f9086e9d09e19bcc6f7e4446f4cb2d03b330f401b29acf'}
+- id: f-p1-thesis-readme-channels-19-21-depend-on-plasma
+  at: guide/ECOSYSTEM.md
+  sha: {en: 'h1:68acda1b4c910c597c2394adda5e139c7cfb0efb1e8f706fd448fa11cf68a76c', ru: 'h1:09239fa88c6cfff580cfa0015dba6e65e2d6a33597135748b7af04770c1f0cba'}
+- id: f-p4-archive-fieldlit-plasma-precedent-for-channel-predictions
+  at: guide/ECOSYSTEM.md
+  sha: {en: 'h1:0f22282645da84c30a559def177cedc2ffed82d0604ec1c756cec11c8c5b5d40', ru: 'h1:900e546d5317dc00a5dbc1aef40106ea92c25e9e6fc8267e03dcf4949d20d617'}
+- id: f-p1-thesis-readme-plasma-study-hypothesis-source-only
+  at: guide/ECOSYSTEM.md
+  sha: {en: 'h1:c2003cfad254130c748bdbdc1df96949a5de53982b7a30821eabe8d89b463453', ru: 'h1:30fa9f3c5b3665eb2c25a0cebeb66eeb6e7aa4f7712b000b838ad37ed50f1ebd'}
+- id: f-p1-thesis-readme-no-published-article-cited
+  at: guide/ECOSYSTEM.md
+  sha: {en: 'h1:de5a20724a9d0213834f1ed61cf71f5b89e0553339c7d0add70fc4cd30876728', ru: 'h1:7baa81f0b32c7521c2a95787d1560d2031b94a693c9aa20ee5070e505ce84a31'}
+- id: f-p2-density-results-osf-registration-readme-only
+  at: guide/ECOSYSTEM.md
+  sha: {en: 'h1:0736fcbe218b12e9b1c02732b1de57ba486cb9a64e53ada44fd2df9f4ace39ac', ru: 'h1:e7eb5d15dab839cb7ccd6e7f57fc30608050e30121e0c079128d1513372cf4d7'}
+- id: f-p3-design-prereg-registered-title-differs
+  at: guide/ECOSYSTEM.md
+  sha: {en: 'h1:c9f431febbbe7921f78f1ddc12bb447fba0a39badf2ae36d4f79a0cd01015398', ru: 'h1:fe054a3f416506a2368c57843dbf670630ed15105633ab1ff215dccbefaafc7e'}
+- id: f-p1-thesis-readme-patent-same-hardware-family
+  at: guide/ECOSYSTEM.md
+  sha: {en: 'h1:ecaad49507e3071db12fa2eb5ec588e4d28ea7c77dbc3e8a71f7dc1dee7fdfcb', ru: 'h1:74af04ac6e4679d4dbae1e6bd946390cff2e96c31f41fb9a461fae5995d1e380'}
+- id: f-p4-archive-fieldlit-patent-application-kz-2025-1095
+  at: guide/ECOSYSTEM.md
+  sha: {en: 'h1:d9308cf8a989c702863321244f89178b7e0c834ee841668dc8b8304ed91143be', ru: 'h1:7875a99283df86b488da1b8b131fca37b4d974880e904ad880aaddd28875ac02'}
+- id: f-p1-thesis-readme-prereg-primary-outcomes-differ
+  at: guide/OPEN.md
+  sha: {en: 'h1:e91dc643164fc69140da9724f008dd131ab0817590a469807871e51422745297', ru: 'h1:ed9f50a1370bd3ff905cb80135fe1a1a668578f95770a78adeaa921ed693836f'}
+- id: f-p1-thesis-readme-stain-strength-inconsistent
+  at: guide/OPEN.md
+  sha: {en: 'h1:50810a4307a160c15508ef3249d5a982205073d5da876bf37cacb140e6014823', ru: 'h1:7e8c3b0eb39df97287c96b11391b857ef483c13635dfe6496bc51f5d5483cf74'}
+- id: f-p3-design-prereg-channels-are-software-ids
+  at: guide/OPEN.md
+  sha: {en: 'h1:15293527aef1d4e720948da966e768772c1a599e2517c1d7ad49dd80029d7e0b', ru: 'h1:54ce11cdebedb75f12531cdc5f9f4151de9b3b222aac286c71f07d11de9d3b2b'}
+- id: f-p1-thesis-readme-combined-group-no-data
+  at: guide/OPEN.md
+  sha: {en: 'h1:70dbe25ac59a6db797903cb6397d7faaa6b3462d6a326a9b42221c33dbf5d7ed', ru: 'h1:2c65454058e7bdd3ec01dd1a244b020446422d38ba8d941af692d24c2376c798'}
+- id: f-p1-thesis-readme-pilot-blind-runs-presumed-stain
+  at: guide/OPEN.md
+  sha: {en: 'h1:aa05ef0ff2cf5af26330b9e5b2ff77782107edf396810b43c5a14b7f1a9beda3', ru: 'h1:c8adb555d98c529251991e3c737a5bec49c50418131ee6eb186f4eb2a0f47838'}
+- id: f-p1-thesis-readme-ch17-blue-whale-precedent-unsourced
+  at: guide/OPEN.md
+  sha: {en: 'h1:d4693fba07e0cca5cf2822f4963b5e1c1b36eb3a768a55c501e73a0de4d659fd', ru: 'h1:9f29c5284045d02b878b4c14dfbc7ade3dd06e3a0fa30384e277b50d974725fb'}
+- id: f-p1-thesis-readme-blinding-at-scoring-only
+  at: guide/OPEN.md
+  sha: {en: 'h1:b648210ad3ceaaefae6bca431ecbd0578b6c3b66427ada104874831998c123f0', ru: 'h1:d7670aab921a06af8ffb2ade882efd538ddb1acf6ab250fe962fa65a66b5c91c'}
+- id: f-p1-thesis-readme-patent-application-not-validation
+  at: guide/ETHICS.md
+  sha: {en: 'h1:fd648439d0c19de0a513eeb5bfd1c2ae48caa813919fe0c2b61d17341d301968', ru: 'h1:a4bb3a3ed93b37fcb78f10ce48443157287bd16e67e85e6991317f4b33402ebb'}
+- id: f-p1-thesis-readme-status-preliminary-ongoing
+  at: guide/STUDY.md
+  sha: {en: 'h1:02087e4d665149758270e6d9d8be628861be7ffaff5875eefb8cf5de2d25bb38', ru: 'h1:cec7996b0ac7f1237c6d10eb8a5046f9dac4a26b56ac5303e47e87060da2465f'}
+- id: f-p1-thesis-readme-results-do-not-establish-effect
+  at: guide/ETHICS.md
+  sha: {en: 'h1:8084d0451a01670cc7e3d3be3d016b2f4bf751fb61dccba3ef0fb015630795a1', ru: 'h1:ef8e5025aa8950900f235f75a0664a0b300857b1bde4e0a27d6237695a5f5324'}
+- id: f-p1-thesis-readme-occupancy-rank-cycles-2-3
+  at: guide/RESULTS.md
+  sha: {en: 'h1:06c33a80ab32692692824461a6caacbb5bb1381965d7028fd9b2c70415cb26d9', ru: 'h1:38d914ef2fc42f39508d276d6524963fd25923d3718406c0bb3a190624176bfc'}
+- id: f-p2-density-results-area-all-channels-smaller
+  at: guide/RESULTS.md
+  sha: {en: 'h1:f963cf97add5075606befc70fb60e932e278a864ce73322ee0786bd4dd7aedd3', ru: 'h1:fd835dc8f56d928b8f505865028ded9ac930efe8e996936df32f08e7eabd4015'}
+- id: f-p1-thesis-readme-cell-shape-ch17-ch21-ns
+  at: guide/RESULTS.md
+  sha: {en: 'h1:57e86c3a20bd3cf3d1501f8a13f252a130528cd2becf06cd7e2211495619641b', ru: 'h1:f038f256c597606cbd02585022cd3d5da68e18ae25a37e327c9dff714166ffe2'}
+- id: f-p2-density-results-order-all-methods
+  at: guide/RESULTS.md
+  sha: {en: 'h1:67da3c9de439c02600a66bc130b9bd2a72c537358715504a21ce1838c3226acd', ru: 'h1:3d1fc76e226b93945705b2304bfb007b8e4400c8ee18e53fe0276792936d0640'}
+- id: f-p2-density-results-ch19-count-expected
+  at: guide/RESULTS.md
+  sha: {en: 'h1:a4480f5accec118655a7a9400f13cac724937a0f49cfefaef4877fa321bb4da7', ru: 'h1:351108466bf15892cf6622c0e32e483bfb9fbdf583db37b61e7c67c7aa8f1c77'}
+- id: f-p4-archive-fieldlit-density-batch-registered-programme
+  at: guide/STUDY.md
+  sha: {en: 'h1:294ebef4b8f8bddd2d2c075dc61239d47d0e7802fabcbc28897e80420ba32321', ru: 'h1:e0110667f40b89d7d4b6acc791f8872fc9c4262146f8b9186b360a05fc408b75'}
+- id: f-p4-archive-fieldlit-all-hypotheses-prereg
+  at: guide/DESIGN.md
+  sha: {en: 'h1:cbc9a5478d1d36e2b9f2c8a26cc9bf89bdb0d4d17d08e49d1699aff942276b67', ru: 'h1:e8df5dd298657d2ce605dabf20608bc8dfa4b7bf69a70f92b86b6e710d8e8be0'}
+- id: f-p3-design-prereg-prereg-ch17-unknown
+  at: guide/DESIGN.md
+  sha: {en: 'h1:b138db178c41be714babf8cf6350e73b7585b3470cf9728c07f7f581658aa23a', ru: 'h1:9963bd375d575bb0199951546815c4f0b5ef1c5d9a3fd077996f011421f8c07e'}
+- id: f-p3-design-prereg-emission-parameters
+  at: guide/DESIGN.md
+  sha: {en: 'h1:14aef0b09af969d31a3eadbbe4bd4f631206f55717050bc313a6109f744193e9', ru: 'h1:f9e85c80da612c01817f2a1bb1e74517d1a528adc8b1fa6004a10d34999c814b'}
+- id: f-p3-design-prereg-viability-assay-registered
+  at: guide/DESIGN.md
+  sha: {en: 'h1:088abcbb25e10f51a98570c0923a0504a50306e0036b9c99d1e69e50ff411bbb', ru: 'h1:892a7b0ec1af0c0cb40cc88a231f40bb7de011bb608d615af42b3a17299d9c05'}
+- id: f-p1-thesis-readme-first-batch-no-viability-stain
+  at: guide/DESIGN.md
+  sha: {en: 'h1:290af168f28584ac0b20b4637bd7915bce9b3302b303a6a74ec7cea5bf8cd4d0', ru: 'h1:fbe533a1b6c563094ef0e69ee3804a7b54bc286f9af5e12a6507408d1ad61343'}
+- id: f-p2-density-results-no-viability
+  at: guide/DESIGN.md
+  sha: {en: 'h1:290af168f28584ac0b20b4637bd7915bce9b3302b303a6a74ec7cea5bf8cd4d0', ru: 'h1:fbe533a1b6c563094ef0e69ee3804a7b54bc286f9af5e12a6507408d1ad61343'}
+- id: f-p3-design-prereg-registered-stat-plan
+  at: guide/DESIGN.md
+  sha: {en: 'h1:1967a1db5382e87cba8b5bf085ae775854351b2eb6b940c19351588732de69ce', ru: 'h1:dcf4421870d5e9cf1880b5b759a4d8b857ed3ad00798b0efb76bb12eca0a9d79'}
+- id: f-p2-density-results-lme-not-run
+  at: guide/DESIGN.md
+  sha: {en: 'h1:363b6d155ef7547e78013ac3ea02c0c64cb70fd8323afbdbdaa7e267e0743433', ru: 'h1:94b00a61268fef28aa50dcfaaf3fd10517c76ec52ca2aba35057ff8459175e13'}
+- id: f-p3-design-prereg-exclusion-rules
+  at: guide/DESIGN.md
+  sha: {en: 'h1:16a642fe8a0e6d8b52b3bbbbdc4bda37425d426f666343b46a0852cbf679fefe', ru: 'h1:9914c28b8689c78386f43804ff54a185a6356aa7b05131c69b364471cc9adc79'}
+- id: f-p2-density-results-percycle-rank
+  at: guide/RESULTS.md
+  sha: {en: 'h1:8796df94e0cd6b0e579c1d742bc53522707b282bbce4853a56805ae43378e99f', ru: 'h1:166dcd603a5ffb013bd215f3ea08e8306b50deb41924380673ae5628aa3b64bc'}
+- id: f-p3-design-prereg-triangulated-three-stacks-claim
+  at: guide/RESULTS.md
+  sha: {en: 'h1:f96e9750e09ad619fb45df1d9584bcf81aca2ca9099581827f5b10a243f0d2bd', ru: 'h1:8f7e5aae88f4113475de0b9a4fbd1541f285db5b650f2f82172b443716b993e6'}
+- id: f-p2-density-results-agreement-100x
+  at: guide/RESULTS.md
+  sha: {en: 'h1:fafb8ceadea717cff0ece2dc2fff3d6ce4084fbf68447820ce12b6ea0bfd61ba', ru: 'h1:6f37d65d5fd9da8e3d6d5d8feae3a6ce751fa0cd8dc41d7cca155ee510750253'}
+- id: f-p4-archive-fieldlit-cross-method-agreement-spearman
+  at: guide/RESULTS.md
+  sha: {en: 'h1:fafb8ceadea717cff0ece2dc2fff3d6ce4084fbf68447820ce12b6ea0bfd61ba', ru: 'h1:6f37d65d5fd9da8e3d6d5d8feae3a6ce751fa0cd8dc41d7cca155ee510750253'}
+- id: f-p2-density-results-pseudoreplication
+  at: guide/RESULTS.md
+  sha: {en: 'h1:790ca1f13e1cd47ed72602dc3c39422f7552aebaafec0a8c5b16d38392000972', ru: 'h1:79453a8ccd236bffca98dfb6616ed2da97b590de4802f7594ebf0e67e388b81a'}
+- id: f-p2-density-results-no-scale-bar
+  at: guide/RESULTS.md
+  sha: {en: 'h1:8bf97a3ab96b1e0cadeda28f88ec35e30bdb514e9e486eab6f17deb56ed6f41c', ru: 'h1:93353652b13e643e4071dac5fc5da9942a9d1da821a119f397b99ccd13df02d2'}
+- id: f-p2-density-results-confound-not-excluded
+  at: guide/RESULTS.md
+  sha: {en: 'h1:dde3078ea8a5a6e0b98b941eb795cd73b7b79f846f6cf2698bb426114998b4c7', ru: 'h1:f272c5c381ec944966438a9fb01cdf78e9486f3a9e7e383ac862ed8dfe83e3a6'}
+- id: f-p2-density-results-ch19-kinetic-untestable
+  at: guide/RESULTS.md
+  sha: {en: 'h1:c812e2a1c425381ec74d88bb3ef0abe93ad51e62ac8d29dd4c5a42f48031dece', ru: 'h1:8856ee9ea5e694fc9c99623b82545961f184f3f7f4ee734c21e71d026d2cf71e'}
+- id: f-p2-density-results-no-fermentation-data
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:8d12b166f8e8806662e9774c95d989d4a6772a14b769ceadc28217c586f19bdf', ru: 'h1:df2e86453b6553768e9c2c88e438ddc96900771a24d59c01a99bb50cbbb7d918'}
+- id: f-p2-density-results-failed-sample
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:0b6193e0efb041c2664ffb018e105adbae17a99aae7590a95d4c87da05c55e57', ru: 'h1:e3d6ebe0f746352b9de24346090f7e73dc6d9e3ab5fb2a3c5c623e2bd0a9c47e'}
+- id: f-p2-density-results-prereg-timing-unsettled
+  at: guide/EVIDENCE.md
+  sha: {en: 'h1:ee7156129e714c3a394a63b8171b5a016e1ed4f103206f3032b85d508bebc523', ru: 'h1:d39fc280917eedd4159d9d7f70a7c44af34081a514a1928a660cbe0b137ac95f'}
+- id: f-p2-density-results-journal-mapping-coverage
+  at: guide/OPEN.md
+  sha: {en: 'h1:5bd2af5ecfd6df7dd82b8dfac6cb8d0e4959a647076388b510920120cf9528b6', ru: 'h1:349b5c5f0792b89f84b73c0fdf577a330763a306fb7f3bb16afad65eef40cb2b'}
+- id: f-p3-design-prereg-placeholder-analysis-bins
+  at: guide/DATA.md
+  sha: {en: 'h1:088e447b99ccd4c6418a1996de37b752146c96f29fdabd06140b3b82a1817d91', ru: 'h1:cf402b5d58eee2aa4b87da7a83762545d7207c9c2195c9d56f00b78610ed1f56'}
+- id: f-p3-design-prereg-planned-stack-not-run
+  at: guide/DATA.md
+  sha: {en: 'h1:9c1d395bd77fadd4d6eb6e80dbf274167672a1ffd024acfea03fdc63caaf0f50', ru: 'h1:0d64a6899c51084d253e1f9d27c5f990240b88020f5017c665656dff1cfac749'}
+- id: f-p3-design-prereg-yeastsam-accuracy-claim
+  at: guide/DATA.md
+  sha: {en: 'h1:8abda7068eccb7fb6bc8da8ea8158f6d196f02ec3b268e77b75a419cc952921c', ru: 'h1:e2e8fe6d0859c95436f9fe88d7804c8ee4bd9ab22934b5c40a91fa8e923a235f'}
+- id: f-p3-design-prereg-turbidity-r2-081-claim
+  at: guide/DATA.md
+  sha: {en: 'h1:06fa1f456b3efede4c19d5b0fd2038dbc1c21ab2577802b1cd60ab9d902d38f1', ru: 'h1:7fc4cfa3243ba55b2b29fe53c6ae790ae6344735eb19f74239172f83a9742210'}
+- id: f-p3-design-prereg-opus-llm-role
+  at: guide/DATA.md
+  sha: {en: 'h1:bbda0606e4aab4eee5584ee272e754ca33a71ddc58580aab2a1e7c95e2f355d3', ru: 'h1:5981d4c7f2b67760205dae08931c82171f0ce15ef465e15977215b9625018cdc'}
+statements:
+- id: s-saccharomyces-status-preliminary
+  at: README.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: relies_on
+    target: 'hyperbolic-saccharomyces:p-status-preliminary'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:06f4eae23cc0ca36d300f52becf0c6049ebcbbb18f36902ee0ff6927775826da', ru: 'h1:f0851032dfcd90edf669093553417d439b3c3f2533a2335cb18afdb4c7e0378a'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+- id: s-saccharomyces-study-question
+  at: README.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-saccharomyces:t-main'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:48f0bc360d68da0055b3b39108499aec5110db6c6ae47d84530e05b676909afa', ru: 'h1:a686d1846c78fc01cfe765fb1b5780c2e9c3067ede3e7f8b7b6db05e16704eeb'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: study question: channels versus control, division and fermentation."
+- id: s-saccharomyces-registered-programme
+  at: README.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-saccharomyces:f-p1-thesis-readme-registered-programme-fermentation'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:508e2f92a99c8f62040395880ffa928035596452c119e669ab24e5dd739df1a0', ru: 'h1:71eb40d8618c8c2977baafa0721ece9f892b50489d0777e81c782fb6e17fd9e4'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: registered programme is fermentation kinetics."
+- id: s-saccharomyces-result-ch17-ch21
+  at: README.md
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: 'hyperbolic-saccharomyces:f-p2-density-results-count-ch17-plus83'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:93e569ae4bec502ea78fe4411ff81c8e4ce653b35a242697021fcc18ad9cbc41', ru: 'h1:60f958a851a1cbaac78b0aad968b0a67caa31fcf57a4dd937fabce0e66d7e43e'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: 'hyperbolic-saccharomyces:f-p2-density-results-count-ch21-minus21'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:0521f0063dda7d5db4b54f4ea278b8396ee08589f357b0cd0c1361ca1fa6588e', ru: 'h1:f9fec16fc78baab98c83fcfed3549b32c71c35bae7992fbd8aa1cd7195aa4fcd'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: 'hyperbolic-saccharomyces:f-p2-density-results-llm-order'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:f4b049c73be50b688a386e26afc6c3188c63670daa77c17a5fdb4ee5beee6a37', ru: 'h1:54410d788dcd957ed38362eb5c8f94c9184a6de2b3015f82da96df4ef02b4cd4'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-saccharomyces-cycle1-reverses
+  at: README.md
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: 'hyperbolic-saccharomyces:f-p2-density-results-cycle1-reversal'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:63a4edb80a92a7899a804cf31e916f0e42cb8f286686c80ca9b4dd2337369e2a', ru: 'h1:92963485d18dec57bd0acd876f439a5a2a5d81ac1e12cd9dc80618219270a6f5'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: 'hyperbolic-saccharomyces:f-p2-density-results-combined-evidence-verdict'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:d0b420564a49b3eecaa6def3763aecdf8658220826d6962174c491b2f234d73e', ru: 'h1:d6886cc66d8975aa559bb1f8f831fcd20ac203d068b2eda9b5d96eb54d721710'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-saccharomyces-design-continuous-measurements
+  at: guide/STUDY.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/hyperbolic-saccharomyces.s-sac-3'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:d8603774815b32e6e134b3f63f46e5e3fc5172b391dce3839a4483d1488392dd', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: contradicts
+    target: 'hyperbolic-saccharomyces:f-p2-density-results-no-fermentation-data'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:f76187ff73f1ba5dc9170cbed1ca530ea0e16eac76e25680db10816722bab91b', ru: 'h1:1e35c71f3da69f6b52a2a7551f827e40ced016b14e989a0928ee616bddaaf669'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-saccharomyces-data-to-be-on-osf
+  at: guide/STUDY.md
+  kind: announcement
+  basis: own
+- id: s-saccharomyces-organism-batch
+  at: guide/DESIGN.md
+  kind: claim
+  basis: own
+- id: s-saccharomyces-irradiation-80min
+  at: guide/DESIGN.md
+  kind: number
+  basis: own
+  grounds:
+  - rel: derived_from
+    target: 'hyperbolic-saccharomyces:f-p3-design-prereg-emission-parameters'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:cfdd78eb478c0bece1766ed723456162a0c64a66726f7964b2a40abfcfafe617', ru: 'h1:c42c55ae08450ae5e8ef9ca967d8b5267274c5be392515c9850115e826f131aa'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+- id: s-saccharomyces-channels-list
+  at: guide/DESIGN.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: qualifies
+    target: 'hyperbolic-saccharomyces:f-p1-thesis-readme-combined-group-no-data'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:5d7c8e05782342599bc3e5c8263cd574ae3414cf38495533c905b94057f3eb33', ru: 'h1:7ea91e7ebf6a1015af4eaa5844d0c9e006eef0da845dd6fd47ae044e9d759043'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-saccharomyces-blinding-registered
+  at: guide/DESIGN.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: qualifies
+    target: 'asrp:fact/hyperbolic-saccharomyces.s-sac-5'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:be1d9aedc854e6acde4a9a8981ba97366173b46c16e211afd7fa5f800e4f35a3', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: 'hyperbolic-saccharomyces:f-p3-design-prereg-blinding-stages'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:94d4491a52e82d9449d175f79d9960094b72c0db6a199d926fdfd7ed79a1a9d7', ru: 'h1:358afb4bb80d1c87148766a2c5d72e4394370ff5a0693651eaf6e68d0c3ea2fb'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: coded identifiers hide channels until aggregation."
+  - rel: qualifies
+    target: 'hyperbolic-saccharomyces:f-p1-thesis-readme-blinding-at-scoring-only'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:a0ccc4bde93375333cb2d7c157491c2b00d20642f55a618816d84211444be935', ru: 'h1:7a66a18112f70dc5fd35a05858b77e266682604904c42749dc4c95650b35f49e'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-saccharomyces-emitter-power
+  at: guide/DESIGN.md
+  kind: number
+  basis: own
+- id: s-saccharomyces-viability-stain-method
+  at: guide/DESIGN.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: qualifies
+    target: 'asrp:fact/hyperbolic-saccharomyces.s-sac-6'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:75207fe09a073cbdb79401483abd628464027f1175919c33260d147edb1d1760', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+  - rel: qualifies
+    target: 'hyperbolic-saccharomyces:f-p1-thesis-readme-stain-strength-inconsistent'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:34698f6eeef3e66e09c3d8c21d371aca4c9a8e119d87daa8fd8b7eb75abcdabf', ru: 'h1:757d6686acde98ea5a88da4e7d17e5bcc3f69f332271b3b9b3cbee99f92c0733'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-saccharomyces-logging-interval
+  at: guide/DESIGN.md
+  kind: number
+  basis: own
+- id: s-saccharomyces-osf-vxkum-date
+  at: guide/DESIGN.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: qualifies
+    target: 'asrp:fact/hyperbolic-field.osf-jgt3h-live-2026-11-20'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9da9a00098cdea7dc6117bdbd59a698e585bde543b64fe9a86f5c0c5711b58e6', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-saccharomyces-cyto2-398
+  at: guide/DATA.md
+  kind: number
+  basis: own
+- id: s-saccharomyces-occupancy-972
+  at: guide/DATA.md
+  kind: number
+  basis: own
+- id: s-saccharomyces-llm-920
+  at: guide/DATA.md
+  kind: number
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-saccharomyces:f-p3-design-prereg-analysed-field-counts'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:2cde14be88ec04c3b81164c684a3c9168f26c9c3d6d17d5710c9521a345b8146', ru: 'h1:9343e79c96b93f31322bf3d4f813bfac28b76a80273e01a80473454b6713df9b'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+- id: s-saccharomyces-first-batch-density
+  at: guide/RESULTS.md
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: 'hyperbolic-saccharomyces:f-p2-density-results-count-order'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:c5c0731ac234a5090b0f76dcb8d1b563c099a0f1095806176cdb4f508c3ab411', ru: 'h1:f69e5a23014cd4c183a4c5d37974864a3da76ba4eb764a623aafa955ed8464d2'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+  - rel: relies_on
+    target: 'hyperbolic-saccharomyces:f-p2-density-results-count-ch19-equals-control'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:638d245fd191fd155d14c67a604be1b2e0ab5e55db18f3871749434c96dfde52', ru: 'h1:982bb9b6cd77a7574f77a65cd82b5cac036b0c26e3c39b8ff89f64fe55b71eb8'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-saccharomyces-fields-per-channel
+  at: guide/RESULTS.md
+  kind: number
+  basis: own
+- id: s-saccharomyces-osf-submitted
+  at: guide/ECOSYSTEM.md
+  kind: number
+  basis: own
+- id: s-saccharomyces-osf-accepted
+  at: guide/ECOSYSTEM.md
+  kind: number
+  basis: own
+- id: s-saccharomyces-osf-contributors-eight
+  at: guide/ECOSYSTEM.md
+  kind: claim
+  basis: own
+- id: s-saccharomyces-prereg-contains-result
+  at: guide/OPEN.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: contradicts
+    target: 'science-documents:f-chrono-prereg-claim'
+    pin: {commit: 7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3, sha: {en: 'h1:1547c57efc71323846f1279245280155cef5624619b402d79e24cc75294c68ee', ru: 'h1:d19259e23079d46dd0a012cbeac5bd83602ddd224126f2c2c47bceff1721c8e2'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: in-repo preregistration file postdates the data."
+- id: s-saccharomyces-reproducible-wording
+  at: guide/OPEN.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/pub-chrono-regulatory.self-verdict-not-proof'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9c10b9d1862d080e99f0e3768d1503a9c2945a2727c74a12ded24d0257b38bce', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: report says not yet reproducible; article says reproducible."
+- id: s-saccharomyces-data-readme-stale
+  at: guide/OPEN.md
+  kind: claim
+  basis: own
+- id: s-saccharomyces-no-participant-data
+  at: guide/ETHICS.md
+  kind: claim
+  basis: own
+- id: s-saccharomyces-last-updated-june-2026
+  at: README.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-saccharomyces:f-p1-thesis-readme-status-preliminary-ongoing'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:362903fc32d3ed189ce4a191b335787a3d8f459e778e908157648718d0eafe9c', ru: 'h1:ae97cdc1a4bb86e95525c415643e6fb28359a6659ba5d455807667ca969d63b4'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+- id: s-saccharomyces-subtitle-fermentation-dynamics
+  at: README.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: qualifies
+    target: 'hyperbolic-saccharomyces:f-p3-design-prereg-registered-title-differs'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:6aab1762175089af49c195d0f7e243e83ad40ffe92afd68702c2d8799cad2d0a', ru: 'h1:bff5dc92c3370b3ee01db6042ea54909e12e12c62d94857ee36643adfcb0cd71'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-saccharomyces-ch19-budding-flat
+  at: guide/RESULTS.md
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: derived_from
+    target: 'hyperbolic-saccharomyces:f-p2-density-results-ch19-budding-flat'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:019374892e21d224ca08ff637d740d4f201608aa2b9123754a939f5c8af5d91d', ru: 'h1:f40c8cb01f00cb1bb3c7ecb2011d7546b5bd74270830bb48d86bc5186ba7a134'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: budding flat."
+  - rel: derived_from
+    target: 'hyperbolic-saccharomyces:f-p2-density-results-ch19-not-elongated'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:fc7f568ffa70386711bb9c860556b13d9b48d4f33b87f4ee26be148d2bcfdb45', ru: 'h1:2ce5abeb1fac93a76b677ac91fef63b485fcbaaacf7f422215764eea33d8a054'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: CH19 not more elongated, rounder."
+- id: s-saccharomyces-chrono-regulatory-programme
+  at: guide/STUDY.md
+  kind: claim
+  basis: own
+- id: s-saccharomyces-reproducible-framework-aim
+  at: guide/STUDY.md
+  kind: announcement
+  basis: own
+- id: s-saccharomyces-design-page-is-plan
+  at: guide/DESIGN.md
+  kind: claim
+  basis: own
+- id: s-saccharomyces-prereg-copy-disputed
+  at: guide/DESIGN.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-saccharomyces:f-p1-thesis-readme-prereg-file-after-data'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:a1acd15a092a0a90bbb3de7ddf94c6cd5c30aba199b71dce45de030718e5cedc', ru: 'h1:fcc7ecd6822b574ba59224bac8aefd862bbdaa73c9efc27ce77ba3d28cdc7f54'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-saccharomyces-h1-fermentation-differences
+  at: guide/DESIGN.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: qualifies
+    target: 'hyperbolic-saccharomyces:t-main'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:48f0bc360d68da0055b3b39108499aec5110db6c6ae47d84530e05b676909afa', ru: 'h1:a686d1846c78fc01cfe765fb1b5780c2e9c3067ede3e7f8b7b6db05e16704eeb'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-saccharomyces-h2-channel-specific
+  at: guide/DESIGN.md
+  kind: announcement
+  basis: own
+- id: s-saccharomyces-h3-directional-channels
+  at: guide/DESIGN.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-saccharomyces:f-p3-design-prereg-h3-directional-from-plasma'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:213564d3ad0bf5734d5de7a1bed39692df08291777f4d437f5c691f946f62a0a', ru: 'h1:5f08342552e44a6c965caa0cd6f8883a646ce895245be9c02a91ef02c88f8bc3'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+  - rel: cites
+    target: 'hyperbolic-saccharomyces:p-hypothesis-origin'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:9bbed9ece160bfc4e13fd3fe98c0803ca5d76da0a1a4d1ec0a746fba0a0d1bcd', ru: 'h1:c2fe6521dc489930570e8c34fbfd56397274f668ca4ad6049c3a5a2642cf11ab'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: qualifies
+    target: 'hyperbolic-saccharomyces:f-p3-design-prereg-ch17-count-increase-clarification'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:1c77025d98aa6370e6b53c9d7361972c30d47049a6a7e24d1818c0ece9993f90', ru: 'h1:103abb0fb8a327d5eeff4e62a87b43a4546c232d82f31a049ee07037c0f4be3a'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-saccharomyces-h4-temporal-dynamics
+  at: guide/DESIGN.md
+  kind: announcement
+  basis: own
+- id: s-saccharomyces-h5-transient-effect
+  at: guide/DESIGN.md
+  kind: announcement
+  basis: own
+- id: s-saccharomyces-h6-immediate-morphology
+  at: guide/DESIGN.md
+  kind: announcement
+  basis: own
+- id: s-saccharomyces-h8-variability
+  at: guide/DESIGN.md
+  kind: announcement
+  basis: own
+- id: s-saccharomyces-h9-combined-interaction
+  at: guide/DESIGN.md
+  kind: announcement
+  basis: own
+- id: s-saccharomyces-h10-additive-nonlinear
+  at: guide/DESIGN.md
+  kind: announcement
+  basis: own
+- id: s-saccharomyces-h11-directional-combination
+  at: guide/DESIGN.md
+  kind: announcement
+  basis: own
+- id: s-saccharomyces-ch19-plasma-precedent
+  at: guide/DESIGN.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: derived_from
+    target: 'hyperbolic-saccharomyces:f-p3-design-prereg-plasma-channel-precedents'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:05d5fbe63d74fb61aeca204bc6b7f5631ce906d64f8eca91b161e8d0a0e8b277', ru: 'h1:74c0d88a6638f928b3c51b84306a04c32f2307760d3733acae83da34e95dcd02'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: CH19 plasma precedent."
+  - rel: cites
+    target: 'hyperbolic-saccharomyces:p-hypothesis-origin'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:9bbed9ece160bfc4e13fd3fe98c0803ca5d76da0a1a4d1ec0a746fba0a0d1bcd', ru: 'h1:c2fe6521dc489930570e8c34fbfd56397274f668ca4ad6049c3a5a2642cf11ab'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-saccharomyces-ch21-plasma-precedent
+  at: guide/DESIGN.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: derived_from
+    target: 'hyperbolic-saccharomyces:f-p3-design-prereg-plasma-channel-precedents'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:05d5fbe63d74fb61aeca204bc6b7f5631ce906d64f8eca91b161e8d0a0e8b277', ru: 'h1:74c0d88a6638f928b3c51b84306a04c32f2307760d3733acae83da34e95dcd02'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: CH21 plasma precedent."
+  - rel: derived_from
+    target: 'hyperbolic-saccharomyces:f-p3-design-prereg-prereg-ch21-prediction'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:86163f5bdea0583dde886dcaba288109d63230502a054924f1f47a3a138b68d5', ru: 'h1:195d9a51b59724c6369919ba108b52e6b33d46159be101b9f92ff5231d20b99d'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: CH21 predicted deceleration."
+- id: s-saccharomyces-index-fai
+  at: guide/DESIGN.md
+  kind: teaching
+  basis: own
+- id: s-saccharomyces-index-fdi
+  at: guide/DESIGN.md
+  kind: teaching
+  basis: own
+- id: s-saccharomyces-index-fpi
+  at: guide/DESIGN.md
+  kind: teaching
+  basis: own
+- id: s-saccharomyces-success-criteria
+  at: guide/DESIGN.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-saccharomyces:f-p3-design-prereg-success-criteria'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:3410018a1693b5348e4081fefb5aa8427bd5692ac35ad38eae3d1437d3b7ceef', ru: 'h1:f16d30a72a4ecaab881d3aa4a599e75beb372a047d8ce164a0ccbe5aaa54e70a'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+- id: s-saccharomyces-dht11-sensors
+  at: guide/DESIGN.md
+  kind: announcement
+  basis: own
+- id: s-saccharomyces-logs-channel-ids-only
+  at: guide/DESIGN.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-saccharomyces:f-p3-design-prereg-channels-are-software-ids'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:9a8a65018d81c06642517a7550dfac0d4dc4b2460623358e508d216a4387221e', ru: 'h1:6a9932999cf1ab1a376bd0adf8cbd83f23a1a6c57b3177a6e0f41bda26a6c7f2'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: channels are software identifiers only."
+- id: s-saccharomyces-cycle2-counts
+  at: guide/RESULTS.md
+  kind: number
+  basis: missing
+- id: s-saccharomyces-cycle1-different-protocol
+  at: guide/RESULTS.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: derived_from
+    target: 'hyperbolic-saccharomyces:f-p2-density-results-cycle1-protocol'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:c25c4f3dcb4926bce98f16a3097f5c2898c55e5c22f954db291c1509f7b17115', ru: 'h1:fbfc048c22285a06175557de4df15aee966fb6833152c0d808e8d945702ae68c'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: cycle 1 used a different imaging protocol."
+- id: s-saccharomyces-cyto2-undercount
+  at: guide/RESULTS.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-saccharomyces:f-p2-density-results-count-undercount'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:f94d9060e0555ff73b1d642de8af6e87aba7b9381e55c11828f8820bbac2ed4d', ru: 'h1:9b3f8d784648daad14a03fe212c413c58723f2ef5d2c00564a357171b3b4b9c7'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: about 40% undercount in dense fields."
+  - rel: derived_from
+    target: 'hyperbolic-saccharomyces:f-p2-density-results-count-relative-valid'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:435f1d07db7906cb5f4b8af32b63bd3349a2fe35dc60c2e977f0bdb1355a670c', ru: 'h1:7788f88090486c4fc144355617a92af793e2c74ef0cd714ce2121bfd39fa71dc'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: relative channel comparison stays valid."
+- id: s-saccharomyces-density-report-published
+  at: guide/RESULTS.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/hyperbolic-saccharomyces.density-analysis-2026-06-09'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:36230b26891f5c5685e3a736c5da666de24a9e1a71a53ff804a33c200397541f', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-saccharomyces-prereg-later-mirror
+  at: guide/EVIDENCE.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-saccharomyces:f-p1-thesis-readme-prereg-file-after-data'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:a1acd15a092a0a90bbb3de7ddf94c6cd5c30aba199b71dce45de030718e5cedc', ru: 'h1:fcc7ecd6822b574ba59224bac8aefd862bbdaa73c9efc27ce77ba3d28cdc7f54'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-saccharomyces-facts-recomputed-each-build
+  at: guide/EVIDENCE.md
+  kind: claim
+  basis: own
+- id: s-saccharomyces-inconsistencies-unfixed
+  at: guide/OPEN.md
+  kind: claim
+  basis: own
+- id: s-saccharomyces-heic-not-opened
+  at: guide/OPEN.md
+  kind: claim
+  basis: own
+- id: s-saccharomyces-jpg-previews
+  at: guide/DATA.md
+  kind: number
+  basis: own
+- id: s-saccharomyces-cellpose3-handles-phone-noise
+  at: guide/DATA.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: contradicts
+    target: 'hyperbolic-saccharomyces:f-p6-methods-fulltext-cp3-training-degradations-three-types'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:561eaded835ccfb499b765914060fb0240799db781de521d7e11ae4972a2e4be', ru: 'h1:a190862f4ce15a4d18561825042b91fa3df5a4eb9061fcfcf306e25434820f4e'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+  - rel: contradicts
+    target: 'hyperbolic-saccharomyces:f-p5-notes-pseudorep-stringer2025cellpose3-study-overstated'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:909efb945772ef5c0c6d660d823e853f8c014f7dc977b384727ab735ff076b45', ru: 'h1:ae33614fb9ecd909b22f83ac3100201cc720f826532db7ee1b31054e590ba5a8'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: s-saccharomyces-cyto2-segmentation-done
+  at: guide/DATA.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-saccharomyces:f-p3-design-prereg-segmentation-deviation-cyto2'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:f903b8912579ee86d13554c57dec29a98c1953fd355ddb900b65a76721c8d20f', ru: 'h1:83e697be0a506538bf8ff788a8e1705fd4b27ba2a6b6f2d6eb9a5719573b49ef'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-saccharomyces-blind-scripts-neutral-names
+  at: guide/DATA.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-saccharomyces:f-p3-design-prereg-blinding-stages'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:94d4491a52e82d9449d175f79d9960094b72c0db6a199d926fdfd7ed79a1a9d7', ru: 'h1:358afb4bb80d1c87148766a2c5d72e4394370ff5a0693651eaf6e68d0c3ea2fb'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: s-saccharomyces-repo-size
+  at: guide/DATA.md
+  kind: number
+  basis: own
+- id: s-saccharomyces-applicants-not-named
+  at: guide/ECOSYSTEM.md
+  kind: claim
+  basis: own
+- id: s-saccharomyces-portfolio-status-unchecked
+  at: guide/ECOSYSTEM.md
+  kind: claim
+  basis: own
+- id: s-saccharomyces-no-credentials-records
+  at: guide/ETHICS.md
+  kind: claim
+  basis: own
+edges:
+- id: f-p1-thesis-readme-analysed-data-single-batch
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/hyperbolic-saccharomyces.c20-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ee23f26b47e2d11093e40e69c3f4e30a4c59a5c00cd7dc620aaacd30b8d80523', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-p1-thesis-readme-registered-programme-fermentation
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/hyperbolic-saccharomyces.c20-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ee23f26b47e2d11093e40e69c3f4e30a4c59a5c00cd7dc620aaacd30b8d80523', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-p1-thesis-readme-no-published-article-cited
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/hyperbolic-saccharomyces.literature-base-40'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:47e977966047d32ee199952aa4fa4d83d294e6099aa30fd82037ddcad20eb264', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-p1-thesis-readme-channels-19-21-depend-on-plasma
+  grounds:
+  - rel: qualifies
+    target: 'asrp:fact/hyperbolic-field.plasma-yeast-dependency'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:f1d688844d7b70101b63515323036f2d292ad18d482dc2db94bc87ea76232151', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-p2-density-results-no-fermentation-data
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/hyperbolic-saccharomyces.c20-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ee23f26b47e2d11093e40e69c3f4e30a4c59a5c00cd7dc620aaacd30b8d80523', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-p2-density-results-osf-registration-readme-only
+  grounds:
+  - rel: qualifies
+    target: 'asrp:fact/hyperbolic-field.osf-jgt3h-live-2026-11-20'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:9da9a00098cdea7dc6117bdbd59a698e585bde543b64fe9a86f5c0c5711b58e6', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-p3-design-prereg-plasma-channel-precedents
+  grounds:
+  - rel: qualifies
+    target: 'asrp:fact/hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:507e474bd314e6e65bce4d378f596d0fbd73e4bced4fc2ce922fa3cbf44afe53', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-p4-archive-fieldlit-plasma-precedent-for-channel-predictions
+  grounds:
+  - rel: qualifies
+    target: 'asrp:fact/hyperbolic-saccharomyces.plasma-precedent-not-in-gwa9e'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:507e474bd314e6e65bce4d378f596d0fbd73e4bced4fc2ce922fa3cbf44afe53', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-p5-notes-pseudorep-lakens2017-tost
+  grounds:
+  - rel: cites
+    target: 'asrp:fact/ref-lakens-2017-equivalence-tests.reading'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:343b7c4c18c2e0e9c836e20ca9398d6a48c8794fbd4d1f74bf5c09566a628288', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+  - rel: cites
+    target: 'asrp:fact/ref-lakens-2017-equivalence-tests.record'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:aac4c27762b2cd458988e2bf6b5fbd3efdb7d9d0808c8536a45dad68ec13697c', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: p-order-reflects-channel
+  grounds:
+  - rel: qualifies
+    target: 'science-documents:f-chrono-limit-mixed-resolution'
+    pin: {commit: 7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3, sha: {en: 'h1:22fe3d3a9259a15369746d04523e995f3c861b3c65c9135c8f0da9eacf3ebd98', ru: 'h1:d533fbfec227f31598b925f1311d44df1b96ab014042e9c0f45665cf2a002b83'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: p-prereg-status
+  grounds:
+  - rel: qualifies
+    target: 'asrp:fact/hyperbolic-saccharomyces.osf-prereg-committed-2026-06-10'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:c97a72de1763b18f6d99b95ae37c327c76a8d6cbf1ac2b6c60322c526df7df19', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-p1-thesis-readme-fermentation-viability-untested
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/hyperbolic-saccharomyces.c20-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ee23f26b47e2d11093e40e69c3f4e30a4c59a5c00cd7dc620aaacd30b8d80523', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: holds}
+- id: f-p1-thesis-readme-registered-design-rct
+  grounds:
+  - rel: qualifies
+    target: 'asrp:fact/hyperbolic-saccharomyces.s-sac-5'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:be1d9aedc854e6acde4a9a8981ba97366173b46c16e211afd7fa5f800e4f35a3', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-p3-design-prereg-sample-size
+  grounds:
+  - rel: qualifies
+    target: 'asrp:fact/hyperbolic-saccharomyces.s-sac-5'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:be1d9aedc854e6acde4a9a8981ba97366173b46c16e211afd7fa5f800e4f35a3', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-p1-thesis-readme-status-preliminary-ongoing
+  grounds:
+  - rel: qualifies
+    target: 'asrp:fact/hyperbolic-saccharomyces.s-sac-3'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:d8603774815b32e6e134b3f63f46e5e3fc5172b391dce3839a4483d1488392dd', ru: null}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-p2-density-results-area-all-channels-smaller
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-saccharomyces:f-p1-thesis-readme-ch17-cell-area-smaller'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:d14272da5fe237a531d678097e68c9a54b578efea17b7e58244b5a4624fb3354', ru: 'h1:bc03489a6d05316c44cdd79632593914c1e9b3a7e14ba776a28239c577a88558'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: CH17 area -12.7%."
+  - rel: cites
+    target: 'hyperbolic-saccharomyces:f-p1-thesis-readme-ch21-cell-area-smaller'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:a3cca6347d079e61e2ed7894bee518e6939b671dd249675774593878c92d1f1a', ru: 'h1:da4a39738ca41e270194221de277bc5e888947acf40461866c3d7e50b338af19'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: CH21 area -6.1%."
+- id: f-p4-archive-fieldlit-all-hypotheses-prereg
+  grounds:
+  - rel: qualifies
+    target: 'hyperbolic-saccharomyces:f-p2-density-results-prereg-timing-unsettled'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:1f459e256466ae8d68f75f7e291ccd7c91c9d18d7cd7742e1b85c93560c8ceaa', ru: 'h1:9e05b938514448d9817c66d270d163869b0f01ec15cd6cdf147ba07fafc5a3a0'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-p2-density-results-lme-not-run
+  grounds:
+  - rel: contradicts
+    target: 'asrp:fact/hyperbolic-saccharomyces.c20-claim'
+    pin: {commit: cd30e0a7beab5949382209b2c1995a745b4f79c2, sha: {en: 'h1:ee23f26b47e2d11093e40e69c3f4e30a4c59a5c00cd7dc620aaacd30b8d80523', ru: null}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: no OD data, so no measured kinetic effect."
+- id: f-p3-design-prereg-triangulated-three-stacks-claim
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-saccharomyces:f-p4-archive-fieldlit-reproducible-directional-effect'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:66864ede4ccbe58d14fab0f07cf22dfed0594691a8e9d88978b3105984594595', ru: 'h1:576902457cd79825cfd9e02c760e9f150d62b6c71cd8becd2e3cc498b4c77355'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+- id: f-p2-density-results-pseudoreplication
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-saccharomyces:f-p1-thesis-readme-p-values-descriptive'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:9cf920f60a3235dd019b9f41523932f3aa030dd824fa50dddeef0753deba6fe4', ru: 'h1:94f171a9de2cbc7984fbe3eb40fc5b1a9f48739ee2289258115e7be489d10d56'}}
+    checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
+    note_en: "Covers only: p-values are descriptive only."
+- id: f-p3-design-prereg-yeastsam-accuracy-claim
+  grounds:
+  - rel: qualifies
+    target: 'hyperbolic-saccharomyces:f-p5-notes-pseudorep-zhao2025yeastsam-study-numbers'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:36e5b1d6b4a1203bf0317fd262e1aa4123a390942c5355311472b049f3af4972', ru: 'h1:bc555d3cd59818f360067d9389dee833aa238dde0c15e87b351d9bb13f9e6694'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-p3-design-prereg-turbidity-r2-081-claim
+  grounds:
+  - rel: qualifies
+    target: 'hyperbolic-saccharomyces:f-p5-notes-pseudorep-august2019-study-overstated'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:3e8545daeee9d35894aae100e053cc1f29f7571b5c1a9fbe0f12d569dfd660ae', ru: 'h1:885b02a2691a901358290b513bd5cd14dce10d34f65026701b64d2e723de412f'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+- id: f-p3-design-prereg-opus-llm-role
+  grounds:
+  - rel: cites
+    target: 'hyperbolic-saccharomyces:f-p4-archive-fieldlit-llm-blind-scoring-subset'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:7eb5fb6489558d6dc10640b035af3ce39cb5538fb9294ea52673967276ea5980', ru: 'h1:6a7aee8d3355f8be872f86838a11d67403d1f66c89dc4290102353ee9f4b6aaf'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
+retired: []
