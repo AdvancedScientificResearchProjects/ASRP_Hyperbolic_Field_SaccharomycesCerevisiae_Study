@@ -115,7 +115,7 @@ marks:
   sha: {en: 'h1:70dbe25ac59a6db797903cb6397d7faaa6b3462d6a326a9b42221c33dbf5d7ed', ru: 'h1:2c65454058e7bdd3ec01dd1a244b020446422d38ba8d941af692d24c2376c798'}
 - id: f-p1-thesis-readme-pilot-blind-runs-presumed-stain
   at: guide/OPEN.md
-  sha: {en: 'h1:aa05ef0ff2cf5af26330b9e5b2ff77782107edf396810b43c5a14b7f1a9beda3', ru: 'h1:c8adb555d98c529251991e3c737a5bec49c50418131ee6eb186f4eb2a0f47838'}
+  sha: {en: 'h1:aa05ef0ff2cf5af26330b9e5b2ff77782107edf396810b43c5a14b7f1a9beda3', ru: 'h1:33046ae3f91409d4f51941b26abb45c0af0dfcc5f865623af04bd3765f6bc7a7'}
 - id: f-p1-thesis-readme-ch17-blue-whale-precedent-unsourced
   at: guide/OPEN.md
   sha: {en: 'h1:d4693fba07e0cca5cf2822f4963b5e1c1b36eb3a768a55c501e73a0de4d659fd', ru: 'h1:9f29c5284045d02b878b4c14dfbc7ade3dd06e3a0fa30384e277b50d974725fb'}
