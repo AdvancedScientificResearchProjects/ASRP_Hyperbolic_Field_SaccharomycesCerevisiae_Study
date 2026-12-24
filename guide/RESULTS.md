@@ -48,11 +48,11 @@ Fields counted per channel: <!-- claim:s-saccharomyces-fields-per-channel --><!-
 
 | Cycle | CH0 | CH17 | CH19 | CH21 |
 |---|:---:|:---:|:---:|:---:|
-| <!-- claim:s-saccharomyces-cycle2-counts -->Cycle 2 (100× count)<!-- /claim:s-saccharomyces-cycle2-counts --> | <!--n:cyc2_ch0-->95<!--/n--> | **<!--n:cyc2_ch17-->226<!--/n-->** | <!--n:cyc2_ch19-->94<!--/n--> | **<!--n:cyc2_ch21-->64<!--/n-->** |
-| <!-- claim:f-p2-density-results-percycle-rank -->Cycle 3 (100× count)<!-- /claim:f-p2-density-results-percycle-rank --> | <!--n:cyc3_ch0-->128<!--/n--> | **<!--n:cyc3_ch17-->191<!--/n-->** | <!--n:cyc3_ch19-->137<!--/n--> | **<!--n:cyc3_ch21-->109<!--/n-->** |
+| Cycle 2 (100× count) | <!--n:cyc2_ch0-->95<!--/n--> | **<!--n:cyc2_ch17-->226<!--/n-->** | <!--n:cyc2_ch19-->94<!--/n--> | **<!--n:cyc2_ch21-->64<!--/n-->** |
+| Cycle 3 (100× count) | <!--n:cyc3_ch0-->128<!--/n--> | **<!--n:cyc3_ch17-->191<!--/n-->** | <!--n:cyc3_ch19-->137<!--/n--> | **<!--n:cyc3_ch21-->109<!--/n-->** |
 | Cycle 1 (occupancy only) | <!--n:occ1_ch0-->0.141<!--/n--> | <!--n:occ1_ch17-->0.189<!--/n--> | <!--n:occ1_ch19-->0.134<!--/n--> | **<!--n:occ1_ch21-->0.246<!--/n-->** |
 
-CH17 ranks first and CH21 last in both cycles that have counts. In cycle 1 there is no magnification split and no count; on occupancy CH21 is the densest (<!--n:occ1_pct_ch21-->+74<!--/n-->% against control) and CH17 is second (<!--n:occ1_pct_ch17-->+34<!--/n-->%), which inverts both headline claims. This is a sign flip in the data, not an outlier.
+CH17 ranks first and CH21 last in both cycles that have counts. In cycle 1 there is no magnification split and no count<!-- /claim:f-p2-density-results-percycle-rank -->; on occupancy CH21 is the densest (<!--n:occ1_pct_ch21-->+74<!--/n-->% against control) and CH17 is second (<!--n:occ1_pct_ch17-->+34<!--/n-->%), which inverts both headline claims. This is a sign flip in the data, not an outlier.
 
 ## Preliminary results
 

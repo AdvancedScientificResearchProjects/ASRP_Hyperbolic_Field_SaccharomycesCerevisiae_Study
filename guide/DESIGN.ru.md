@@ -120,7 +120,7 @@
 | Параметр | Значение |
 |---|---|
 | **Место** | Подвал (-1 этаж) |
-| **Освещение** | <!-- claim:f-p3-design-prereg-emission-parameters -->Полная темнота при облучении<!-- /claim:f-p3-design-prereg-emission-parameters --> |
+| **Освещение** | <!-- claim:s-saccharomyces-dark-irradiation -->Полная темнота при облучении<!-- /claim:s-saccharomyces-dark-irradiation --> |
 | **Температура** | 10 C (подвал); 18 C (лаборатория на 3-м этаже) |
 | **Мониторинг света** | Фоторезисторы |
 

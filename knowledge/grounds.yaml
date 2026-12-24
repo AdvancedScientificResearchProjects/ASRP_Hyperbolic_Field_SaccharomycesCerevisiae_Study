@@ -155,9 +155,6 @@ marks:
 - id: f-p3-design-prereg-prereg-ch17-unknown
   at: guide/DESIGN.md
   sha: {en: 'h1:b138db178c41be714babf8cf6350e73b7585b3470cf9728c07f7f581658aa23a', ru: 'h1:9963bd375d575bb0199951546815c4f0b5ef1c5d9a3fd077996f011421f8c07e'}
-- id: f-p3-design-prereg-emission-parameters
-  at: guide/DESIGN.md
-  sha: {en: 'h1:14aef0b09af969d31a3eadbbe4bd4f631206f55717050bc313a6109f744193e9', ru: 'h1:f9e85c80da612c01817f2a1bb1e74517d1a528adc8b1fa6004a10d34999c814b'}
 - id: f-p3-design-prereg-viability-assay-registered
   at: guide/DESIGN.md
   sha: {en: 'h1:088abcbb25e10f51a98570c0923a0504a50306e0036b9c99d1e69e50ff411bbb', ru: 'h1:892a7b0ec1af0c0cb40cc88a231f40bb7de011bb608d615af42b3a17299d9c05'}
@@ -178,7 +175,7 @@ marks:
   sha: {en: 'h1:16a642fe8a0e6d8b52b3bbbbdc4bda37425d426f666343b46a0852cbf679fefe', ru: 'h1:9914c28b8689c78386f43804ff54a185a6356aa7b05131c69b364471cc9adc79'}
 - id: f-p2-density-results-percycle-rank
   at: guide/RESULTS.md
-  sha: {en: 'h1:8796df94e0cd6b0e579c1d742bc53522707b282bbce4853a56805ae43378e99f', ru: 'h1:166dcd603a5ffb013bd215f3ea08e8306b50deb41924380673ae5628aa3b64bc'}
+  sha: {en: 'h1:3b58e0c747cbc02094f56b6080e3d0074ef40ed0e17cfcd101b6840a4eb290a1', ru: 'h1:d9b5efb28f19e330c402bfa163d57d442e9215156cc210917a7cdd5c59746f83'}
 - id: f-p3-design-prereg-triangulated-three-stacks-claim
   at: guide/RESULTS.md
   sha: {en: 'h1:f96e9750e09ad619fb45df1d9584bcf81aca2ca9099581827f5b10a243f0d2bd', ru: 'h1:8f7e5aae88f4113475de0b9a4fbd1541f285db5b650f2f82172b443716b993e6'}
@@ -266,14 +263,17 @@ statements:
     target: 'hyperbolic-saccharomyces:f-p2-density-results-count-ch17-plus83'
     pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:93e569ae4bec502ea78fe4411ff81c8e4ce653b35a242697021fcc18ad9cbc41', ru: 'h1:60f958a851a1cbaac78b0aad968b0a67caa31fcf57a4dd937fabce0e66d7e43e'}}
     checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: CH17 +83%, mean 205 against 112."
   - rel: relies_on
     target: 'hyperbolic-saccharomyces:f-p2-density-results-count-ch21-minus21'
     pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:0521f0063dda7d5db4b54f4ea278b8396ee08589f357b0cd0c1361ca1fa6588e', ru: 'h1:f9fec16fc78baab98c83fcfed3549b32c71c35bae7992fbd8aa1cd7195aa4fcd'}}
     checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: CH21 -21%."
   - rel: relies_on
     target: 'hyperbolic-saccharomyces:f-p2-density-results-llm-order'
     pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:f4b049c73be50b688a386e26afc6c3188c63670daa77c17a5fdb4ee5beee6a37', ru: 'h1:54410d788dcd957ed38362eb5c8f94c9184a6de2b3015f82da96df4ef02b4cd4'}}
     checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: blind AI scorer agrees on the order."
 - id: s-saccharomyces-cycle1-reverses
   at: README.md
   kind: claim
@@ -283,10 +283,12 @@ statements:
     target: 'hyperbolic-saccharomyces:f-p2-density-results-cycle1-reversal'
     pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:63a4edb80a92a7899a804cf31e916f0e42cb8f286686c80ca9b4dd2337369e2a', ru: 'h1:92963485d18dec57bd0acd876f439a5a2a5d81ac1e12cd9dc80618219270a6f5'}}
     checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: cycle 1 reverses the order."
   - rel: relies_on
     target: 'hyperbolic-saccharomyces:f-p2-density-results-combined-evidence-verdict'
     pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:d0b420564a49b3eecaa6def3763aecdf8658220826d6962174c491b2f234d73e', ru: 'h1:d6886cc66d8975aa559bb1f8f831fcd20ac203d068b2eda9b5d96eb54d721710'}}
     checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: not yet a reproducible effect."
 - id: s-saccharomyces-design-continuous-measurements
   at: guide/STUDY.md
   kind: claim
@@ -400,10 +402,12 @@ statements:
     target: 'hyperbolic-saccharomyces:f-p2-density-results-count-order'
     pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:c5c0731ac234a5090b0f76dcb8d1b563c099a0f1095806176cdb4f508c3ab411', ru: 'h1:f69e5a23014cd4c183a4c5d37974864a3da76ba4eb764a623aafa955ed8464d2'}}
     checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: CH17 densest, CH21 below control."
   - rel: relies_on
     target: 'hyperbolic-saccharomyces:f-p2-density-results-count-ch19-equals-control'
     pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:638d245fd191fd155d14c67a604be1b2e0ab5e55db18f3871749434c96dfde52', ru: 'h1:982bb9b6cd77a7574f77a65cd82b5cac036b0c26e3c39b8ff89f64fe55b71eb8'}}
     checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: holds}
+    note_en: "Covers only: CH19 matches control by count."
 - id: s-saccharomyces-fields-per-channel
   at: guide/RESULTS.md
   kind: number
@@ -589,6 +593,15 @@ statements:
     pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:86163f5bdea0583dde886dcaba288109d63230502a054924f1f47a3a138b68d5', ru: 'h1:195d9a51b59724c6369919ba108b52e6b33d46159be101b9f92ff5231d20b99d'}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
     note_en: "Covers only: CH21 predicted deceleration."
+- id: s-saccharomyces-dark-irradiation
+  at: guide/DESIGN.md
+  kind: announcement
+  basis: own
+  grounds:
+  - rel: derived_from
+    target: 'hyperbolic-saccharomyces:f-p3-design-prereg-emission-parameters'
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:cfdd78eb478c0bece1766ed723456162a0c64a66726f7964b2a40abfcfafe617', ru: 'h1:c42c55ae08450ae5e8ef9ca967d8b5267274c5be392515c9850115e826f131aa'}}
+    checked: {by: 'agent:evidence-reviewer', at: 2026-12-24, verdict: proposed}
 - id: s-saccharomyces-index-fai
   at: guide/DESIGN.md
   kind: teaching
@@ -624,10 +637,6 @@ statements:
     pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:9a8a65018d81c06642517a7550dfac0d4dc4b2460623358e508d216a4387221e', ru: 'h1:6a9932999cf1ab1a376bd0adf8cbd83f23a1a6c57b3177a6e0f41bda26a6c7f2'}}
     checked: {by: 'agent:second-reader', at: 2026-12-24, verdict: proposed}
     note_en: "Covers only: channels are software identifiers only."
-- id: s-saccharomyces-cycle2-counts
-  at: guide/RESULTS.md
-  kind: number
-  basis: missing
 - id: s-saccharomyces-cycle1-different-protocol
   at: guide/RESULTS.md
   kind: claim

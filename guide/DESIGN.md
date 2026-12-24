@@ -120,7 +120,7 @@ The data holds four of these five groups: the combined group CH17+CH19 is not in
 | Parameter | Value |
 |---|---|
 | **Location** | Basement (-1 floor) |
-| **Lighting** | <!-- claim:f-p3-design-prereg-emission-parameters -->Complete darkness during irradiation<!-- /claim:f-p3-design-prereg-emission-parameters --> |
+| **Lighting** | <!-- claim:s-saccharomyces-dark-irradiation -->Complete darkness during irradiation<!-- /claim:s-saccharomyces-dark-irradiation --> |
 | **Temperature** | 10 C (basement); 18 C (3rd floor lab) |
 | **Light monitoring** | Photoresistors |
 
