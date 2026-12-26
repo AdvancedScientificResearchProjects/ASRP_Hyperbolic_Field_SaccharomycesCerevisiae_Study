@@ -15,7 +15,7 @@ Plain-language reference for the technical terms used in the pages and the linke
 *A plain-language key to the terms used in the results.*
 
 - **n.s.** — not significant: the difference is too small to prove it is real.
-- **p-value** — probability the result is due to chance; p < 0.05 = less than 5% chance (e.g. 6e-5 = 0.00006).
+- **p-value** — how rarely a difference this large would appear if there were no real effect; p < 0.05 = less than 5 times in 100 (e.g. 6e-5 = 0.00006). It is not the probability that the result is due to chance.
 - **ρ (rho)** — method-agreement score from 0 to 1; ρ = 0.88 = very strong agreement.
 - **pseudoreplication** — photos from the same dish count as 1 replicate, not many; this is why the p-values are descriptive only.
 - **N=2 cycles** — the count result rests on only 2 independent experiment runs.
@@ -32,7 +32,7 @@ Plain-language reference for the technical terms used in the pages and the linke
 | **Term** | Meaning |
 |---|---|
 | **n.s.** | Not statistically significant — the difference between groups is too small to rule out chance |
-| **p / p-value** | A number (0–1) measuring the probability that an observed difference arose by chance. p < 0.05 = less than 5% chance it is random. Scientific notation: 6e-5 = 0.00006 (smaller = less likely to be chance) |
+| **p / p-value** | A number (0–1): how rarely a difference at least this large would appear if there were no real effect and the observations were independent. p < 0.05 = less than 5% of such cases. It is not the probability that the difference arose by chance. Scientific notation: 6e-5 = 0.00006 |
 | **descriptive p-value** | The p-value is shown for scale/direction only, not as a formal significance test, because the independent-samples assumption is violated (see pseudoreplication) |
 | **pseudoreplication** | Treating multiple photos from the same biological dish as independent observations; it inflates sample size and makes p-values artificially small. True replicates here are the 3 experiment cycles, not individual photos |
 | **N=2 cycles** | The cell-count result rests on only 2 independent experiment repetitions; too few to test statistically at the cycle level |

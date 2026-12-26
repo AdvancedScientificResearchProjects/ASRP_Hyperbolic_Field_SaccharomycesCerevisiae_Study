@@ -41,6 +41,10 @@ SPEC = [
     ("charts/", "{charts_mermaid} rendered diagrams of the earlier README", "{charts_mermaid} отрисованные схемы прежнего README", [
         ("charts/mermaid/", "root_1 to root_3, retry_1 (PNG)", "root_1 — root_3, retry_1 (PNG)"),
     ]),
+    ("references/", "literature list and reading notes", "список литературы и заметки о прочитанном"),
+    ("graph/", "map of the study and its sources", "карта исследования и его источников"),
+    ("knowledge/", "sources, findings and argument records for checking", "записи источников, выводов и доводов для проверки"),
+    ("CITATION.cff", "how to cite this repository", "как ссылаться на репозиторий"),
     ("protocols/", "empty placeholder", "пустая заглушка"),
 ]
 IGNORED_TOP = {".git", ".gitignore", ".gitattributes", ".DS_Store"}

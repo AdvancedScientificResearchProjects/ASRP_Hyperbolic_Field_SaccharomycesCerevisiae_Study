@@ -1135,6 +1135,21 @@
    "check": "S2_low_coverage_segments",
    "match": "\"line\": 713,",
    "reason": "Not a loss: the old front-page navigation table and index are rebuilt (icons, page links, evidence states in place of 'Defined / Planned' labels); every old section is still reachable and its legacy anchor is kept."
+  },
+  {
+   "check": "H2_urls_missing",
+   "match": "https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Emitter_Programs",
+   "reason": "Not a loss: the address answers 404 to a public reader; the page names the repository and says that it is not yet published."
+  },
+  {
+   "check": "H2_urls_missing",
+   "match": "https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study",
+   "reason": "Not a loss: the address answers 404 to a public reader; the page names the repository and says that it is not yet published."
+  },
+  {
+   "check": "H2_urls_missing",
+   "match": "https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art",
+   "reason": "Not a loss: the address answers 404 to a public reader; the page names the repository and says that it is not yet published."
   }
  ]
 }

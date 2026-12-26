@@ -10,7 +10,7 @@
 
 ## The data set
 
-The repository holds one observational image set. Counts below are computed from `data/photos/manifest.json`, `data/photos/journal-mapping.csv` and the result tables by `tools/facts.py`.
+The repository holds one observational image set. Counts below are computed from `data/photos/manifest.json`, `data/photos/journal-mapping.csv` and the result tables by `tools/facts.py`. The observation date is the manifest field `date_observed`. It does not match the camera data: the EXIF of all 972 JPEG previews gives 8 April 2026 for 182 of them, including all 180 previews that have an observation date, and 9 April 2026 for 790. The repository does not explain the difference.
 
 | What | Number |
 |---|---|

@@ -27,10 +27,10 @@ Centre: the yeast study. It depends on the blood plasma study for the meaning of
 *Repository · Direction · Link*
 
 - **Hyperbolic Field Blood Plasma Study**<br>*Direction:* Blood plasma coagulation: <!-- claim:f-p4-archive-fieldlit-plasma-precedent-for-channel-predictions -->**companion study sharing channels CH17/CH19/CH21**; named here as the source of the plasma-system precedents for the directional channel hypotheses in this repository<!-- /claim:f-p4-archive-fieldlit-plasma-precedent-for-channel-predictions -->; the text of its OSF registration contains no channel numbers and no clot results. OSF: [osf.io/8q42f](https://osf.io/8q42f) · DOI: [10.17605/OSF.IO/GWA9E](https://doi.org/10.17605/OSF.IO/GWA9E)<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study)
-- **Hyperbolic Field Emitter Programs**<br>*Direction:* Emitter control software<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Emitter_Programs)
+- **Hyperbolic Field Emitter Programs**<br>*Direction:* Emitter control software<br>*Link:* not yet published, no public page
 - **Hyperbolic Field Agricultural Study**<br>*Direction:* Plant and seed growth<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study)
-- **Hyperbolic Field DAAT Crystal Study**<br>*Direction:* Crystal-human interaction<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study)
-- **ASRP.art**<br>*Direction:* Art and consciousness<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art)
+- **Hyperbolic Field DAAT Crystal Study**<br>*Direction:* Crystal-human interaction<br>*Link:* not yet published, no public page
+- **ASRP.art**<br>*Direction:* Art and consciousness<br>*Link:* not yet published, no public page
 - **UAP Reverse Engineering**<br>*Direction:* UAP analysis<br>*Link:* [View](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study)
 
 The plasma study is a source of *hypotheses*, not of evidence for this study: the directional predictions (CH19 accelerates, CH21 decelerates) are carried over from plasma, and CH17 is exploratory.<!-- /claim:f-p1-thesis-readme-plasma-study-hypothesis-source-only --> <!-- claim:f-p1-thesis-readme-no-published-article-cited -->This repository cites no published article.<!-- /claim:f-p1-thesis-readme-no-published-article-cited -->
@@ -40,8 +40,8 @@ The plasma study is a source of *hypotheses*, not of evidence for this study: th
 | Field | Value |
 |---|---|
 | **Status** | <!-- claim:f-p2-density-results-osf-registration-readme-only -->Registered (per the README); registration DOI still pending, not archived<!-- /claim:f-p2-density-results-osf-registration-readme-only --> |
-| **Project** | [osf.io/vxkum](https://osf.io/vxkum) |
-| **Registration** | [osf.io/vxkum](https://osf.io/vxkum) |
+| **Project** | [osf.io/jgt3h](https://osf.io/jgt3h) (public) |
+| **Registration** | [osf.io/vxkum](https://osf.io/vxkum) (not public when checked in December 2026) |
 | **Template** | OSF Preregistration |
 | **Registry** | OSF Registries |
 | **Date submitted** | <!-- claim:s-saccharomyces-osf-submitted -->Apr 4, 2026<!-- /claim:s-saccharomyces-osf-submitted --> |
