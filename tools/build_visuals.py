@@ -420,7 +420,7 @@ TIMELINE_PLAN = [
 ]
 TIMELINE_REC = [
     ("2026-03-28", {"en": "Repository created (first commit)", "ru": "Репозиторий создан (первый коммит)"}, "git", "28b0485"),
-    ("2026-04-04", {"en": "OSF project osf.io/vxkum registered", "ru": "OSF: проект osf.io/vxkum"}, "archive/README_2026-11-19_pre-showcase.md", "Apr 4, 2026"),
+    ("2026-04-04", {"en": "OSF registration osf.io/vxkum submitted", "ru": "OSF: регистрация osf.io/vxkum подана"}, "archive/README_2026-11-19_pre-showcase.md", "Apr 4, 2026"),
     ("2026-04-19", {"en": "First photos observed ({images_dated} dated, to {date_last})", "ru": "Первые снимки ({images_dated} с датой, до {date_last})"}, "data/photos/manifest.json", "2026-04-19"),
     ("2026-05-06", {"en": "Photo hub and manifest added to the repository", "ru": "В репозиторий добавлен хаб фото и манифест"}, "git", "05fcfd7"),
     ("2026-06-09", {"en": "Density report v2: preliminary signal", "ru": "Отчёт v2 по плотности: предв. сигнал"}, "reports/2026-06-09_density-analysis/report_en.md", "2026-06-09"),

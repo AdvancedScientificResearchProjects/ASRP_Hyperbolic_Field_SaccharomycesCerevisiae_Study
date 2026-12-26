@@ -17,7 +17,7 @@ findings:
   evidence:
   - source: own-density-report
     locator: README.md:197
-    quote: −12.7% (p≈6e-11 = 0.00000000006, the chance probability)
+    quote: −12.7% (p≈6e-11 = 0.00000000006; how rarely a difference this large would appear
     relation: supports
   independence:
     independent_sources: 0
@@ -3910,7 +3910,7 @@ findings:
     relation: supports
   - source: own-study-guide
     locator: guide/RESULTS.md:26
-    quote: −12.7% (p≈6e-11 = 0.00000000006, the chance probability)
+    quote: −12.7% (p≈6e-11 = 0.00000000006; how rarely a difference this large would appear
     relation: supports
   independence:
     independent_sources: 0

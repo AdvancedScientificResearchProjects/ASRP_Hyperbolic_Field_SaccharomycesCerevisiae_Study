@@ -68,6 +68,10 @@ ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/
 ├── scripts/                          # 9 файлов Python: cv_analysis/, llm_analysis/, fetch_literature.py
 ├── charts/                           # 4 отрисованные схемы прежнего README
 │   └── mermaid/                      # root_1 — root_3, retry_1 (PNG)
+├── references/                       # список литературы и заметки о прочитанном
+├── graph/                            # карта исследования и его источников
+├── knowledge/                        # записи источников, выводов и доводов для проверки
+├── CITATION.cff                      # как ссылаться на репозиторий
 └── protocols/                        # пустая заглушка
 ```
 <!-- /tree -->

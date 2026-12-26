@@ -27,10 +27,10 @@
 *Репозиторий · Направление · Ссылка*
 
 - **Исследование плазмы крови**<br>*Направление:* Свёртываемость плазмы крови — <!-- claim:f-p4-archive-fieldlit-plasma-precedent-for-channel-predictions -->**сопутствующее исследование, разделяющее каналы CH17/CH19/CH21**; названо здесь источником прецедентов плазменных систем для направленных канальных гипотез настоящего репозитория<!-- /claim:f-p4-archive-fieldlit-plasma-precedent-for-channel-predictions -->; в тексте его регистрации OSF нет номеров каналов и результатов по сгусткам. OSF: [osf.io/8q42f](https://osf.io/8q42f) · DOI: [10.17605/OSF.IO/GWA9E](https://doi.org/10.17605/OSF.IO/GWA9E)<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study)
-- **Программы излучателей**<br>*Направление:* ПО управления излучателями<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Emitter_Programs)
+- **Программы излучателей**<br>*Направление:* ПО управления излучателями<br>*Ссылка:* ещё не опубликовано, открытой страницы нет
 - **Сельскохозяйственное исследование**<br>*Направление:* Рост растений и семян<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study)
-- **Исследование кристаллов DAAT**<br>*Направление:* Взаимодействие кристалл-человек<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study)
-- **ASRP.art**<br>*Направление:* Искусство и сознание<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art)
+- **Исследование кристаллов DAAT**<br>*Направление:* Взаимодействие кристалл-человек<br>*Ссылка:* ещё не опубликовано, открытой страницы нет
+- **ASRP.art**<br>*Направление:* Искусство и сознание<br>*Ссылка:* ещё не опубликовано, открытой страницы нет
 - **UAP Reverse Engineering**<br>*Направление:* Анализ НЛО<br>*Ссылка:* [Просмотр](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study)
 
 Исследование плазмы — источник *гипотез*, а не свидетельство для этого исследования: направленные предсказания (CH19 ускоряет, CH21 замедляет) перенесены из плазмы, а CH17 поисковый.<!-- /claim:f-p1-thesis-readme-plasma-study-hypothesis-source-only --> <!-- claim:f-p1-thesis-readme-no-published-article-cited -->Этот репозиторий не ссылается на опубликованные статьи.<!-- /claim:f-p1-thesis-readme-no-published-article-cited -->
@@ -40,8 +40,8 @@
 | Поле | Значение |
 |---|---|
 | **Статус** | <!-- claim:f-p2-density-results-osf-registration-readme-only -->Зарегистрировано (по README); DOI регистрации в ожидании, не архивировано<!-- /claim:f-p2-density-results-osf-registration-readme-only --> |
-| **Проект** | [osf.io/vxkum](https://osf.io/vxkum) |
-| **Регистрация** | [osf.io/vxkum](https://osf.io/vxkum) |
+| **Проект** | [osf.io/jgt3h](https://osf.io/jgt3h) (открыт) |
+| **Регистрация** | [osf.io/vxkum](https://osf.io/vxkum) (при проверке в декабре 2026 года не открыта) |
 | **Шаблон** | OSF Preregistration |
 | **Реестр** | OSF Registries |
 | **Дата подачи** | <!-- claim:s-saccharomyces-osf-submitted -->4 апреля 2026 (Apr 4, 2026)<!-- /claim:s-saccharomyces-osf-submitted --> |
